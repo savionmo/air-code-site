@@ -1,0 +1,4 @@
+# Multi-project splicing (see architecture plan): each split-out Pages project
+# is proxied under its path on airdocs.cn. Status 200 = proxy (URL stays).
+/tools https://airdocs-tools.pages.dev/ 200
+/tools/* https://airdocs-tools.pages.dev/:splat 200
