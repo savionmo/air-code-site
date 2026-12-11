@@ -182,6 +182,15 @@ a.newsrow:hover .tt b{color:var(--fb)}
 .bpintro span{display:block;font-size:10.5px;letter-spacing:1.5px;color:#8494A7;font-weight:600;margin-bottom:5px}
 .bpintro p{margin:0;font-size:15px;line-height:1.7;color:#2B3A47}
 @media(max-width:600px){.bplogo{height:32px;max-width:110px;padding:4px 9px}}
+/* ===== 航司详情资料表格卡（蓝色底） ===== */
+.acard{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(16,24,40,.06);margin:0 0 16px}
+.acard-head{display:flex;align-items:center;gap:10px;background:linear-gradient(135deg,#1F8BF7 0%,var(--fb) 55%,var(--fb-deep) 100%);color:#fff;padding:12px 18px}
+.atable{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff}
+.atable th,.atable td{border:1px solid #DCE6F2;padding:11px 14px;text-align:left;vertical-align:middle}
+.atable th{background:#EAF2FE;color:#0A46A8;font-weight:700;width:132px;white-space:nowrap}
+.atable td{color:var(--ink)}
+.atable a{word-break:break-all}
+@media(max-width:600px){.atable{font-size:13.5px}.atable th,.atable td{padding:9px 10px}.atable th{width:23%;white-space:normal}}
 .zgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 14px}
 .zctrl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 4px}
 .zinput{flex:1;min-width:220px;padding:12px 18px;border:1.5px solid var(--line);border-radius:999px;font-size:15px;background:#fff;color:var(--ink)}

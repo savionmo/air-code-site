@@ -5,6 +5,7 @@ import logoExtra from '../../../data/airline-logo-extra.json';
 import awbPrefix from '../../../data/awb-prefix.json';
 import airlineIntro from '../../../data/airline-intro.json';
 import airlineLinks from '../../../data/airline-links.json';
+import airlineAlliance from '../../../data/airline-alliance.json';
 import countries from '../../../data/countries.json';
 import countryZh from '../../../data/country-zh.json';
 export function getStaticPaths(){ return airlines.map(a=>({ params:{ iata:a.iata.toLowerCase() }, props:{ a } })); }
@@ -14,12 +15,10 @@ const name = lang==='zh' ? (a.name_zh||a.name_en) : a.name_en;
 const sameCountry = airlines.filter(x=>x.country_en===a.country_en && x.iata!==a.iata).slice(0,8);
 const awb=awbPrefix[a.iata]||'';
 const links=airlineLinks[a.iata]||{};
+const alliance={star:t('星空联盟','Star Alliance'),skyteam:t('天合联盟','SkyTeam'),oneworld:t('寰宇一家','oneworld')}[airlineAlliance[a.iata]]||'';
 const host=u=>u.replace(/^https?:\/\//,'').replace(/\/$/,'');
 const logoSrc=logoExtra[a.iata]||(a.icao?`https://raw.githubusercontent.com/sexym0nk3y/airline-logos/main/logos/${a.icao.toUpperCase()}.png`:'');
 const secName=lang==='zh'?(a.name_zh?a.name_en:''):(a.name_zh||'');
-const pageUrl=`https://airdocs.cn/${lang}/airline/${a.iata.toLowerCase()}/`;
-const qrSrc=`https://api.qrserver.com/v1/create-qr-code/?size=132x132&margin=4&color=17242f&data=${encodeURIComponent(pageUrl)}`;
-const bars=(()=>{ let h=2166136261; const s=a.iata+(a.icao||''); for(let i=0;i<s.length;i++){ h^=s.charCodeAt(i); h=Math.imul(h,16777619)>>>0; } let rng=h||987654321; const rnd=()=>{ rng=(Math.imul(rng,1103515245)+12345)>>>0; return rng/4294967296; }; const out=[]; let x=0; while(x<116){ const w=[1.6,1.6,2.4,3.4,4.4][Math.floor(rnd()*5)]; out.push({x:+x.toFixed(1),w}); x+=w+[1.6,2.2,3.2][Math.floor(rnd()*3)]; } return out; })();
 const ctryZh=Object.entries(countries).reduce((m,[c,en])=>{if(countryZh[c])m[en]=countryZh[c];return m;},{})[a.country_en]||a.country_en;
 const introRec=airlineIntro[a.iata];
 const intro=lang==='zh'?(introRec?.zh||`${name}${a.name_zh&&a.name_en?`（${a.name_en}）`:''}是${ctryZh}的航空公司，IATA 二字代码 ${a.iata}${a.icao?`，ICAO 三字代码 ${a.icao}`:''}${a.callsign?`，呼号 ${a.callsign}`:''}${awb?`，货运运单前缀 ${awb}`:''}。`):(introRec?.en||`${a.name_en} is an airline based in ${a.country_en}. IATA code ${a.iata}${a.icao?`, ICAO code ${a.icao}`:''}${a.callsign?`, callsign ${a.callsign}`:''}${awb?`, AWB prefix ${awb}`:''}.`);
@@ -31,55 +30,19 @@ const intro=lang==='zh'?(introRec?.zh||`${name}${a.name_zh&&a.name_en?`（${a.na
 <div><h1>{name}</h1><p>{a.country_en} · ICAO {a.icao||'-'}</p></div>
 <span class="big right">{a.iata}</span>
 </section>
-<div class="bp">
-<div class="bpband">
-<span class="bpbrand"><svg viewBox="0 0 24 24" class="bpplane" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" fill="#fff"/></svg>AIRDOCS</span>
-<span class="bpttl">· {t('登机牌 BOARDING PASS','BOARDING PASS')}</span>
-{logoSrc?<img class="bplogo" src={logoSrc} alt="" loading="lazy" onerror="logoFail(this)" />:<span class="bppill">{a.iata}</span>}
-</div>
-<div class="bpbody">
-<div class="bpmain">
-<div class="bplab">{t('航空公司 AIRLINE','AIRLINE')}</div>
-<div class="bphead">
-<div class="bpcode">{a.iata}</div>
-<div class="bpnames">
-<div class="bpnm">{name}</div>
-{secName && <div class="bpnm2">{secName}</div>}
-<div class="bploc">{lang==='zh'?ctryZh:a.country_en}<span class="sep">·</span>ICAO {a.icao||'-'}{a.callsign&&<span><span class="sep">·</span>{a.callsign}</span>}</div>
-</div>
-</div>
-<div class="bpgrid">
-<div class="bpf"><span>{t('ICAO 三字码','ICAO')}</span><b>{a.icao||'-'}</b></div>
-<div class="bpf"><span>{t('货运运单前缀 AWB PREFIX','AWB PREFIX')}</span>{awb?<b>{awb}</b>:<b class="muted" style="font-size:14px">{t('待补充','To be added')}</b>}</div>
-<div class="bpf"><span>{t('呼号 CALLSIGN','CALLSIGN')}</span><b>{a.callsign||'-'}</b></div>
-<div class="bpf"><span>{t('国家 COUNTRY','COUNTRY')}</span><b>{lang==='zh'?ctryZh:a.country_en}</b></div>
-<div class="bpf"><span>{t('联盟 ALLIANCE','ALLIANCE')}</span><b class="muted" style="font-size:14px">{t('待补充','To be added')}</b></div>
-<div class="bpf"><span>{t('机队机型 FLEET','FLEET')}</span><a href={`/${lang}/aircraft/`}>{t('查看机型板块','Browse aircraft types')}</a></div>
-</div>
-<div class="bpgrid" style="margin-top:16px">
-<div class="bpf"><span>{t('官方网站 WEBSITE','WEBSITE')}</span>{links.web?<a href={links.web} target="_blank" rel="noopener">{host(links.web)}</a>:<b class="muted" style="font-size:14px">{t('待补充','To be added')}</b>}</div>
-<div class="bpf"><span>{t('货物跟踪 TRACKING','TRACKING')}</span>{links.track?<a href={links.track} target="_blank" rel="noopener">{host(links.track)}</a>:<b class="muted" style="font-size:14px">{t('待补充','To be added')}</b>}</div>
-</div>
-<div class="bpintro"><span>{t('航空公司简介 ABOUT','ABOUT')}</span><p>{intro}</p></div>
-<div class="bpfoot">
-<div class="bpbc"><svg viewBox="0 0 120 34" preserveAspectRatio="none" class="bpbars" fill="#17242F" aria-hidden="true">{bars.map(b=><rect x={b.x} width={b.w} height="34"/>)}</svg><div class="bpbcap">{a.iata} {a.icao||''} · AIRDOCS.CN</div></div>
-{links.web && <a class="bphome" href={links.web} target="_blank" rel="noopener">{t('访问官网 →','Visit website →')}</a>}
-</div>
-</div>
-<aside class="bpstub">
-<div class="bplab">{t('存根 STUB','STUB')}</div>
-<div class="bpscode">{a.iata}<span>{a.icao||''}</span></div>
-<div class="bpsgrid">
-<div class="bpf"><span>{t('运单前缀 AWB','AWB')}</span><b>{awb||'-'}</b></div>
-<div class="bpf"><span>{t('国家 COUNTRY','COUNTRY')}</span><b>{lang==='zh'?ctryZh:a.country_en}</b></div>
-<div class="bpf bpwide"><span>{t('呼号 CALLSIGN','CALLSIGN')}</span><b>{a.callsign||'-'}</b></div>
-</div>
-<div class="bpqr">
-<img src={qrSrc} alt={t('本页二维码','QR code for this page')} loading="lazy" onerror="this.parentElement.style.display='none'" />
-<div class="bpqrt"><b>{t('扫码打开','Scan to open')}</b><span>{t('本航司页面','this airline page')}</span><i>AIRDOCS.CN/{a.iata}</i></div>
-</div>
-</aside>
-</div>
+<div class="acard">
+<div class="acard-head"><span class="bpbrand"><svg viewBox="0 0 24 24" class="bpplane" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" fill="#fff"/></svg>AIRDOCS</span><span class="bpttl">· {t('航空公司资料','AIRLINE PROFILE')}</span>{logoSrc?<img class="bplogo" src={logoSrc} alt="" loading="lazy" onerror="logoFail(this)" />:<span class="bppill">{a.iata}</span>}</div>
+<table class="atable">
+<tbody>
+<tr><th>{t('货运运单前缀','AWB Prefix')}</th><td>{awb||<span class="muted">{t('待补充','To be added')}</span>}</td><th>IATA {t('代码','Code')}</th><td><b>{a.iata}</b></td></tr>
+<tr><th>{t('中英文名','Name')}</th><td>{name}{secName?` / ${secName}`:''}</td><th>ICAO {t('代码','Code')}</th><td>{a.icao||'-'}</td></tr>
+<tr><th>{t('呼号','Callsign')}</th><td>{a.callsign||'-'}</td><th>{t('国家','Country')}</th><td>{lang==='zh'?ctryZh:a.country_en}</td></tr>
+<tr><th>{t('联盟','Alliance')}</th><td><span class="muted">{t('待补充','To be added')}</span></td><th>{t('机队机型','Fleet')}</th><td><a href={`/${lang}/aircraft/`}>{t('查看机型板块','Browse aircraft types')}</a></td></tr>
+<tr><th>{t('官方网站','Website')}</th><td colspan="3">{links.web?<a href={links.web} target="_blank" rel="noopener">{links.web}</a>:<span class="muted">{t('待补充','To be added')}</span>}</td></tr>
+<tr><th>{t('货物跟踪','Cargo Tracking')}</th><td colspan="3">{links.track?<a href={links.track} target="_blank" rel="noopener">{links.track}</a>:<span class="muted">{t('待补充','To be added')}</span>}</td></tr>
+<tr><th>{t('航空公司简介','About')}</th><td colspan="3" style="line-height:1.7">{intro}</td></tr>
+</tbody>
+</table>
 </div>
 {sameCountry.length>0 && (
 <div><div class="sec-head"><h2>{t('同国家其他航司','More airlines in '+a.country_en)}</h2><a class="more" href={`/${lang}/airline/`}>{t('全部航司 →','All airlines →')}</a></div>
