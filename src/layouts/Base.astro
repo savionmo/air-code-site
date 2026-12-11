@@ -23,6 +23,17 @@ const nav = [
 <link rel="alternate" hreflang="zh" href={new URL(`/zh${path}`, Astro.site)} />
 <link rel="alternate" hreflang="en" href={new URL(`/en${path}`, Astro.site)} />
 <link rel="icon" href="/favicon.svg" />
+<script is:inline>
+(function(){try{
+var m=location.pathname.match(/^\/(zh|en)(?=\/|$)/);if(!m)return;var cur=m[1];
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-lp]');if(a){try{localStorage.setItem('airdocs-lang',a.getAttribute('data-lp'));}catch(_){}}});
+if(sessionStorage.getItem('airdocs-lang-done'))return;sessionStorage.setItem('airdocs-lang-done','1');
+function go(t){if(t===cur)return;location.replace(location.pathname.replace(/^\/(zh|en)(?=\/|$)/,'/'+t)+location.search+location.hash);}
+var pref=null;try{pref=localStorage.getItem('airdocs-lang');}catch(_){}
+if(pref==='zh'||pref==='en'){go(pref);return;}
+fetch('/cdn-cgi/trace').then(function(r){return r.text();}).then(function(tx){var mm=tx.match(/loc=([A-Z]{2})/);if(!mm)return;go(['CN','HK','MO','TW'].indexOf(mm[1])>=0?'zh':'en');}).catch(function(){});
+}catch(_){}})();
+</script>
 <style is:global>
 :root{--fb:#1877F2;--fb-dark:#1466D8;--fb-deep:#0A46A8;--bg:#F0F2F5;--ink:#17242F;--muted:#65676B;--line:#E3E6EA;--r:14px}
 *{box-sizing:border-box}
@@ -225,6 +236,28 @@ a.flagcard:hover{border-color:var(--fb);box-shadow:0 3px 10px rgba(24,119,242,.1
 /* 热门航司：任何宽度都是一行2个，用列表卡片风 */
 .hot2{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}
 .hot2 .apcard{margin:0;min-width:0}
+/* 首页热门卡片：8015 风格代码徽章卡（桌面4列/平板2列/手机1列） */
+.sec-head.big{margin:36px 2px 18px}
+.sec-head.big h2{font-size:26px;font-weight:700;color:#16283A}
+.sec-head.big h2::before{height:26px}
+.morebtn{font-size:14px;color:#0D84E8;border:1px solid #2B9BFF;border-radius:7px;padding:6px 12px;background:#fff;white-space:nowrap;font-weight:600}
+.morebtn:hover{background:#EAF4FF;text-decoration:none}
+.codegrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.codecard{position:relative;display:block;background:#fff;border:1px solid #E6EEF6;border-radius:14px;padding:20px 22px;box-shadow:0 4px 16px rgba(15,60,110,.06);min-width:0;transition:transform .2s,box-shadow .2s,border-color .2s}
+a.codecard:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(15,60,110,.12);border-color:#BFE0FF;text-decoration:none}
+.cbadgerow{display:flex;align-items:center;gap:12px}
+.cbadge{display:inline-flex;align-items:center;justify-content:center;background:var(--fb);color:#fff;font-size:23px;font-weight:700;letter-spacing:.5px;padding:8px 18px;border-radius:10px;line-height:1.2;min-height:44px;box-sizing:border-box}
+.logobox{width:46px;height:46px;flex:none;border:1px solid #E8EEF4;border-radius:10px;padding:4px;object-fit:contain;background:#fff;box-sizing:border-box}
+.logobox.ph{display:inline-flex;align-items:center;justify-content:center;color:var(--fb);font-size:20px}
+.hottag{background:#FFF0F0;color:#E5484D;font-size:13px;font-weight:600;padding:3px 8px;border-radius:6px;line-height:1.4;white-space:nowrap}
+.hottag.corner{position:absolute;top:16px;right:16px}
+.cname{display:block;font-size:20px;font-weight:700;color:#1A2B3C;margin:14px 0 6px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cen{display:block;font-size:15px;color:#7A8CA3;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cmeta{display:flex;align-items:center;gap:8px;font-size:15px;color:#7A8CA3;margin-top:6px;line-height:1.45}
+.cmeta .mflag{width:24px;height:16px;object-fit:cover;border-radius:3px;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.06)}
+.cmeta .mtxt{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:900px){.codegrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.codegrid{grid-template-columns:1fr}.sec-head.big{margin:28px 2px 14px}.sec-head.big h2{font-size:22px}.sec-head.big h2::before{height:22px}}
 .mfrb{width:64px;height:44px;flex:none;border-radius:8px;background:linear-gradient(135deg,#1F8BF7,#0A46A8);color:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px rgba(0,0,0,.18)}
 .chips{display:flex;flex-wrap:wrap;gap:7px}
 .chip{display:inline-block;padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:14px;color:var(--ink);font-weight:600}
@@ -317,7 +350,7 @@ td,th{border-bottom:1px solid #EFF1F4;padding:9px;text-align:left}
 <header class="top"><div class="wrap">
 <a class="brand" href={`/${lang}/`}><span class="pl">✈</span>Airdocs</a>
 <nav class="menu">{nav.map(n=><a href={n.href}>{lang==='zh'?n.zh:n.en}</a>)}</nav>
-<span class="langsel"><a class={lang==='zh'?'on':''} href={`/zh${path}`}>中文</a><a class={lang==='en'?'on':''} href={`/en${path}`}>EN</a></span>
+<span class="langsel"><a data-lp="zh" class={lang==='zh'?'on':''} href={`/zh${path}`}>中文</a><a data-lp="en" class={lang==='en'?'on':''} href={`/en${path}`}>EN</a></span>
 </div></header>
 <main><slot /></main>
 <footer>
@@ -330,7 +363,7 @@ td,th{border-bottom:1px solid #EFF1F4;padding:9px;text-align:left}
 <li><a href={`/${lang}/cargo/`}>{t('货机智库','Cargo Intelligence')}</a></li>
 </ul></div>
 <div><h4>{t('资讯','News')}</h4><ul><li><a href={`/${lang}/news/`}>{t('全部资讯','All news')}</a></li></ul></div>
-<div><h4>{t('语言','Language')}</h4><ul><li><a href={`/zh${path}`}>中文</a></li><li><a href={`/en${path}`}>English</a></li></ul></div>
+<div><h4>{t('语言','Language')}</h4><ul><li><a data-lp="zh" href={`/zh${path}`}>中文</a></li><li><a data-lp="en" href={`/en${path}`}>English</a></li></ul></div>
 </div>
 <div class="copy">{t('数据来源：OurAirports（公有领域）/ OpenFlights，仅供查询参考。','Data: OurAirports (public domain) / OpenFlights, for reference only.')}</div>
 </footer>

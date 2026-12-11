@@ -1,19 +1,19 @@
 ---
-const FLAG="https://cdn.jsdelivr.net/npm/flag-icons@7.5.0/flags/4x3";
 import Base from '../../layouts/Base.astro';
 import airports from '../../data/airports';
 import airlines from '../../data/airlines';
 import logoExtra from '../../data/airline-logo-extra.json';
 import newsAll from '../../data/news.json';
+const FLAG = "https://cdn.jsdelivr.net/npm/flag-icons@7.5.0/flags/4x3";
 const lang = 'zh';
 const t = (zh,en)=> lang==='zh'?zh:en;
 const hotCodes = ['PEK','PVG','CAN','SZX','HKG','SIN','NRT','ICN','LHR','JFK','CDG','DXB'];
 const hotAirports = hotCodes.map(c=>airports.find(a=>a.iata===c)).filter(Boolean);
-const hotAirlineCodes = ['CA','MU','CZ','HU','CX','SQ','LH','BA','EK','NH'];
+const hotAirlineCodes = ['CA','MU','CZ','HU','CX','SQ','LH','BA','EK','NH','QR','TK'];
 const hotAirlines = hotAirlineCodes.map(c=>airlines.find(a=>a.iata===c)).filter(Boolean);
 const news = newsAll.filter(n=>n.lang===lang).slice(0,4);
-const aname = a => lang==='zh' ? (a.name_zh||a.name_en) : a.name_en;
-const acity = a => lang==='zh' ? (a.city_zh||a.city_en) : a.city_en;
+const COUNTRY_ZH = {CN:'中国',HK:'香港',SG:'新加坡',JP:'日本',KR:'韩国',GB:'英国',US:'美国',FR:'法国',AE:'阿联酋'};
+const CITY_ZH = {SIN:'新加坡',NRT:'东京',ICN:'首尔',LHR:'伦敦',JFK:'纽约',CDG:'巴黎',DXB:'迪拜'};
 ---
 <Base title={t('机场三字代码与航空公司代码查询','Airport IATA Codes & Airline Codes Lookup')} lang={lang} description={t('查询全球机场 IATA 三字代码、ICAO 代码、航空公司二字码与三字码。','Look up global airport IATA/ICAO codes and airline codes.')}>
 <section class="hero">
@@ -35,17 +35,28 @@ const acity = a => lang==='zh' ? (a.city_zh||a.city_en) : a.city_en;
 <p class="hint">{t(`数据：${airports.length} 机场 · ${airlines.length} 航空公司`,`Data: ${airports.length.toLocaleString('en-US')} airports · ${airlines.length.toLocaleString('en-US')} airlines`)}</p>
 </section>
 
-<div class="sec-head"><h2>{t('热门机场','Popular Airports')}</h2><a class="more" href={`/${lang}/airport/`}>{t('全部机场 →','All airports →')}</a></div>
-<div class="flagrow">
-{hotAirports.map(a=>(
-<a class="flagcard" href={`/${lang}/airport/${a.iata.toLowerCase()}/`}><img class="sflag" src={`${FLAG}/${(a.country_code||'').toLowerCase()}.svg`} alt={a.iata} loading="lazy" /><span class="fcode">{a.iata}</span></a>
+<div class="sec-head big"><h2>热门机场</h2><a class="morebtn" href={`/${lang}/airport/`}>全部机场 →</a></div>
+<div class="codegrid">
+{hotAirports.map((a,i)=>(
+<a class="codecard" href={`/${lang}/airport/${a.iata.toLowerCase()}/`}>
+<span class="cbadgerow"><span class="cbadge">{a.iata}</span></span>
+{i===0 && <span class="hottag corner">热门</span>}
+<span class="cname">{a.name_zh||a.name_en}</span>
+<span class="cen">{a.name_en}</span>
+<span class="cmeta"><img class="mflag" src={`${FLAG}/${(a.country_code||'').toLowerCase()}.svg`} alt="" loading="lazy" /><span class="mtxt">{COUNTRY_ZH[a.country_code]||a.country_en} · {CITY_ZH[a.iata]||a.city_zh||a.city_en} · ICAO {a.icao}</span></span>
+</a>
 ))}
 </div>
 
-<div class="sec-head"><h2>{t('热门航空公司','Popular Airlines')}</h2><a class="more" href={`/${lang}/airline/`}>{t('全部航司 →','All airlines →')}</a></div>
-<div class="hot2">
-{hotAirlines.map(a=>(
-<a class="apcard" href={`/${lang}/airline/${a.iata.toLowerCase()}/`}>{(logoExtra[a.iata]||a.icao)?<img class="alg" src={logoExtra[a.iata]||`https://raw.githubusercontent.com/sexym0nk3y/airline-logos/main/logos/${a.icao.toUpperCase()}.png`} alt="" loading="lazy" onerror="logoFail(this)" />:<span class="mfrb">✈</span>}<span class="apinfo"><span class="nm">{aname(a)}</span><span class="en">{a.name_en}</span></span><span class="apcode"><b>{a.iata}</b><i>{a.icao}</i></span><span class="go">›</span></a>
+<div class="sec-head big"><h2>热门航空公司</h2><a class="morebtn" href={`/${lang}/airline/`}>全部航司 →</a></div>
+<div class="codegrid">
+{hotAirlines.map((a,i)=>(
+<a class="codecard" href={`/${lang}/airline/${a.iata.toLowerCase()}/`}>
+<span class="cbadgerow">{(logoExtra[a.iata]||a.icao)?<img class="logobox" src={logoExtra[a.iata]||`https://raw.githubusercontent.com/sexym0nk3y/airline-logos/main/logos/${a.icao.toUpperCase()}.png`} alt="" loading="lazy" onerror="logoFail(this)" />:<span class="logobox ph">✈</span>}<span class="cbadge">{a.iata}</span>{i===0 && <span class="hottag">热门</span>}</span>
+<span class="cname">{a.name_zh||a.name_en}</span>
+<span class="cen">{a.name_en}</span>
+<span class="cmeta"><span class="mtxt">{a.country_en||a.icao}</span></span>
+</a>
 ))}
 </div>
 
