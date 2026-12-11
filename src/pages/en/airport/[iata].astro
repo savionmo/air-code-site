@@ -94,7 +94,7 @@ const rctry=x=>lang==='zh'?(countryZh[x.country_code]||x.country_en):x.country_e
 </div>
 <script is:inline>
 (function(){var f=document.getElementById('amap');if(!f)return;var note=document.getElementById('mapnote');var zh=location.pathname.indexOf('/zh')===0;
-function apply(cn){f.src=cn?f.getAttribute('data-bing'):f.getAttribute('data-google');var b=document.getElementById(cn?'btn-bing':'btn-google');if(b)b.classList.add('on');if(note)note.textContent=zh?(cn?'检测到您在中国大陆，已自动使用 Bing 地图并定位到机场坐标':'检测到您在海外，已自动使用 Google 地图并定位到机场坐标'):(cn?'Detected in mainland China — showing Bing Maps centered on the airport':'Detected outside mainland China — showing Google Maps centered on the airport');}
+function apply(cn){f.src=cn?f.getAttribute('data-bing').replace(/w=\d+/,'w='+Math.round(f.clientWidth)).replace(/h=\d+/,'h='+Math.round(f.clientHeight)):f.getAttribute('data-google');var b=document.getElementById(cn?'btn-bing':'btn-google');if(b)b.classList.add('on');if(note)note.textContent=zh?(cn?'检测到您在中国大陆，已自动使用 Bing 地图并定位到机场坐标':'检测到您在海外，已自动使用 Google 地图并定位到机场坐标'):(cn?'Detected in mainland China — showing Bing Maps centered on the airport':'Detected outside mainland China — showing Google Maps centered on the airport');}
 var loc=null;try{loc=sessionStorage.getItem('airdocs-loc');}catch(e){}
 if(loc){apply(loc==='CN');return;}
 var done=false;var to=setTimeout(function(){if(!done){done=true;apply(true);}},2500);
