@@ -428,7 +428,8 @@
   "track": "https://www.starluxcargo.com"
  },
  "K4": {
-  "track": "https://www.kalittaair.com"
+  "web": "https://www.kalittaair.com",
+  "track": "https://www.kalittaair.com/utilities/track-cargo"
  },
  "KA": {
   "track": "https://www.cathaypacificcargo.com"
