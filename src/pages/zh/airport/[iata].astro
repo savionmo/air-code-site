@@ -11,8 +11,11 @@ const city = lang==='zh' ? (a.city_zh||a.city_en) : a.city_en;
 const ctry = lang==='zh' ? (countryZh[a.country_code]||a.country_en) : a.country_en;
 const main = a.type==='large_airport';
 const sameCountry = airports.filter(x=>x.country_code===a.country_code && x.iata!==a.iata).slice(0,8);
-const mapSrc=`https://www.openstreetmap.org/export/embed.html?bbox=${a.lon-0.35},${a.lat-0.22},${a.lon+0.35},${a.lat+0.22}&layer=mapnik&marker=${a.lat},${a.lon}`;
-const mapLink=`https://www.openstreetmap.org/?mlat=${a.lat}&mlon=${a.lon}#map=12/${a.lat}/${a.lon}`;
+const bingSrc=`https://www.bing.com/maps/embed?h=365&w=1200&cp=${a.lat}~${a.lon}&lvl=11&typ=d&sty=r&pp=${a.lat}~${a.lon}~${a.iata}&src=SHELL&FORM=MBEDV8`;
+const googleSrc=`https://maps.google.com/maps?q=${a.lat},${a.lon}&z=11&output=embed`;
+const bingLink=`https://www.bing.com/maps?cp=${a.lat}~${a.lon}&lvl=12`;
+const googleLink=`https://www.google.com/maps/search/?api=1&query=${a.lat},${a.lon}`;
+const lat4=Number(a.lat).toFixed(4); const lon4=Number(a.lon).toFixed(4);
 const rname=x=>lang==='zh'?(x.name_zh||x.name_en):x.name_en;
 const tzShow=(()=>{ if(!a.tz) return '—'; try{ const p=new Intl.DateTimeFormat('en',{timeZone:a.tz,timeZoneName:'shortOffset'}).formatToParts(); const o=(p.find(x=>x.type==='timeZoneName')||{}).value||''; return `${a.tz} (${o.replace('GMT','UTC')})`; }catch{ return a.tz; } })();
 const elevShow=a.elev_ft!=null ? `${Math.round(a.elev_ft*0.3048)} ${t('米','m')} (${a.elev_ft} ft)` : '—';
@@ -83,8 +86,21 @@ const rctry=x=>lang==='zh'?(countryZh[x.country_code]||x.country_en):x.country_e
 </div>
 </div>
 
-<div class="sec-head"><h2>{t('位置地图','Map')}</h2><a class="more" href={mapLink} target="_blank" rel="noopener">{t('查看大图 →','Open larger map →')}</a></div>
-<div class="card" style="margin:0;padding:8px"><iframe title={t('机场位置地图','Airport map')} src={mapSrc} style="width:100%;height:320px;border:0;border-radius:10px;display:block" loading="lazy"></iframe></div>
+<div class="mapcard">
+<div class="mapcard-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>{t('地理位置','Location')}</div>
+<div class="mapcard-coord"><span class="coord"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><b>{lat4}, {lon4}°</b></span><span class="place">{ctry} · {city}</span></div>
+<iframe id="amap" title={t('机场位置地图','Airport map')} data-bing={bingSrc} data-google={googleSrc} loading="lazy" allowfullscreen></iframe>
+<div class="mapcard-foot"><span class="mapnote"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" style="width:15px;height:15px;color:var(--fb);flex:none"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/></svg><span id="mapnote">{t('正在按您的 IP 位置选择地图…','Selecting a map based on your IP location…')}</span></span><a class="mapbtn" id="btn-bing" href={bingLink} target="_blank" rel="noopener">{t('Bing 地图','Bing Maps')}</a><a class="mapbtn" id="btn-google" href={googleLink} target="_blank" rel="noopener">{t('Google 地图','Google Maps')}</a></div>
+</div>
+<script is:inline>
+(function(){var f=document.getElementById('amap');if(!f)return;var note=document.getElementById('mapnote');var zh=location.pathname.indexOf('/zh')===0;
+function apply(cn){f.src=cn?f.getAttribute('data-bing'):f.getAttribute('data-google');var b=document.getElementById(cn?'btn-bing':'btn-google');if(b)b.classList.add('on');if(note)note.textContent=zh?(cn?'检测到您在中国大陆，已自动使用 Bing 地图并定位到机场坐标':'检测到您在海外，已自动使用 Google 地图并定位到机场坐标'):(cn?'Detected in mainland China — showing Bing Maps centered on the airport':'Detected outside mainland China — showing Google Maps centered on the airport');}
+var loc=null;try{loc=sessionStorage.getItem('airdocs-loc');}catch(e){}
+if(loc){apply(loc==='CN');return;}
+var done=false;var to=setTimeout(function(){if(!done){done=true;apply(true);}},2500);
+fetch('/cdn-cgi/trace').then(function(r){return r.text();}).then(function(tx){var m=tx.match(/loc=([A-Z]{2})/);var l=m?m[1]:'CN';try{sessionStorage.setItem('airdocs-loc',l);}catch(e){}if(!done){done=true;clearTimeout(to);apply(l==='CN');}}).catch(function(){if(!done){done=true;clearTimeout(to);apply(true);}});
+})();
+</script>
 
 {sameCountry.length>0 && (
 <div><div class="sec-head"><h2>{t('同国家其他机场','More airports in '+a.country_en)}</h2><a class="more" href={`/${lang}/airport/`}>{t('全部机场 →','All airports →')}</a></div>
