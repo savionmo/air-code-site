@@ -1,14 +1,5 @@
 [
  {
-  "iata": "JY",
-  "icao": "AXZ",
-  "name_en": "Aereonautica militare",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Italy",
-  "alias": ""
- },
- {
   "iata": "JZ",
   "icao": "SKX",
   "name_en": "Skyways Express",
@@ -243,15 +234,6 @@
   "alias": ""
  },
  {
-  "iata": "KT",
-  "icao": "VKJ",
-  "name_en": "VickJet",
-  "name_zh": null,
-  "callsign": "Vickjet",
-  "country_en": "France",
-  "alias": ""
- },
- {
   "iata": "KU",
   "icao": "KAC",
   "name_en": "Kuwait Airways",
@@ -306,15 +288,6 @@
   "alias": ""
  },
  {
-  "iata": "L1",
-  "icao": "AL1",
-  "name_en": "All Argentina",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Argentina",
-  "alias": "All Argentina"
- },
- {
   "iata": "L3",
   "icao": "LTO",
   "name_en": "LTU Austria",
@@ -322,15 +295,6 @@
   "callsign": "BILLA TRANSPORT",
   "country_en": "Austria",
   "alias": ""
- },
- {
-  "iata": "L4",
-  "icao": "LJJ",
-  "name_en": "Luchsh Airlines ",
-  "name_zh": null,
-  "callsign": "russian sky",
-  "country_en": "Russia",
-  "alias": "Air luch"
  },
  {
   "iata": "L5",
@@ -360,24 +324,6 @@
   "alias": ""
  },
  {
-  "iata": "L8",
-  "icao": "LBL",
-  "name_en": "Line Blue",
-  "name_zh": null,
-  "callsign": "Bluebird",
-  "country_en": "Germany",
-  "alias": ""
- },
- {
-  "iata": "L9",
-  "icao": "AL3",
-  "name_en": "All Asia",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "China",
-  "alias": "All Asia"
- },
- {
   "iata": "LA",
   "icao": "LAN",
   "name_en": "LAN Airlines",
@@ -402,15 +348,6 @@
   "name_zh": null,
   "callsign": "VELOG",
   "country_en": "Brazil",
-  "alias": ""
- },
- {
-  "iata": "LE",
-  "icao": "LTY",
-  "name_en": "Liberty Airways",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "United States",
   "alias": ""
  },
  {
@@ -594,15 +531,6 @@
   "alias": ""
  },
  {
-  "iata": "M1",
-  "icao": "M1F",
-  "name_en": "Maryland Air",
-  "name_zh": null,
-  "callsign": "Maryland Flight",
-  "country_en": "United States",
-  "alias": "Maryland"
- },
- {
   "iata": "M2",
   "icao": "",
   "name_en": "MHS Aviation GmbH",
@@ -619,15 +547,6 @@
   "callsign": "ABSA Cargo",
   "country_en": "Brazil",
   "alias": ""
- },
- {
-  "iata": "M4",
-  "icao": "1QA",
-  "name_en": "Marysya Airlines",
-  "name_zh": null,
-  "callsign": "MARSHAK AIR",
-  "country_en": "Russia",
-  "alias": "MARYSYA AIRLINES"
  },
  {
   "iata": "M5",
@@ -744,15 +663,6 @@
   "name_zh": "毛里求斯",
   "callsign": "AIRMAURITIUS",
   "country_en": "Mauritius",
-  "alias": ""
- },
- {
-  "iata": "ML",
-  "icao": "MAV",
-  "name_en": "Maldivo Airlines",
-  "name_zh": null,
-  "callsign": "Maldivo",
-  "country_en": "Maldives",
   "alias": ""
  },
  {
@@ -882,15 +792,6 @@
   "alias": "NORTE"
  },
  {
-  "iata": "N1",
-  "icao": "",
-  "name_en": "N1",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Peru",
-  "alias": ""
- },
- {
   "iata": "N4",
   "icao": "NWS",
   "name_en": "NordWind",
@@ -925,15 +826,6 @@
   "callsign": "",
   "country_en": "United States",
   "alias": ""
- },
- {
-  "iata": "N9",
-  "icao": "N99",
-  "name_en": "All Europe",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "United Kingdom",
-  "alias": "All Europe"
  },
  {
   "iata": "NA",
@@ -1071,15 +963,6 @@
   "alias": ""
  },
  {
-  "iata": "NR",
-  "icao": "JTO",
-  "name_en": "Jettor Airlines",
-  "name_zh": null,
-  "callsign": "JETHAPPY",
-  "country_en": "Hong Kong",
-  "alias": "Jettor"
- },
- {
   "iata": "NS",
   "icao": "HBH",
   "name_en": "HEBEIAIR",
@@ -1140,24 +1023,6 @@
   "name_zh": "新西兰航空",
   "callsign": "NEW ZEALAND",
   "country_en": "New Zealand",
-  "alias": ""
- },
- {
-  "iata": "O1",
-  "icao": "OAB",
-  "name_en": "Orbit Airlines Azerbaijan",
-  "name_zh": null,
-  "callsign": "Orbitaz",
-  "country_en": "Azerbaijan",
-  "alias": "Orbit Azerbaijan"
- },
- {
-  "iata": "O2",
-  "icao": "",
-  "name_en": "Oceanic Airlines",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Guinea",
   "alias": ""
  },
  {
@@ -1248,15 +1113,6 @@
   "name_zh": null,
   "callsign": "COMAIR",
   "country_en": "United States",
-  "alias": ""
- },
- {
-  "iata": "OI",
-  "icao": "ORC",
-  "name_en": "Orchid Airlines",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Australia",
   "alias": ""
  },
  {
@@ -1404,15 +1260,6 @@
   "alias": ""
  },
  {
-  "iata": "P4",
-  "icao": "",
-  "name_en": "Patriot Airways",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "United States",
-  "alias": ""
- },
- {
   "iata": "P5",
   "icao": "RPB",
   "name_en": "AeroRep",
@@ -1446,15 +1293,6 @@
   "name_zh": "秘鲁人航空",
   "callsign": "",
   "country_en": "Peru",
-  "alias": ""
- },
- {
-  "iata": "PA",
-  "icao": "IPV",
-  "name_en": "Parmiss Airlines (IPV)",
-  "name_zh": null,
-  "callsign": "IPV",
-  "country_en": "Iran",
   "alias": ""
  },
  {
@@ -1611,15 +1449,6 @@
   "alias": ""
  },
  {
-  "iata": "PT",
-  "icao": "",
-  "name_en": "Red Jet Andes",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Peru",
-  "alias": ""
- },
- {
   "iata": "PU",
   "icao": "PUE",
   "name_en": "PLUSULTRA",
@@ -1681,24 +1510,6 @@
   "callsign": "",
   "country_en": "",
   "alias": ""
- },
- {
-  "iata": "Q3",
-  "icao": "QER",
-  "name_en": "SOCHI AIR CHATER",
-  "name_zh": null,
-  "callsign": "russian doll",
-  "country_en": "Russia",
-  "alias": "Sochi Air "
- },
- {
-  "iata": "Q4",
-  "icao": "SAE",
-  "name_en": "SOCHI AIR EXPRESS",
-  "name_zh": null,
-  "callsign": "ADLER EXPRESS",
-  "country_en": "Russia",
-  "alias": "ADLER EXPRESS"
  },
  {
   "iata": "Q5",
@@ -2016,15 +1827,6 @@
   "alias": ""
  },
  {
-  "iata": "R8",
-  "icao": "RRJ",
-  "name_en": "AirRussia",
-  "name_zh": null,
-  "callsign": "russiancloud",
-  "country_en": "Russia",
-  "alias": "RussianConector"
- },
- {
   "iata": "RA",
   "icao": "RNA",
   "name_en": "Nepal Airlines",
@@ -2133,15 +1935,6 @@
   "alias": ""
  },
  {
-  "iata": "RM",
-  "icao": "RNY",
-  "name_en": "Rainbow Air US",
-  "name_zh": null,
-  "callsign": "Rainbow Air",
-  "country_en": "United States",
-  "alias": "Rainbow Air US"
- },
- {
   "iata": "RN",
   "icao": "RAB",
   "name_en": "Rainbow Air (RAI)",
@@ -2175,15 +1968,6 @@
   "name_zh": "卡姆航空",
   "callsign": "KAMGAR",
   "country_en": "Afghanistan",
-  "alias": ""
- },
- {
-  "iata": "RR",
-  "icao": "RXR",
-  "name_en": "REXAIR VIRTUEL",
-  "name_zh": null,
-  "callsign": "Rexair",
-  "country_en": "France",
   "alias": ""
  },
  {
@@ -2256,24 +2040,6 @@
   "name_zh": null,
   "callsign": "",
   "country_en": "Sweden",
-  "alias": ""
- },
- {
-  "iata": "S0",
-  "icao": "SAL",
-  "name_en": "Spike Airlines",
-  "name_zh": null,
-  "callsign": "Spike Air",
-  "country_en": "United States",
-  "alias": "Aero Spike"
- },
- {
-  "iata": "S1",
-  "icao": "SA1",
-  "name_en": "Serbian Airlines",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Serbia",
   "alias": ""
  },
  {
@@ -2619,15 +2385,6 @@
   "alias": "Turkmenhovayollary"
  },
  {
-  "iata": "T6",
-  "icao": "TP6",
-  "name_en": "Trans Pas Air",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "United States",
-  "alias": ""
- },
- {
   "iata": "T7",
   "icao": "TCU",
   "name_en": "TransGlobal",
@@ -2706,24 +2463,6 @@
   "name_zh": "马来西亚瑞亚",
   "callsign": "",
   "country_en": "",
-  "alias": ""
- },
- {
-  "iata": "TI",
-  "icao": "THI",
-  "name_en": "TransHolding",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Brazil",
-  "alias": "Trans"
- },
- {
-  "iata": "TJ",
-  "icao": "TJA",
-  "name_en": "T.J. Air",
-  "name_zh": null,
-  "callsign": "T.J. Air",
-  "country_en": "United States",
   "alias": ""
  },
  {
@@ -2871,15 +2610,6 @@
   "alias": ""
  },
  {
-  "iata": "U1",
-  "icao": "ABI",
-  "name_en": "Aviabus",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Russia",
-  "alias": ""
- },
- {
   "iata": "U2",
   "icao": "EZY",
   "name_en": "easyJet",
@@ -2994,15 +2724,6 @@
   "name_zh": null,
   "callsign": "UKRAINE MEDITERRANEE",
   "country_en": "Ukraine",
-  "alias": ""
- },
- {
-  "iata": "UG",
-  "icao": "TUI",
-  "name_en": "Tuninter",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Tunisia",
   "alias": ""
  },
  {
@@ -3294,15 +3015,6 @@
   "alias": ""
  },
  {
-  "iata": "VH",
-  "icao": "VNP",
-  "name_en": "Virgin Pacific",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Fiji",
-  "alias": ""
- },
- {
   "iata": "VI",
   "icao": "VDA",
   "name_en": "Volga-Dnepr Airlines",
@@ -3456,15 +3168,6 @@
   "alias": ""
  },
  {
-  "iata": "W1",
-  "icao": "WE1",
-  "name_en": "World Experience Airline",
-  "name_zh": null,
-  "callsign": "WEA",
-  "country_en": "Canada",
-  "alias": "WEA"
- },
- {
   "iata": "W2",
   "icao": "",
   "name_en": "Maastricht Airlines",
@@ -3472,24 +3175,6 @@
   "callsign": "",
   "country_en": "Netherlands",
   "alias": ""
- },
- {
-  "iata": "W3",
-  "icao": "WSS",
-  "name_en": "World Scale Airlines",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "United States",
-  "alias": "World Scale"
- },
- {
-  "iata": "W4",
-  "icao": "WER",
-  "name_en": "AeroWorld ",
-  "name_zh": null,
-  "callsign": "sovet",
-  "country_en": "Russia",
-  "alias": "Sovet Air "
  },
  {
   "iata": "W5",
@@ -3508,15 +3193,6 @@
   "callsign": "WIZZ AIR",
   "country_en": "Hungary",
   "alias": ""
- },
- {
-  "iata": "W7",
-  "icao": "",
-  "name_en": "Austral Brasil",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Brazil",
-  "alias": "Austral Brasil lineas aereas"
  },
  {
   "iata": "W9",
@@ -3654,15 +3330,6 @@
   "alias": ""
  },
  {
-  "iata": "WQ",
-  "icao": "PQW",
-  "name_en": "PanAm World Airways",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "United States",
-  "alias": ""
- },
- {
   "iata": "WR",
   "icao": "HUR",
   "name_en": "hwr",
@@ -3762,15 +3429,6 @@
   "alias": ""
  },
  {
-  "iata": "XB",
-  "icao": "NXB",
-  "name_en": "NEXT Brasil",
-  "name_zh": null,
-  "callsign": "XB",
-  "country_en": "Brazil",
-  "alias": "NEXT"
- },
- {
   "iata": "XE",
   "icao": "BTA",
   "name_en": "ExpressJet",
@@ -3852,15 +3510,6 @@
   "alias": ""
  },
  {
-  "iata": "XP",
-  "icao": "XPT",
-  "name_en": "XPTO",
-  "name_zh": null,
-  "callsign": "XPTO",
-  "country_en": "Portugal",
-  "alias": "XPTO  "
- },
- {
   "iata": "XQ",
   "icao": "SXS",
   "name_en": "SunExpress",
@@ -3904,15 +3553,6 @@
   "callsign": "SKYSTORM",
   "country_en": "Russia",
   "alias": "SkyExpress"
- },
- {
-  "iata": "XX",
-  "icao": "GFY",
-  "name_en": "Greenfly",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Spain",
-  "alias": ""
  },
  {
   "iata": "XY",
@@ -3987,39 +3627,12 @@
   "alias": ""
  },
  {
-  "iata": "YC",
-  "icao": "YCC",
-  "name_en": "Ciel Canadien",
-  "name_zh": null,
-  "callsign": "Ciel",
-  "country_en": "Canada",
-  "alias": ""
- },
- {
   "iata": "YD",
   "icao": "YDD",
   "name_en": "YUANDA",
   "name_zh": "远大",
   "callsign": "",
   "country_en": "",
-  "alias": ""
- },
- {
-  "iata": "YE",
-  "icao": "YEL",
-  "name_en": "Yellowtail",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "United States",
-  "alias": ""
- },
- {
-  "iata": "YH",
-  "icao": "",
-  "name_en": "Yangon Airways Ltd.",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Burma",
   "alias": ""
  },
  {
@@ -4047,15 +3660,6 @@
   "name_zh": "蒙特內哥羅航空",
   "callsign": "MONTAIR",
   "country_en": "Montenegro",
-  "alias": ""
- },
- {
-  "iata": "YO",
-  "icao": "TYS",
-  "name_en": "TransHolding System",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Brazil",
   "alias": ""
  },
  {
@@ -4131,15 +3735,6 @@
   "alias": ""
  },
  {
-  "iata": "YZ",
-  "icao": "YZZ",
-  "name_en": "LSM AIRLINES ",
-  "name_zh": null,
-  "callsign": "Moscow frog",
-  "country_en": "Russia",
-  "alias": "Russian. Yours Air Lines "
- },
- {
   "iata": "Z0",
   "icao": "Z9H",
   "name_en": "All Argentina Express",
@@ -4174,15 +3769,6 @@
   "callsign": "ZOOM",
   "country_en": "Canada",
   "alias": ""
- },
- {
-  "iata": "Z5",
-  "icao": "IIR",
-  "name_en": "INAVIA Internacional",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Argentina",
-  "alias": "Internacional"
  },
  {
   "iata": "Z6",
@@ -4329,15 +3915,6 @@
   "alias": "Apache"
  },
  {
-  "iata": "ZN",
-  "icao": "ZNA",
-  "name_en": "Zenith International Airline",
-  "name_zh": null,
-  "callsign": "ZENITH",
-  "country_en": "Thailand",
-  "alias": "Zenith"
- },
- {
   "iata": "ZP",
   "icao": "ZZZ",
   "name_en": "Zabaykalskii Airlines",
@@ -4365,15 +3942,6 @@
   "alias": ""
  },
  {
-  "iata": "ZT",
-  "icao": "T9P",
-  "name_en": "Tomp Airlines",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Chile",
-  "alias": "Tomp Airlines"
- },
- {
   "iata": "ZV",
   "icao": "VAX",
   "name_en": "V Air",
@@ -4392,30 +3960,12 @@
   "alias": ""
  },
  {
-  "iata": "ZX",
-  "icao": "ZXY",
-  "name_en": "Japan Regio",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Japan",
-  "alias": ""
- },
- {
   "iata": "ZY",
   "icao": "CCO",
   "name_en": "CHINAAIRCARJO",
   "name_zh": "中航货运",
   "callsign": "",
   "country_en": "",
-  "alias": ""
- },
- {
-  "iata": "ZZ",
-  "icao": "",
-  "name_en": "Zz",
-  "name_zh": null,
-  "callsign": "",
-  "country_en": "Belgium",
   "alias": ""
  },
  {
