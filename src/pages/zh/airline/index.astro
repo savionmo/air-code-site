@@ -69,7 +69,7 @@ const PIN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wid
 </div>
 
 <script define:vars={{ DATA:data, lang, PIN, FLAG, LOGO_EXTRA:logoExtra }}>
-const PER=15; let q='', page=1, sort='d';
+const PER=20; let q='', page=1, sort='d';
 const $=id=>document.getElementById(id);
 const T=(zh,en)=>lang==='zh'?zh:en;
 const params=new URLSearchParams(location.search);q=params.get('q')||'';
