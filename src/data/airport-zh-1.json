@@ -1,1 +1,15902 @@
-{"AAA": ["阿纳机场", null], "AAB": ["阿拉贝里机场", null], "AAC": ["阿里什国际机场", null], "AAD": ["阿达多", null], "AAE": ["拉巴赫·比塔特机场", null], "AAF": ["阿巴拉契科拉支线机场", null], "AAG": ["阿拉波蒂机场", null], "AAH": ["亚琛機場", null], "AAI": ["阿拉亚斯机场", null], "AAJ": ["凯安纳机场", null], "AAK": ["阿拉鲁卡机场", null], "AAL": ["奥尔堡机场", null], "AAM": ["马拉马拉机场", null], "AAN": ["艾因国际机场", null], "AAO": ["阿纳科机场", null], "AAP": ["阿吉王爵天猛公普拉诺托国际机场", null], "AAQ": ["阿纳帕机场", null], "AAR": ["奥胡斯机场", null], "AAS": ["阿帕拉普希里机场", null], "AAT": ["阿勒泰机场", null], "AAU": ["阿绍机场", null], "AAV": ["阿拉山谷机场", null], "AAX": ["阿拉沙机场", null], "AAY": ["盖达机场", null], "AAZ": ["克萨尔特南戈机场", null], "ABA": ["阿巴坎国际机场", null], "ABB": ["阿萨巴国际机场", null], "ABC": ["阿尔瓦塞特机场", null], "ABD": ["阿巴丹机场", null], "ABE": ["理海谷国际机场", null], "ABF": ["阿拜昂机场", null], "ABG": ["阿宾登机场", null], "ABH": ["阿尔法机场", null], "ABI": ["阿比林地区机场", null], "ABJ": ["阿必尚国际机场", null], "ABK": ["卡卜里德尔机场", null], "ABL": ["安布勒机场", null], "ABM": ["北半岛机场", null], "ABN": ["阿尔比纳机场", null], "ABO": ["阿博伊索机场", null], "ABP": ["阿塔坎巴机场", null], "ABQ": ["阿尔伯克基", null], "ABR": ["阿伯丁支线机场", null], "ABS": ["阿布辛贝机场", null], "ABT": ["巴哈国内机场", null], "ABU": ["哈里温机场", null], "ABV": ["纳姆迪·阿齐基韦国际机场", null], "ABW": ["阿包机场", null], "ABX": ["奥尔伯里机场", null], "ABY": ["佐治亚西南支线机场", null], "ABZ": ["阿伯丁机场", null], "ACA": ["阿卡普尔科国际机场", null], "ACB": ["安特里姆县机场", null], "ACC": ["科托卡国际机场", null], "ACD": ["阿尔西德斯·费尔南德斯机场", null], "ACE": ["兰萨罗特塞萨尔·曼里克机场", null], "ACF": ["阿拉尔塔里木机场", null], "ACH": ["圣加伦-阿尔滕海恩机场", null], "ACI": ["奥尔德尼机场", null], "ACJ": ["阿努拉德普勒机场", null], "ACK": ["南塔克特纪念机场", null], "ACN": ["阿库尼亚国际机场", null], "ACP": ["什恩德机场", null], "ACR": ["阿拉拉夸拉機場", null], "ACS": ["阿钦斯克机场", null], "ACT": ["韦科支线机场", null], "ACU": ["阿速图波机场", null], "ACV": ["阿克塔", null], "ACX": ["兴义机场", null], "ACY": ["大西洋城国际机场", null], "ACZ": ["扎博勒机场", null], "ADA": ["阿达纳國際機場", null], "ADB": ["伊兹密尔", null], "ADC": ["安达坎贝机场", null], "ADD": ["博莱国际机场", null], "ADE": ["亚丁国际机场", null], "ADF": ["阿德亚曼机场", null], "ADG": ["莱纳维县机场", null], "ADH": ["阿尔丹机场", null], "ADI": ["阿兰迪斯机场", null], "ADJ": ["马尔卡国际机场", null], "ADK": ["埃达克机场", null], "ADL": ["阿德莱德机场", null], "ADM": ["阿德摩尔市立机场", null], "ADO": ["安达穆卡机场", null], "ADP": ["安帕赖机场", null], "ADQ": ["科迪亚克机场", null], "ADR": ["安德鲁斯市立机场", null], "ADS": ["艾迪逊机场", null], "ADT": ["埃达市立机场", null], "ADU": ["阿尔达比勒机场", null], "ADV": ["杜艾因机场", null], "ADW": ["安德鲁斯空军基地", null], "ADX": ["卢赫斯皇家空军基地", null], "ADY": ["奥尔代斯机场", null], "ADZ": ["古斯塔沃·罗哈斯·皮尼利亚国际机场", null], "AEA": ["阿贝马马机场", null], "AEB": ["百色巴马机场", null], "AEG": ["Aek Godang机场", null], "AEH": ["阿贝歇机场", null], "AEI": ["阿尔赫西拉斯直升机场", null], "AEL": ["艾伯特利市立机场", null], "AEO": ["阿尤恩阿特鲁斯机场", null], "AEP": ["乔治·纽伯里机场", null], "AER": ["索契国际机场", null], "AES": ["奧勒松", null], "AET": ["阿拉卡基特机场", null], "AEX": ["亚历山德里亚国际机场 (路易斯安那州)", null], "AEY": ["阿克雷里机场", null], "AFA": ["圣拉斐尔机场 (阿根廷)", null], "AFD": ["艾尔弗雷德港机场", null], "AFL": ["上弗洛雷斯塔机场", null], "AFN": ["杰弗里机场-银牧场", null], "AFO": ["雅富顿市立机场", null], "AFS": ["札拉夫尚机场", null], "AFT": ["阿富塔拉机场", null], "AFW": ["沃斯堡-联盟", null], "AFY": ["阿菲永机场", null], "AGA": ["阿达纳", null], "AGB": ["奥格斯堡机场", null], "AGC": ["阿利根尼县机场", null], "AGD": ["安基机场", null], "AGE": ["旺格奥格机场", null], "AGF": ["阿让-拉加雷讷机场", null], "AGH": ["恩厄尔霍尔姆－赫尔辛堡机场", null], "AGI": ["瓦赫宁恩机场", null], "AGJ": ["粟国机场", null], "AGL": ["瓦尼盖拉机场", null], "AGM": ["塔西拉克直升机场", null], "AGN": ["安贡水上飞机基地", null], "AGO": ["木兰市立机场", null], "AGP": ["马拉加", null], "AGQ": ["阿格里尼翁军用机场", null], "AGR": ["阿格拉机场", null], "AGS": ["奥古斯塔區域機場", null], "AGT": ["瓜拉尼国际机场", null], "AGU": ["赫苏斯·特兰·佩雷多国际机场", null], "AGV": ["奥斯瓦尔多Guevara Mujica机场", null], "AGW": ["阿格纽機場", null], "AGX": ["阿格蒂机场", null], "AGZ": ["阿格内斯机场", null], "AHB": ["艾卜哈地区机场", null], "AHC": ["阿梅迪陆军飞行场", null], "AHD": ["阿德摩尔市中心行政机场", null], "AHE": ["阿亥机场", null], "AHF": ["阿拉珀霍市立机场", null], "AHH": ["埃默里市立机场", null], "AHI": ["阿马哈伊机场", null], "AHJ": ["阿坝红原机场", null], "AHN": ["雅典本·埃普斯机场", null], "AHO": ["费尔蒂利亚-阿爾蓋羅機場", null], "AHU": ["谢里夫·伊德里斯西机场", null], "AHZ": ["阿尔普迪埃兹机场", null], "AIA": ["阿莱恩斯市立机场", null], "AIC": ["埃林拉普拉普艾罗克机场", null], "AID": ["安德森市立机场", null], "AIE": ["艾奥梅机场", null], "AIF": ["阿西斯机场", null], "AIG": ["亚林加机场", null], "AIH": ["艾安姆巴克机场", null], "AII": ["阿里萨比赫机场", null], "AIK": ["艾肯市立机场", null], "AIM": ["艾卢克机场", null], "AIN": ["温赖特机场 (阿拉斯加州)", null], "AIO": ["大西洋市立机场", null], "AIR": ["阿里普阿南机场", null], "AIS": ["阿罗赖岛机场", null], "AIV": ["乔治·唐纳機場", null], "AIY": ["拜德菲尔德机场", null], "AIZ": ["李·C·费因纪念机场", null], "AJA": ["阿雅克肖拿破仑机场", null], "AJF": ["焦夫省国内机场", null], "AJI": ["阿勒机场", null], "AJJ": ["阿克茹特机场", null], "AJK": ["阿拉克机场", null], "AJL": ["伦格普伊机场", null], "AJN": ["昂儒昂机场", null], "AJR": ["阿尔维斯尧尔机场", null], "AJU": ["圣玛利亚机场", null], "AJY": ["阿加德兹国际机场", null], "AKA": ["安康富强机场", null], "AKB": ["阿特卡机场", null], "AKC": ["阿克伦-富尔顿国际机场", null], "AKD": ["阿科拉机场", null], "AKE": ["阿基埃尼机场", null], "AKF": ["库夫拉机场", null], "AKH": ["苏丹王子空军基地", null], "AKI": ["阿基亚克机场", null], "AKJ": ["旭川机场", null], "AKK": ["阿克希奥克机场", null], "AKL": ["奥克兰机场", null], "AKM": ["扎库马机场", null], "AKN": ["鲑鱼王机场", null], "AKO": ["科罗拉多平原支线机场", null], "AKP": ["阿纳克图沃克帕斯机场", null], "AKQ": ["阿斯特拉·克赛特拉空军基地", null], "AKR": ["阿库雷机场", null], "AKS": ["奥基机场", null], "AKT": ["阿科罗提利皇家空军基地", null], "AKU": ["阿克苏红旗坡机场", null], "AKV": ["阿库利维克机场", null], "AKW": ["阿加贾里机场", null], "AKX": ["阿克托比机场", null], "AKY": ["实兑机场", null], "ALA": ["阿拉木图国际机场", null], "ALB": ["奥尔巴尼国际机场", null], "ALC": ["阿利坎特-埃尔切机场", null], "ALD": ["阿莱尔塔机场", null], "ALE": ["阿尔派恩-卡斯帕利斯市立机场", null], "ALF": ["阿尔塔机场", null], "ALG": ["阿尔及尔胡阿里·布迈丁机场", null], "ALH": ["奥尔巴尼机场 (西澳洲)", null], "ALI": ["爱丽斯国际机场", null], "ALJ": ["亚历山大湾机场", null], "ALL": ["阿尔本加机场", null], "ALM": ["阿拉莫戈多白沙区域机场", null], "ALN": ["圣路易斯支线机场", null], "ALO": ["滑铁卢支线机场", null], "ALP": ["阿勒颇国际机场", null], "ALR": ["亚历山大机场", null], "ALS": ["圣路易斯谷地区机场", null], "ALT": ["阿伦克尔机场", null], "ALU": ["阿卢拉机场", null], "ALW": ["瓦拉瓦拉支线机场", null], "ALX": ["汤马斯·C·罗索尔飞行场", null], "ALY": ["阿拉伯堡机场", null], "ALZ": ["Alitak水上飞机基地", null], "AMA": ["里克·赫斯本德阿马里洛国际机场", null], "AMB": ["安比卢贝机场", null], "AMC": ["安提曼机场", null], "AMD": ["萨达尔·瓦拉巴伊·帕特尔国际机场", null], "AMH": ["阿尔巴门奇机场", null], "AMI": ["瑟拉帕朗机场", null], "AMK": ["阿尼马斯机场", null], "AMM": ["阿勒娅王后国际机场", null], "AMN": ["格拉希厄特社區機場", null], "AMO": ["马奥机场", null], "AMP": ["安帕尼希机场", null], "AMQ": ["Pattimura机场", null], "AMS": ["阿姆斯特丹斯希普霍尔机场", null], "AMV": ["阿姆杰尔马机场", null], "AMW": ["艾姆斯市立机场", null], "AMY": ["Ambatomainty机场", null], "ANA": ["安加玛马拉机场", null], "ANB": ["安尼斯敦支线机场", null], "ANC": ["泰德·史蒂文斯安克雷奇国际机场", null], "AND": ["安德森支线机场", null], "ANE": ["昂热-卢瓦尔机场", null], "ANF": ["Cerro Moreno国际机场", null], "ANG": ["昂古莱姆-干邑国际机场", null], "ANI": ["阿尼亚克机场", null], "ANJ": ["扎纳加机场", null], "ANK": ["埃泰姆斯古特空军基地", null], "ANL": ["安杜洛机场", null], "ANM": ["安齐拉巴图机场", null], "ANN": ["安妮特岛机场", null], "ANO": ["安戈谢机场", null], "ANP": ["李机场", null], "ANQ": ["三州斯托本县机场", null], "ANR": ["安特卫普国际机场", null], "ANS": ["安达韦拉斯机场", null], "ANU": ["维尔伯德国际机场", null], "ANV": ["安维克机场", null], "ANW": ["恩兹韦斯支线机场", null], "ANX": ["安德于机场 (安德内斯)", null], "ANY": ["安东尼市立机场", null], "AOC": ["莱比锡-阿尔滕堡机场", null], "AOD": ["阿布德亞機場", null], "AOE": ["哈桑·波拉特坎机场", null], "AOG": ["鞍山腾鳌机场", null], "AOH": ["利马艾伦县机场", null], "AOI": ["安科纳－法尔科纳拉机场", null], "AOJ": ["青森机场", null], "AOK": ["卡尔帕索斯国家机场", null], "AOL": ["帕索德洛斯利布雷斯機場", null], "AOM": ["亚当机场", null], "AOO": ["阿尔图纳", null], "AOP": ["Alférez FAP Alfredo Vladimir Sara Bauer机场", null], "AOR": ["苏丹阿都哈林机场", null], "AOS": ["Amook湾水上飞机基地", null], "AOT": ["奥斯塔谷机场", null], "AOU": ["阿速坡国际机场", null], "APA": ["百周年纪念机场", null], "APB": ["阿波洛机场", null], "APC": ["纳帕县机场", null], "APD": ["阿隆·帕拉卡机场", null], "APF": ["那不勒斯市立机场", null], "APG": ["菲利普斯陆军机场", null], "APH": ["安布罗斯·鲍威尔·希尔陆军飞行场", null], "API": ["路易斯·F·戈梅兹·尼诺上尉空军基地", null], "APJ": ["阿里普兰机场", null], "APK": ["阿帕塔基机场", null], "APL": ["楠普拉机场", null], "APN": ["阿尔皮纳县支线机场", null], "APO": ["安东尼奥·劳丹·贝滕各尔特机场", null], "APU": ["阿普卡拉纳机场", null], "APW": ["法莱奥洛国际机场", null], "APX": ["阿拉蓬加斯机场", null], "APZ": ["萨帕拉机场", null], "AQA": ["阿拉拉夸拉機場", null], "AQB": ["基切机场", null], "AQG": ["天柱山机场", null], "AQI": ["阿勒吉苏马/哈费尔巴廷机场", null], "AQJ": ["侯赛因国王国际机场", null], "AQP": ["罗德里格斯·巴隆国际机场", null], "AQY": ["Girdwood机场", null], "ARA": ["阿加迪亚纳支线机场", null], "ARB": ["安娜堡城市机场", null], "ARC": ["北极村机场", null], "ARD": ["阿洛岛机场", null], "ARE": ["安东尼奥Juarbe Pol机场", null], "ARG": ["沃尔纳特岭支线机场", null], "ARH": ["塔拉吉机场", null], "ARI": ["Chacalluta国际机场", null], "ARJ": ["阿尔索机场", null], "ARK": ["阿鲁沙机场", null], "ARL": ["阿尔利机场", null], "ARM": ["阿米代尔机场", null], "ARN": ["斯德哥尔摩阿兰达机场", null], "ARR": ["上里奥森格尔机场", null], "ART": ["水镇国际机场", null], "ARU": ["阿拉萨图巴机场", null], "ARV": ["湖土机场", null], "ARW": ["阿拉德国际机场", null], "ARY": ["亚拉拉特机场", null], "ARZ": ["恩泽托机场", null], "ASA": ["阿萨布国际机场", null], "ASB": ["萨帕尔穆拉特·尼亚佐夫国际机场", null], "ASC": ["阿森松德瓜拉約斯機場", null], "ASD": ["安德罗斯镇国际机场", null], "ASE": ["阿斯彭-皮特金县机场", null], "ASF": ["纳里马诺沃机场", null], "ASG": ["艾士伯顿机场", null], "ASH": ["纳舒厄机场", null], "ASI": ["阿森松岛机场", null], "ASJ": ["奄美机场", null], "ASK": ["雅穆索戈国际机场", null], "ASL": ["哈里森县机场", null], "ASM": ["阿斯马拉国际机场", null], "ASN": ["塔拉迪加市立机场", null], "ASO": ["阿索萨机场", null], "ASP": ["爱丽斯泉机场", null], "ASQ": ["奥斯汀机场", null], "ASR": ["埃尔基莱特国际机场", null], "AST": ["阿斯托利亚支线机场", null], "ASU": ["西尔维奥·佩蒂罗西国际机场", null], "ASV": ["安博塞利机场", null], "ASW": ["阿斯旺国际机场", null], "ASX": ["约翰·甘迺迪纪念机场", null], "ASY": ["阿什利机场", null], "ATA": ["瓦拉斯机场", null], "ATB": ["阿特巴拉机场", null], "ATC": ["阿瑟镇机场", null], "ATD": ["乌鲁港机场", null], "ATE": ["安特勒斯市立机场", null], "ATF": ["Chachoan机场", null], "ATG": ["巴基斯坦敏哈斯空军基地", null], "ATH": ["雅典埃莱夫塞里奥斯·韦尼泽洛斯国际机场", null], "ATK": ["艾特跨萨克老爱德华·布纳尔纪念机场", null], "ATL": ["哈茨菲尔德－杰克逊亚特兰大国际机场", null], "ATM": ["阿尔塔米拉机场", null], "ATN": ["纳马塔奈机场", null], "ATO": ["哥顿·K·布什机场", null], "ATQ": ["斯里拉姆·达斯梓国际机场", null], "ATR": ["阿塔尔国际机场", null], "ATS": ["阿蒂西亚市立机场", null], "ATT": ["Atmautluak机场", null], "ATU": ["卡斯科湾海岸警卫队基地", null], "ATV": ["阿提机场", null], "ATW": ["阿普尔顿国际机场", null], "ATX": ["阿特巴萨尔机场", null], "ATY": ["沃特敦支线机场", null], "ATZ": ["艾斯尤特国际机场", null], "AUA": ["贝娅特丽克丝女王国际机场", null], "AUC": ["圣地牙哥Pérez Quiroz机场", null], "AUE": ["Abu Rudeis机场", null], "AUF": ["欧塞尔-布朗舍机场", null], "AUG": ["奥古斯塔州立机场", null], "AUH": ["阿布扎比國際機場", null], "AUK": ["阿拉卡纳克机场", null], "AUL": ["奥尔机场", null], "AUM": ["奥斯汀市立机场", null], "AUN": ["奥本机场 (加利福尼亚州)", null], "AUO": ["欧本大学支线机场", null], "AUP": ["阿加温机场", null], "AUQ": ["阿图奥纳机场", null], "AUR": ["欧里亚克-Tronquières机场", null], "AUS": ["Mueller市立机场", null], "AUU": ["欧鲁昆机场", null], "AUW": ["沃索市区机场", null], "AUX": ["阿拉瓜伊纳机场", null], "AUY": ["阿纳托姆机场", null], "AUZ": ["奥罗拉市立机场", null], "AVA": ["黄果树机场", null], "AVB": ["阿维亚诺空军基地", null], "AVI": ["马克西莫·戈麦斯机场", null], "AVK": ["阿尔拜赫雷机场", null], "AVL": ["阿什维尔", null], "AVN": ["阿维尼翁-普罗旺斯机场", null], "AVO": ["埃文帕克行政机场", null], "AVP": ["威尔克斯-巴里/斯克兰顿国际机场", null], "AVV": ["阿瓦隆机场", null], "AVW": ["马拉纳支线机场", null], "AVX": ["卡塔利娜机场", null], "AWA": ["阿瓦萨机场", null], "AWB": ["阿瓦巴机场", null], "AWD": ["阿尼瓦机场", null], "AWK": ["威克岛飞行场", null], "AWM": ["西孟菲斯市立机场", null], "AWZ": ["阿瓦士机场", null], "AXA": ["Clayton J. Lloyd国际机场", null], "AXB": ["Maxson飞行场", null], "AXC": ["阿拉马克机场", null], "AXD": ["亚历山德鲁波利斯德谟克利特国际机场", null], "AXF": ["阿拉善左旗巴彦浩特机场", null], "AXG": ["阿尔戈纳市立机场", null], "AXJ": ["天草飞行场", null], "AXK": ["阿塔格机场", null], "AXM": ["埃尔埃登国际机场", null], "AXN": ["亚历山德里亚市立机场", null], "AXP": ["斯普林波因特机场", null], "AXR": ["阿鲁图阿机场", null], "AXS": ["阿尔特斯/石英山支线机场", null], "AXT": ["秋田机场", null], "AXU": ["阿克苏姆机场", null], "AXV": ["尼尔·阿姆斯特朗机场", null], "AXX": ["天使火机场", null], "AYA": ["阿亚佩尔机场", null], "AYH": ["奥尔康伯里皇家空军基地", null], "AYJ": ["马哈里希瓦尔米基国际机场", null], "AYK": ["阿尔卡雷克机场", null], "AYN": ["安阳殷都机场", null], "AYO": ["Juan de Ayolas机场", null], "AYP": ["Coronel FAP Alfredo Mendívil Duarte机场", null], "AYQ": ["艾爾斯岩機場", null], "AYS": ["韦克罗斯-韦尔县机场", null], "AYT": ["安塔利亚机场", null], "AYU": ["Aiyura机场", null], "AYW": ["Ayawasi机场", null], "AYZ": ["Zahn's机场", null], "AZA": ["凤凰城-梅萨关口机场", null], "AZD": ["什伊德斯道格伊机场", null], "AZI": ["Al Bateen行政机场", null], "AZN": ["安集延机场", null], "AZO": ["卡拉马祖/巴特尔克里克国际机场", null], "AZP": ["豪尔赫·吉梅内斯·坎图国家机场", null], "AZR": ["Touat-Cheikh Sidi Mohamed Belkebir机场", null], "AZS": ["萨马纳埃尔卡泰国际机场", null], "AZZ": ["安布里什机场", null], "BAB": ["Beale空军基地", null], "BAD": ["巴克斯代尔空军基地", null], "BAE": ["巴瑟洛内特-圣蓬斯机场", null], "BAF": ["韦斯特菲尔德-Barnes支线机场", null], "BAG": ["Loakan机场", null], "BAH": ["巴林国际机场", null], "BAL": ["巴特曼机场", null], "BAM": ["巴特尔芒廷机场", null], "BAN": ["巴松戈機場", null], "BAQ": ["巴蘭幾亞国际机场", null], "BAR": ["琼海博鳌机场", null], "BAS": ["巴拉莱机场", null], "BAT": ["巴雷图斯机场", null], "BAV": ["包头东河机场", null], "BAX": ["巴尔瑙尔机场", null], "BAY": ["马拉穆列什国际机场", null], "BAZ": ["巴塞洛斯机场", null], "BBA": ["巴尔马塞达机场", null], "BBB": ["本森市机场 (明尼苏达州)", null], "BBC": ["贝城市机场", null], "BBD": ["Curtis飞行场", null], "BBG": ["布塔里塔里机场", null], "BBH": ["施特拉爾松德-巴爾特機場", null], "BBI": ["布巴内什瓦尔国际机场", null], "BBJ": ["比特堡機場", null], "BBK": ["卡萨内机场", null], "BBL": ["Ballera机场", null], "BBM": ["马德望机场", null], "BBN": ["巴里奥机场", null], "BBO": ["柏培拉机场", null], "BBP": ["本布里奇机场", null], "BBQ": ["科德林顿机场", null], "BBS": ["黑丛机场", null], "BBT": ["贝贝拉蒂机场", null], "BBU": ["布加勒斯特伯尼亚萨－奥雷尔·弗拉伊库国际机场", null], "BBW": ["布罗肯鲍机场", null], "BBX": ["翼飞行场", null], "BBY": ["班巴里机场", null], "BBZ": ["赞比西机场", null], "BCA": ["Gustavo Rizo机场", null], "BCB": ["维珍尼亚科技蒙哥马利行政机场", null], "BCC": ["熊溪3机场", null], "BCD": ["描戈律锡莱国际机场", null], "BCE": ["布莱斯峡谷机场", null], "BCF": ["布卡机场 (中非共和国)", null], "BCH": ["包考机场", null], "BCI": ["巴卡尔丁机场", null], "BCL": ["科罗拉多酒吧机场", null], "BCM": ["巴克乌国际机场", null], "BCN": ["巴塞罗那机场", null], "BCO": ["金卡机场", null], "BCS": ["南方水上机场", null], "BCT": ["博卡拉顿机场", null], "BCW": ["本盖鲁阿岛机场", null], "BDA": ["百慕达国际机场", null], "BDB": ["班德堡机场", null], "BDD": ["巴都岛机场", null], "BDE": ["包地特国际机场", null], "BDG": ["布兰丁市机场", null], "BDH": ["伦格港机场", null], "BDI": ["伯德岛机场", null], "BDJ": ["沙姆斯丁努尔国际机场", null], "BDK": ["索科机场", null], "BDL": ["布拉德利国际机场", null], "BDM": ["班德尔马机场", null], "BDO": ["萬隆國際機場", null], "BDP": ["巴德拉普尔机场", null], "BDQ": ["巴罗达机场", null], "BDR": ["西科尔斯基纪念机场", null], "BDS": ["布林迪西/卡萨莱机场", null], "BDT": ["戈巴多莱机场", null], "BDU": ["Bardufoss机场", null], "BDX": ["布罗德斯机场", null], "BDY": ["班登州立机场", null], "BEB": ["外赫布里底群岛本贝丘拉（BEB）", null], "BEC": ["Beech工厂机场", null], "BED": ["汉斯科姆菲尔德", null], "BEF": ["布卢菲尔兹机场", null], "BEG": ["贝尔格莱德尼古拉·特斯拉机场", null], "BEH": ["西南密歇根支线机场", null], "BEI": ["贝卡机场", null], "BEJ": ["Kalimarau机场", null], "BEK": ["巴雷利机场", null], "BEL": ["贝伦", null], "BEM": ["贝尼迈拉勒机场", null], "BEN": ["贝尼纳国际机场", null], "BEO": ["贝尔蒙特机场", null], "BEP": ["贝拉里机场", null], "BEQ": ["霍宁顿皇家空军", null], "BER": ["柏林勃兰登堡机场", null], "BES": ["布雷斯特-布列塔尼机场", null], "BET": ["伯特利机场", null], "BEU": ["贝杜里机场", null], "BEV": ["贝尔谢巴机场", null], "BEW": ["贝拉机场", null], "BEX": ["本森皇家空军基地", null], "BEY": ["贝鲁特－拉菲克·哈里里国际机场", null], "BEZ": ["贝鲁岛机场", null], "BFD": ["布拉德福德支线机场", null], "BFG": ["Bullfrog盆地机场", null], "BFH": ["库里奇巴机场", null], "BFI": ["波音飞行场", null], "BFJ": ["毕节飞雄机场", null], "BFK": ["柏克莱空军基地", null], "BFL": ["贝克斯菲尔德", null], "BFM": ["莫比尔市区机场", null], "BFN": ["布隆方丹机场", null], "BFO": ["水牛岭机场", null], "BFP": ["比佛县机场", null], "BFQ": ["皮尼亚港机场", null], "BFR": ["维吉尔·葛利森市立机场", null], "BFS": ["贝尔法斯特国际机场", null], "BFT": ["博福特海军陆战队航空站", null], "BFU": ["蚌埠仁和集机场", null], "BFV": ["武里南机场", null], "BFW": ["西迪贝勒阿巴斯机场", null], "BFX": ["巴富萨姆机场", null], "BFY": ["蚌埠滕湖机场", null], "BGA": ["帕洛内格罗国际机场", null], "BGC": ["布拉干薩機場", null], "BGD": ["哈钦森县机场", null], "BGE": ["迪卡特县工厂飞行公园", null], "BGF": ["班吉－姆波科国际机场", null], "BGG": ["宾格尔机场", null], "BGH": ["Abbaye机场", null], "BGI": ["布里奇敦国际机场", null], "BGM": ["宾汉姆顿机场", null], "BGN": ["白戈拉机场", null], "BGO": ["卑尔根机场", null], "BGQ": ["大湖机场", null], "BGR": ["班戈国际机场", null], "BGT": ["巴格达机场", null], "BGU": ["班加苏机场", null], "BGW": ["巴格达国际机场", null], "BGX": ["Comandante Gustavo Kraemer机场", null], "BGY": ["奥廖阿尔塞廖国际机场", null], "BGZ": ["布拉加机场", null], "BHB": ["汉考克县-巴港机场", null], "BHD": ["乔治·贝斯特贝尔法斯特城市机场", null], "BHE": ["布伦亨机场", null], "BHH": ["比沙堡本地机场", null], "BHI": ["Comandante Espora机场", null], "BHJ": ["普杰机场", null], "BHK": ["布哈拉国际机场", null], "BHL": ["天使湾机场", null], "BHM": ["伯明翰－沙特尔斯沃思国际机场", null], "BHN": ["Beihan机场", null], "BHO": ["拉贾博杰机场", null], "BHP": ["博傑布爾機場", null], "BHQ": ["布罗肯希尔机场", null], "BHR": ["婆羅多布爾機場", null], "BHS": ["巴瑟斯特机场 (新南威尔士州)", null], "BHU": ["巴夫那加尔机场", null], "BHV": ["巴哈瓦爾布爾機場", null], "BHX": ["伯明翰机场", null], "BHY": ["北海福成机场", null], "BIA": ["巴斯蒂亚机场", null], "BIB": ["拜多亚机场", null], "BID": ["布洛克岛州立机场", null], "BIE": ["比阿特丽斯市立机场", null], "BIF": ["Biggs陆军飞行场", null], "BIG": ["Allen陆军飞行场", null], "BIH": ["东山支线机场", null], "BII": ["比基尼环礁机场", null], "BIK": ["Frans Kaisiepo机场", null], "BIL": ["比灵斯", null], "BIM": ["南比米尼机场", null], "BIN": ["巴米扬机场", null], "BIO": ["毕尔巴鄂机场", null], "BIQ": ["比亚里茨", null], "BIR": ["比拉德訥格爾机场", null], "BIS": ["俾斯麦市立机场", null], "BIU": ["比尔德达勒机场", null], "BIV": ["布里亚机场", null], "BIX": ["凯斯勒空军基地", null], "BJA": ["Soummam – Abane Ramdane机场", null], "BJB": ["博季努尔德机场", null], "BJC": ["洛基山脉大都会机场", null], "BJF": ["博茨菲尤尔机场", null], "BJH": ["巴章机场", null], "BJI": ["伯米吉支线机场", null], "BJJ": ["韦恩县机场 (俄亥俄州)", null], "BJK": ["Benjina机场", null], "BJL": ["班珠尔国际机场", null], "BJM": ["布琼布拉国际机场", null], "BJO": ["贝尔梅霍机场", null], "BJP": ["布拉干薩-保利斯塔機場", null], "BJR": ["巴赫达尔机场", null], "BJT": ["本托特河机场", null], "BJU": ["巴朱拉机场", null], "BJV": ["米拉斯-博德鲁姆机场", null], "BJW": ["Turelelo Soa机场", null], "BJX": ["德尔巴乔国际机场", null], "BJY": ["Batajnica空军基地", null], "BJZ": ["巴达霍斯机场", null], "BKA": ["彼科沃机场", null], "BKB": ["比卡内尔机场", null], "BKC": ["巴克兰机场", null], "BKE": ["贝克城市立机场", null], "BKG": ["布兰森机场", null], "BKH": ["太平洋导弹射程设施", null], "BKI": ["哥打基纳巴卢国际机场", null], "BKJ": ["博凯Baralande机场", null], "BKK": ["素万那普机场", null], "BKL": ["克里夫兰Burke湖畔机场", null], "BKM": ["巴克拉兰机场", null], "BKO": ["巴马科国际机场", null], "BKQ": ["布雷蔻機場", null], "BKR": ["博科罗机场", null], "BKS": ["法特玛瓦蒂·苏加诺机场", null], "BKT": ["黑石陆军飞行场", null], "BKW": ["罗利县纪念机场", null], "BKX": ["布鲁金斯支线机场", null], "BKY": ["卡武穆机场", null], "BKZ": ["布科巴机场", null], "BLA": ["何塞·安东尼奥·安索阿特吉将军国际机场", null], "BLB": ["巴拿马太平洋国际机场", null], "BLC": ["巴里机场 (喀麦隆)", null], "BLD": ["博尔德城市立机场", null], "BLE": ["达拉机场", null], "BLF": ["默瑟县机场 (西维珍尼亚州)", null], "BLG": ["贝拉加机场", null], "BLH": ["布莱斯机场", null], "BLI": ["贝灵厄姆", null], "BLJ": ["Mostépha Ben Boulaid机场", null], "BLK": ["黑池机场", null], "BLL": ["比隆", null], "BLM": ["蒙茅斯行政机场", null], "BLN": ["贝纳拉机场", null], "BLQ": ["波隆纳机场", null], "BLR": ["肯佩高达国际机场", null], "BLT": ["黑水机场", null], "BLU": ["蓝峡谷-奈亚克机场", null], "BLV": ["斯科特空军基地", null], "BLW": ["贝莱德文机场", null], "BLX": ["贝卢诺机场", null], "BLY": ["贝尔马利特机场", null], "BLZ": ["奇莱卡国际机场", null], "BMA": ["斯德哥尔摩布罗马机场", null], "BMB": ["奔巴机场", null], "BMC": ["布里格姆城机场", null], "BMD": ["贝卢-齐里比希纳机场", null], "BME": ["布鲁姆", null], "BMF": ["巴库马机场", null], "BMG": ["门罗县机场 (印第安纳州)", null], "BMI": ["中伊利诺伊支线机场", null], "BMK": ["博尔库姆飞行场", null], "BML": ["柏林支线机场", null], "BMM": ["比塔姆机场", null], "BMO": ["八莫机场", null], "BMT": ["博蒙特市立机场", null], "BMU": ["苏丹穆罕默德·萨拉胡丁机场", null], "BMV": ["邦美蜀机场", null], "BMW": ["Bordj Mokhtar机场", null], "BMX": ["大山空军基地", null], "BMY": ["阿尔岛-瓦拉机场", null], "BNA": ["纳什维尔国际机场", null], "BNB": ["博恩代机场", null], "BNC": ["贝尼机场", null], "BND": ["阿巴斯港国际机场", null], "BNE": ["布里斯班机场", null], "BNG": ["班宁市立机场", null], "BNI": ["貝寧機場", null], "BNJ": ["波恩火车总站", null], "BNK": ["巴利纳机场", null], "BNL": ["巴恩韦尔支线机场", null], "BNN": ["布伦讷于松机场", null], "BNO": ["柏恩斯市立机场", null], "BNP": ["本努机场", null], "BNR": ["邦福拉机场", null], "BNS": ["巴里纳斯机场", null], "BNW": ["布恩市立机场", null], "BNX": ["巴尼亚卢卡国际机场", null], "BNY": ["贝罗纳机场", null], "BOA": ["博马机场", null], "BOB": ["博拉博拉岛机场", null], "BOC": ["博卡斯德尔托罗-科隆岛国际机场", null], "BOD": ["波尔多", null], "BOE": ["本吉机场", null], "BOF": ["博林空军基地", null], "BOG": ["埃尔多拉多国际机场", null], "BOH": ["伯恩茅斯机场", null], "BOI": ["博伊西机场", null], "BOJ": ["布尔加斯机场", null], "BOK": ["布鲁金斯机场", null], "BOM": ["贾特拉帕蒂·希瓦吉国际机场", null], "BON": ["佛林明哥国际机场", null], "BOO": ["博德机场", null], "BOP": ["布阿尔机场", null], "BOR": ["博胶国际机场", null], "BOS": ["爱德华·劳伦斯·洛根将军国际机场", null], "BOT": ["Bosset机场", null], "BOU": ["布爾日機場", null], "BOW": ["巴托市立机场", null], "BOX": ["Borroloola机场", null], "BOY": ["博博迪乌拉索机场", null], "BOZ": ["博祖姆机场", null], "BPC": ["巴门达机场", null], "BPE": ["秦皇岛北戴河机场", null], "BPG": ["巴拉-杜加萨斯机场", null], "BPH": ["比斯利格机场", null], "BPI": ["Miley纪念飞行场", null], "BPK": ["Biangabip机场", null], "BPL": ["阿拉山口机场", null], "BPM": ["Begumpet机场", null], "BPN": ["苏丹阿吉·穆罕默德·苏莱曼·瑟宾甘国际机场", null], "BPS": ["塞古罗港机场", null], "BPT": ["杰克·布鲁克斯区域机场", null], "BPX": ["昌都邦达机场", null], "BPY": ["贝萨兰皮机场", null], "BQA": ["Juan C. Angara博士机场", null], "BQB": ["Busselton支线机场", null], "BQE": ["布巴克机场", null], "BQG": ["博戈罗季茨科耶机场", null], "BQH": ["伦敦比根希尔机场", null], "BQJ": ["Batagay机场", null], "BQK": ["不伦瑞克金群岛机场", null], "BQL": ["Boulia机场", null], "BQN": ["拉斐尔·埃尔南德斯機場", null], "BQO": ["Tehini机场", null], "BQQ": ["巴拉机场", null], "BQS": ["伊格纳耶沃机场", null], "BQT": ["布列斯特机场", null], "BQU": ["J. F. Mitchell机场", null], "BQW": ["Balgo山机场", null], "BRA": ["巴雷拉斯机场", null], "BRB": ["巴雷里尼亚斯机场", null], "BRC": ["圣卡洛斯-德巴里洛切机场", null], "BRD": ["布雷納德湖支線機場", null], "BRE": ["不来梅机场", null], "BRI": ["约翰·保罗二世机场", null], "BRK": ["Bourke机场", null], "BRL": ["艾奥瓦州东南地区机场", null], "BRM": ["哈辛托·拉拉国际机场", null], "BRN": ["伯尔尼－贝尔普机场", null], "BRO": ["布朗斯维尔/南帕德雷岛国际机场", null], "BRQ": ["布爾諾Tuřany機場", null], "BRR": ["巴拉机场", null], "BRS": ["布里斯托尔（BRS）", null], "BRT": ["巴瑟斯特岛机场", null], "BRU": ["布鲁塞尔机场", null], "BRV": ["不来梅哈芬机场", null], "BRW": ["Wiley Post–Will Rogers纪念机场", null], "BRX": ["María Montez国际机场", null], "BRY": ["Samuels飞行场", null], "BSA": ["班达卡西姆国际机场", null], "BSB": ["巴西利亚－儒塞利诺·库比契克总统国际机场", null], "BSC": ["José Celestino Mutis机场", null], "BSD": ["保山机场", null], "BSE": ["士马丹机场", null], "BSG": ["巴塔机场", null], "BSJ": ["Bairnsdale机场", null], "BSK": ["比斯克拉机场", null], "BSL": ["巴塞尔－米卢斯－弗赖堡欧洲机场", null], "BSM": ["Bishe Kola空军基地", null], "BSN": ["博桑戈阿机场", null], "BSO": ["巴士古机场", null], "BSP": ["Bensbach机场", null], "BSQ": ["比斯比市立机场", null], "BSR": ["巴士拉国际机场", null], "BST": ["Bost机场", null], "BSU": ["巴桑库苏机场", null], "BSW": ["Boswell湾机场", null], "BSX": ["勃生机场", null], "BSY": ["巴尔代雷机场", null], "BSZ": ["玛纳斯国际机场", null], "BTA": ["贝尔图阿机场", null], "BTB": ["Bétou机场", null], "BTC": ["巴提卡洛阿机场", null], "BTE": ["歇尔布罗国际机场", null], "BTF": ["空中花园机场", null], "BTG": ["Batangafo机场", null], "BTH": ["韩那丁国际机场", null], "BTI": ["巴特岛长距雷达站机场", null], "BTJ": ["班达亚齐机场", null], "BTK": ["布拉茨克机场", null], "BTL": ["W. K. Kellogg机场", null], "BTM": ["Bert Mooney机场", null], "BTN": ["马尔伯勒县喷射机机场", null], "BTO": ["波多巴西机场", null], "BTP": ["匹兹堡-巴特勒区域机场", null], "BTQ": ["布塔雷机场", null], "BTR": ["巴吞鲁日大都会机场", null], "BTS": ["布拉提斯拉瓦机场", null], "BTT": ["贝特尔斯机场", null], "BTU": ["民都鲁机场", null], "BTV": ["伯灵顿", null], "BTW": ["巴图里新机场", null], "BTY": ["Beatty机场", null], "BUA": ["布卡机场", null], "BUC": ["伯克敦机场", null], "BUD": ["布达佩斯李斯特·费伦茨国际机场", null], "BUE": ["布宜诺斯艾利斯", null], "BUF": ["布法罗尼亚加拉国际机场", null], "BUI": ["Bokondini机场", null], "BUJ": ["布萨达机场", null], "BUK": ["Albuq机场", null], "BUL": ["布洛洛机场", null], "BUN": ["Gerardo Tobar López机场", null], "BUO": ["布拉奥机场", null], "BUP": ["巴廷达机场", null], "BUQ": ["Joshua Mqabuko Nkomo国际机场", null], "BUR": ["柏本克", null], "BUS": ["巴统国际机场", null], "BUT": ["Bathpalathang机场", null], "BUU": ["麻拉邦鄂机场", null], "BUW": ["巴务巴务机场", null], "BUX": ["布尼亚机场", null], "BUZ": ["布什尔机场", null], "BVA": ["博韦", null], "BVB": ["博阿维斯塔国际机场", null], "BVC": ["阿里斯蒂德斯·佩雷拉国际机场", null], "BVE": ["布里夫-苏亚克机场", null], "BVG": ["贝勒沃格机场", null], "BVH": ["维列纳机场", null], "BVI": ["伯兹维尔机场", null], "BVK": ["瓦卡拉赫机场", null], "BVO": ["巴特尔斯维尔市立机场", null], "BVR": ["Esperadinha机场", null], "BVS": ["布雷韦斯机场", null], "BVU": ["Beluga机场", null], "BVV": ["布列韦斯特尼克机场", null], "BVX": ["贝茨维尔支线机场", null], "BVY": ["贝佛利市立机场", null], "BWA": ["Gautam大佛机场", null], "BWB": ["巴罗岛机场", null], "BWC": ["布劳利市立机场", null], "BWD": ["布朗伍德支线机场", null], "BWE": ["不伦瑞克机场", null], "BWF": ["巴罗/Walney岛机场", null], "BWG": ["鲍灵格林-沃伦县支线机场", null], "BWH": ["北海空军基地", null], "BWI": ["巴尔的摩/华盛顿瑟古德·马歇尔国际机场", null], "BWK": ["布拉奇机场", null], "BWL": ["布莱克韦尔-通卡瓦市立机场", null], "BWM": ["鲍曼市立机场", null], "BWN": ["文莱国际机场", null], "BWO": ["巴拉科沃机场", null], "BWQ": ["布雷沃里納機場", null], "BWU": ["班克斯镇机场", null], "BWW": ["Las Brujas机场 (古巴)", null], "BWX": ["Blimbingsari机场", null], "BXB": ["Babo机场", null], "BXD": ["Bade机场", null], "BXE": ["巴克尔机场", null], "BXG": ["本迪戈机场 (维多利亚州)", null], "BXH": ["巴尔喀什机场", null], "BXI": ["本贾利机场", null], "BXJ": ["Boraldai机场", null], "BXK": ["巴克艾市立机场", null], "BXM": ["Batom机场", null], "BXN": ["博德鲁姆-Imsik机场", null], "BXO": ["布奥克斯机场", null], "BXP": ["比亚瓦-波德拉斯卡机场", null], "BXR": ["巴姆机场", null], "BXS": ["Borrego谷机场", null], "BXT": ["PT Badak邦唐机场", null], "BXU": ["武端机场", null], "BXV": ["布雷茲達斯維克機場", null], "BXW": ["巴伟安岛", null], "BXX": ["博拉马机场", null], "BYB": ["Dibba机场", null], "BYC": ["亚奎瓦机场", null], "BYD": ["貝達機場 (也門)", null], "BYF": ["阿尔贝-皮卡第机场", null], "BYH": ["阿肯色国际机场", null], "BYI": ["伯利市立机场", null], "BYJ": ["贝雅机场", null], "BYK": ["布瓦凯机场", null], "BYM": ["卡洛斯·曼努埃尔·德·塞斯佩德斯机场", null], "BYN": ["巴彦洪戈尔机场", null], "BYO": ["博尼塔机场", null], "BYP": ["Barimunya机场", null], "BYQ": ["布纽机场", null], "BYR": ["莱斯机场", null], "BYS": ["自行车湖陆军飞行场", null], "BYT": ["班特里机场", null], "BYU": ["Bindlacher Berg机场", null], "BZA": ["博南萨机场", null], "BZB": ["巴扎鲁托岛机场", null], "BZC": ["Umberto Modiano机场", null], "BZD": ["巴尔拉纳德机场", null], "BZE": ["伯利茲市", null], "BZF": ["Benton飞行场", null], "BZG": ["比得哥什", null], "BZI": ["巴勒克埃西尔机场", null], "BZJ": ["亳州机场", null], "BZK": ["布良斯克国际机场", null], "BZL": ["巴里萨尔", null], "BZN": ["博兹曼黄石国际机场", null], "BZO": ["波尔查诺机场", null], "BZR": ["贝济耶机场", null], "BZU": ["布塔Zega机场", null], "BZV": ["马亚-马亚国际机场", null], "BZX": ["巴中机场", null], "BZY": ["伯尔兹国际机场", null], "BZZ": ["布赖兹诺顿皇家空军基地", null], "CAB": ["卡宾达机场", null], "CAC": ["卡斯卡韦尔机场", null], "CAD": ["韦克斯福德县机场", null], "CAE": ["哥伦比亚（美国）", null], "CAF": ["卡拉瓦里机场", null], "CAG": ["卡利亚里-埃尔马斯机场", null], "CAH": ["金瓯机场", null], "CAI": ["开罗国际机场", null], "CAJ": ["Canaima机场", null], "CAK": ["阿克伦", null], "CAL": ["坎贝尔城（CAL）", null], "CAM": ["卡米里机场", null], "CAN": ["广州白云国际机场", "广州"], "CAO": ["克莱顿市立机场", null], "CAP": ["乌戈·查维兹国际机场", null], "CAQ": ["胡安·H·怀特机场", null], "CAR": ["卡里布市立机场", null], "CAS": ["卡萨布兰卡-安发机场", null], "CAU": ["卡鲁阿鲁机场", null], "CAV": ["卡宗博机场", null], "CAW": ["Bartolomeu Lysandro机场", null], "CAX": ["卡莱尔湖区域机场", null], "CAY": ["开云─罗尚博国际机场", null], "CAZ": ["科巴机场", null], "CBB": ["乔治·维尔斯特曼国际机场", null], "CBD": ["卡尔尼科巴空军基地", null], "CBE": ["大坎伯兰支线机场", null], "CBF": ["康瑟尔布拉夫斯市立机场", null], "CBG": ["剑桥机场", null], "CBH": ["Boudghene Ben Ali Lotfi机场", null], "CBJ": ["卡沃罗霍机场", null], "CBK": ["科尔比市立机场", null], "CBL": ["Tomás de Heres机场", null], "CBM": ["哥伦布空军基地", null], "CBN": ["Penggung机场", null], "CBO": ["哥打巴托机场", null], "CBP": ["科英布拉机场", null], "CBQ": ["玛加丽特·埃克波国际机场", null], "CBR": ["坎培拉国际机场", null], "CBS": ["Oro Negro机场", null], "CBT": ["卡通布拉机场", null], "CBU": ["科特布斯-Drewitz机场", null], "CBV": ["科万机场", null], "CBX": ["康多博林机场", null], "CCB": ["有线机场", null], "CCC": ["科科島机场", null], "CCE": ["首都国际机场 (埃及)", null], "CCF": ["卡爾卡松機場", null], "CCH": ["小智利飞行场", null], "CCI": ["康科迪亚机场", null], "CCJ": ["科泽科德", null], "CCK": ["科科斯机场", null], "CCL": ["钦奇拉机场", null], "CCM": ["Diomício Freitas机场", null], "CCN": ["恰赫恰兰机场", null], "CCP": ["Carriel Sur国际机场", null], "CCR": ["布坎南飞行场机场", null], "CCS": ["迈克蒂亚西蒙·玻利瓦尔国际机场", null], "CCT": ["Colonia Catriel机场", null], "CCU": ["内塔吉·苏巴斯·钱德拉·鲍斯国际机场", null], "CCV": ["克雷格湾机场", null], "CCW": ["考厄尔机场", null], "CCY": ["东北艾奥瓦支线机场", null], "CCZ": ["Chub岛国际机场", null], "CDB": ["冷湾机场", null], "CDC": ["雪松城支線機場", null], "CDE": ["承德机场", null], "CDG": ["巴黎夏尔·戴高乐机场", null], "CDH": ["Harrell飞行场", null], "CDI": ["伊塔佩米林河畔卡舒埃鲁机场", null], "CDJ": ["康塞桑杜阿拉瓜亚机场", null], "CDK": ["George T. Lewis机场", null], "CDN": ["伍德沃德飞行场", null], "CDP": ["卡达帕机场", null], "CDR": ["沙德伦市立机场", null], "CDS": ["柴尔德里斯市立机场", null], "CDT": ["卡斯特利翁-橙花海岸机场", null], "CDU": ["卡姆登机场 (新南威尔斯州)", null], "CDW": ["艾塞克斯县机场", null], "CDY": ["Cagayan de Sulu机场", null], "CEA": ["Cessna飞行场", null], "CEB": ["麦克坦－宿务国际机场", null], "CEC": ["克雷森特城", null], "CED": ["塞杜纳机场", null], "CEE": ["切列波韦茨机场", null], "CEF": ["韦斯托弗空军储备基地", null], "CEG": ["哈登机场", null], "CEH": ["Chelinda机场", null], "CEI": ["清莱国际机场", null], "CEK": ["车里雅宾斯克机场", null], "CEM": ["中央机场", null], "CEN": ["奥夫雷贡城国际机场", null], "CEO": ["瓦库昆戈机场", null], "CEP": ["康塞普西翁机场", null], "CEQ": ["坎城-芒代利厄机场", null], "CER": ["瑟堡-莫佩尔蒂机场", null], "CES": ["塞斯诺克机场", null], "CET": ["绍莱Le Pontreau机场", null], "CEU": ["奥康尼县支线机场", null], "CEV": ["Mettel飞行场", null], "CEW": ["Bob Sikes机场", null], "CEY": ["穆雷-卡洛威县机场", null], "CEZ": ["科尔特斯市立机场", null], "CFB": ["卡波弗里奥国际机场", null], "CFC": ["卡萨多尔机场", null], "CFD": ["Coulter飞行场", null], "CFE": ["克萊蒙費朗奥弗涅機場", null], "CFF": ["Cafunfo机场", null], "CFG": ["Jaime González机场", null], "CFN": ["多尼戈尔机场", null], "CFQ": ["克雷斯顿机场", null], "CFR": ["卡昂-卡尔皮凯机场", null], "CFS": ["科夫斯港机场", null], "CFT": ["格林利县机场", null], "CFU": ["克基拉岛扬尼斯·卡波迪斯特里亚斯国际机场", null], "CFV": ["Coffeyville市立机场", null], "CGA": ["克雷格水上飞机基地", null], "CGB": ["库亚巴国际机场", null], "CGC": ["告士打角机场", null], "CGD": ["常德桃花源机场", null], "CGE": ["剑桥-多彻斯特机场", null], "CGF": ["凯霍加县机场", null], "CGH": ["孔戈尼亚斯/圣保罗机场", null], "CGI": ["开普吉拉多支线机场", null], "CGJ": ["Kasompe机场", null], "CGK": ["苏加诺－哈达国际机场", null], "CGM": ["甘米银", null], "CGN": ["科隆/波恩机场", null], "CGO": ["郑州新郑国际机场", "郑州"], "CGP": ["沙赫阿马纳国际机场", null], "CGQ": ["长春龙嘉国际机场", null], "CGR": ["大坎普国际机场", null], "CGS": ["书院公园机场", null], "CGY": ["Laguindingan国际机场", null], "CGZ": ["卡萨格兰德市立机场", null], "CHA": ["查塔努加大都会机场", null], "CHB": ["Chilas机场", null], "CHC": ["克赖斯特彻奇国际机场", null], "CHF": ["镇海飞行场", null], "CHG": ["朝阳机场", null], "CHH": ["查查波亚斯机场", null], "CHI": ["芝加哥", null], "CHJ": ["奇平加机场", null], "CHK": ["奇克谢市立机场", null], "CHL": ["查利斯机场", null], "CHM": ["Tnte. FAP Jaime Montreuil Morales机场", null], "CHN": ["全州机场", null], "CHO": ["夏洛茨维尔-阿尔伯马尔机场", null], "CHP": ["圆形温泉机场", null], "CHQ": ["哈尼亚扬尼斯·达斯卡洛伊安尼斯国际机场", null], "CHR": ["沙托鲁中央机场", null], "CHS": ["查尔斯顿", null], "CHT": ["查塔姆群岛机场", null], "CHU": ["Chuathbaluk机场", null], "CHV": ["查韦斯机场", null], "CHX": ["钱吉诺拉\"Capitán Manuel Niño\"国际机场", null], "CHY": ["舒瓦瑟尔湾机场", null], "CHZ": ["奇洛昆州立机场", null], "CIA": ["罗马钱皮诺机场", null], "CIC": ["奇科地区机场", null], "CID": ["爱荷华城", null], "CIF": ["赤峰机场", null], "CIG": ["克雷格-莫弗特机场", null], "CIH": ["长治王村机场", null], "CII": ["艾登机场", null], "CIJ": ["Captain Aníbal Arab机场", null], "CIK": ["查尔基齐克机场", null], "CIL": ["康瑟尔机场", null], "CIN": ["Arthur N. Neu机场", null], "CIO": ["特尼恩特科罗内尔卡梅罗佩拉尔塔机场", null], "CIP": ["奇帕塔机场", null], "CIS": ["坎顿岛机场", null], "CIT": ["奇姆肯特国际机场", null], "CIU": ["契皮瓦县国际机场", null], "CIW": ["卡努安机场", null], "CIX": ["秘魯空軍何塞·基尼奧內斯·岡薩雷斯上尉國際機場", null], "CIY": ["科米索机场", null], "CIZ": ["夸里機場", null], "CJA": ["卡哈马卡机场", null], "CJB": ["哥印拜陀国际机场", null], "CJC": ["洛阿机场", null], "CJH": ["奇尔科湖(Tsylos Park Lodge)机场", null], "CJJ": ["清州国际机场", null], "CJL": ["奇特拉尔机场", null], "CJM": ["春蓬机场", null], "CJN": ["芝朱朗·努沙威鲁机场", null], "CJS": ["华雷斯城国际机场", null], "CJU": ["济州国际机场", null], "CKA": ["Kegelman辅助空军飞行场", null], "CKB": ["北中央西维珍尼亚机场", null], "CKC": ["切尔卡瑟国际机场", null], "CKD": ["克鲁克特城机场", null], "CKG": ["重庆江北国际机场", "重庆"], "CKH": ["乔库尔达赫机场", null], "CKI": ["克罗克岛", null], "CKK": ["夏普县支线机场", null], "CKL": ["奇卡洛夫斯基机场", null], "CKM": ["弗莱彻飞行场", null], "CKN": ["克鲁克斯顿市立机场", null], "CKO": ["科内利乌-普罗科皮乌机场", null], "CKP": ["重庆北站", null], "CKS": ["卡拉哈斯机场", null], "CKU": ["科尔多瓦市立机场", null], "CKV": ["克拉克斯维尔-蒙哥马利县支线机场", null], "CKW": ["Graeme Rowley机场", null], "CKX": ["奇金机场", null], "CKY": ["科纳克里国际机场", null], "CKZ": ["恰纳卡莱机场", null], "CLA": ["库米拉机场", null], "CLD": ["McClellan-帕洛马机场", null], "CLE": ["克里夫兰霍普金斯国际机场", null], "CLG": ["新科灵加市立机场", null], "CLH": ["库拉机场", null], "CLI": ["克林顿维尔市立机场", null], "CLJ": ["克卢日国际机场", null], "CLK": ["克林顿支线机场", null], "CLL": ["Easterwood机场", null], "CLM": ["William R. Fairchild国际机场", null], "CLO": ["阿方索·博尼利亚阿拉贡国际机场", null], "CLQ": ["米格尔·德拉马德里机场", null], "CLR": ["Cliff Hatfield纪念机场", null], "CLT": ["夏洛特道格拉斯国际机场", null], "CLU": ["哥伦布市立机场 (印第安纳州)", null], "CLV": ["卡尔达斯诺瓦斯机场", null], "CLW": ["克利尔沃特机场", null], "CLX": ["克洛林达机场", null], "CLY": ["卡尔维机场", null], "CLZ": ["卡拉沃索机场", null], "CMA": ["坎纳马拉机场", null], "CMB": ["班达拉奈克国际机场", null], "CMD": ["库塔曼德拉机场", null], "CME": ["卡门城国际机场", null], "CMF": ["尚贝里机场", null], "CMG": ["科伦巴国际机场", null], "CMH": ["哥伦布国际机场", null], "CMI": ["伊利诺伊大学威拉德机场", null], "CMJ": ["七美机场", null], "CMK": ["Club Makokola机场", null], "CML": ["卡穆威尔机场", null], "CMN": ["穆罕默德五世国际机场", null], "CMO": ["奥比亚机场", null], "CMP": ["桑塔纳杜阿拉瓜亚机场", null], "CMQ": ["克莱蒙特机场", null], "CMR": ["科尔马-乌森机场", null], "CMU": ["钦布机场", null], "CMV": ["科罗曼德机场", null], "CMW": ["伊格恩阿格拉蒙特国际机场", null], "CMX": ["霍顿县纪念机场", null], "CMY": ["斯巴达/McCoy堡机场", null], "CNA": ["卡纳内阿国家机场", null], "CNB": ["庫南布爾機場", null], "CNC": ["椰子岛机场", null], "CND": ["米哈伊尔科格尔尼恰努國際機場", null], "CNF": ["贝洛奥里藏特", null], "CNG": ["干邑-沙托貝爾納爾空軍基地", null], "CNH": ["克莱尔蒙特市立机场", null], "CNI": ["长海大长山岛机场", null], "CNJ": ["克朗克里机场", null], "CNK": ["Blosser市立机场", null], "CNL": ["辛代尔机场", null], "CNM": ["Cavern城航空站", null], "CNN": ["坎努尔", null], "CNO": ["奇诺机场", null], "CNP": ["Nerlerit Inaat机场", null], "CNQ": ["Fernando Piragine Niveyro博士国际机场", null], "CNR": ["查尼亚拉尔机场", null], "CNS": ["凯恩斯机场", null], "CNU": ["沙努特Martin Johnson机场", null], "CNW": ["德克萨斯州立技术学院韦科机场", null], "CNX": ["清迈国际机场", null], "CNY": ["Canyonlands飞行场", null], "CNZ": ["坎甘巴机场", null], "COA": ["哥伦比亚机场 (加利福尼亚州)", null], "COC": ["Comodoro Pierrestegui机场", null], "COD": ["黄石支线机场", null], "COE": ["科达伦机场", null], "COF": ["帕特里克空军基地", null], "COH": ["科奇比哈尔机场", null], "COI": ["梅里特岛机场", null], "COJ": ["库纳巴拉布兰机场", null], "COK": ["柯枝国际机场", null], "COL": ["科尔机场", null], "COM": ["科尔曼市立机场", null], "CON": ["康科德市立机场", null], "COO": ["柯多努国际机场", null], "COP": ["库珀斯敦-西城机场", null], "COQ": ["乔巴山机场", null], "COR": ["Ingeniero Aeronáutico Ambrosio L.V. Taravella国际机场", null], "COS": ["科罗拉多泉机场", null], "COT": ["科图拉-拉萨尔县机场", null], "COU": ["哥伦比亚", null], "COY": ["Coolawanyah Station机场", null], "COZ": ["孔斯坦萨机场", null], "CPA": ["帕尔马斯角机场", null], "CPC": ["Carlos Campos飞行员机场", null], "CPD": ["库伯佩地机场", null], "CPE": ["阿尔贝托·阿库尼亚·翁盖国际机场", null], "CPH": ["哥本哈根凯斯楚普机场", null], "CPJ": ["卡斯特利翁-德拉普拉纳站", null], "CPM": ["康普顿/Woodley机场", null], "CPO": ["阿他卡马沙漠机场", null], "CPR": ["卡斯珀-纳特罗纳县国际机场", null], "CPS": ["圣路易斯下城机场", null], "CPT": ["开普敦国际机场", null], "CPV": ["大坎皮纳机场", null], "CPX": ["库莱布拉岛", null], "CQD": ["沙赫尔库尔德机场", null], "CQF": ["加来-敦刻尔克机场", null], "CQM": ["雷阿尔城中央机场", null], "CQW": ["武隆仙女山机场", null], "CRA": ["克拉约瓦机场", null], "CRB": ["科拉雷内布赖机场", null], "CRC": ["圣塔安娜机场 (哥伦比亚)", null], "CRD": ["Enrique Mosconi将军国际机场", null], "CRE": ["大河岸机场", null], "CRF": ["卡诺机场", null], "CRG": ["克雷格杰克逊维尔行政机场", null], "CRI": ["Colonel Hill机场", null], "CRK": ["克拉克空军基地", null], "CRL": ["沙勒罗瓦－布鲁塞尔南机场", null], "CRM": ["卡塔曼国立机场", null], "CRO": ["科克伦机场", null], "CRP": ["科珀斯克里斯蒂国际机场", null], "CRR": ["塞雷斯机场", null], "CRS": ["C. David Campbell飞行场", null], "CRT": ["Z. M. Jack Stell飞行场", null], "CRU": ["Lauriston机场", null], "CRV": ["克罗托内机场", null], "CRW": ["查尔斯顿-Yeager", null], "CRX": ["Roscoe Turner机场", null], "CRZ": ["土库曼纳巴德机场", null], "CSA": ["科伦赛机场", null], "CSB": ["卡兰塞贝什机场", null], "CSG": ["哥伦布大都会机场 (佐治亚州)", null], "CSH": ["索洛韦基机场", null], "CSK": ["Cap Skirring机场", null], "CSM": ["克林顿-谢尔曼工业机场", null], "CSN": ["卡森机场", null], "CSO": ["马格德堡-Cochstedt机场", null], "CSQ": ["克里斯顿市立机场", null], "CSX": ["长沙黄花国际机场", "长沙"], "CSY": ["切博克萨雷机场", null], "CSZ": ["Brigadier Hector Eduardo Ruiz机场", null], "CTA": ["卡塔尼亚", null], "CTB": ["卡特班克市立机场", null], "CTC": ["费利佩·巴雷拉上校国际机场", null], "CTD": ["Chitré Alonso Valderrama机场", null], "CTE": ["Cartí机场", null], "CTF": ["科阿特佩克机场", null], "CTG": ["拉斐尔•努涅斯国际机场", null], "CTH": ["切斯特县G. O. Carlson机场", null], "CTI": ["奎托夸納瓦萊機場", null], "CTL": ["沙勒维尔机场", null], "CTM": ["切图马尔国际机场", null], "CTN": ["库克敦机场", null], "CTO": ["卡尔弗顿行政机场", null], "CTS": ["新千岁机场", null], "CTU": ["成都双流国际机场", "成都"], "CTX": ["科特兰县机场", null], "CTY": ["跨城机场", null], "CTZ": ["克林顿-桑普森县机场", null], "CUA": ["宪法城机场", null], "CUB": ["Jim Hamilton–L.B. Owens机场", null], "CUC": ["Camilo Daza国际机场", null], "CUD": ["卡拉德拉机场", null], "CUE": ["拉马尔元帅国际机场", null], "CUF": ["库内奥国际机场", null], "CUH": ["库欣市立机场", null], "CUK": ["考克岛机场", null], "CUL": ["库利亚坎", null], "CUM": ["安东尼奥·何塞·苏克雷机场", null], "CUN": ["坎昆国际机场", null], "CUP": ["José Francisco Bermúdez将军机场", null], "CUQ": ["科恩机场", null], "CUR": ["库拉索国际机场", null], "CUS": ["哥伦布市立机场 (新墨西哥州)", null], "CUT": ["库特拉尔科机场", null], "CUU": ["Roberto Fierro Villalobos将军国际机场", null], "CUV": ["卡西古瓦El Cubo机场", null], "CUY": ["克尤机场", null], "CUZ": ["库斯科国际机场", null], "CVC": ["克利夫机场", null], "CVF": ["Courchevel飞行场", null], "CVG": ["辛辛那堤/北肯塔基国际机场", null], "CVH": ["Caviahue机场", null], "CVJ": ["Mariano Matamoros将军机场", null], "CVM": ["Pedro J. Méndez将军国际机场", null], "CVN": ["克洛维斯市立机场", null], "CVO": ["科瓦利斯市立机场", null], "CVQ": ["加拿分机场", null], "CVS": ["Cannon空军基地", null], "CVT": ["考文垂机场", null], "CVU": ["科尔武机场", null], "CWA": ["中威斯康星机场", null], "CWB": ["阿方索·佩纳国际机场", null], "CWC": ["切尔诺夫策国际机场", null], "CWE": ["开罗西空军基地", null], "CWF": ["Chennault国际机场", null], "CWI": ["克林顿市立机场 (艾奥瓦州)", null], "CWJ": ["沧源佤山机场", null], "CWL": ["卡地夫国际机场", null], "CWS": ["中央岛机场", null], "CWT": ["考拉机场", null], "CWW": ["科罗瓦机场", null], "CWX": ["科奇斯县机场", null], "CXB": ["科克斯巴扎尔", null], "CXF": ["冷足机场", null], "CXH": ["温哥华港飞行中心", null], "CXI": ["卡西迪国际机场", null], "CXL": ["加利西哥国际机场", null], "CXN": ["甘达拉机场", null], "CXO": ["孤独之星行政机场", null], "CXP": ["通古尔·乌隆机场", null], "CXQ": ["圣诞溪机场", null], "CXR": ["金兰国际机场", null], "CXT": ["查特斯堡机场", null], "CXY": ["猫岛机场", null], "CYA": ["安托万-西蒙机场", null], "CYB": ["Charles Kirkconnell国际机场", null], "CYC": ["Caye Chapel机场", null], "CYF": ["切福纳克机场", null], "CYG": ["科里扬机场", null], "CYI": ["嘉义机场", null], "CYM": ["查塔姆水上飞机基地", null], "CYO": ["阿库尼亚机场", null], "CYP": ["甲描育机场", null], "CYR": ["科洛尼亚机场", null], "CYS": ["夏延支线机场", null], "CYT": ["Yakataga机场", null], "CYU": ["库约机场", null], "CYW": ["罗杰里奥·卡斯蒂略上尉国家机场", null], "CYX": ["切尔斯基机场", null], "CYZ": ["卡瓦延机场", null], "CZA": ["契琴伊萨国际机场", null], "CZC": ["铜中心机场", null], "CZE": ["José Leonardo Chirino机场", null], "CZF": ["罗曼佐夫角长距离雷达站机场", null], "CZH": ["科罗萨尔机场", null], "CZK": ["喀斯喀特洛克斯州立机场", null], "CZL": ["君士坦丁机场", null], "CZM": ["科苏梅尔岛", null], "CZN": ["奇萨纳机场", null], "CZS": ["南克鲁赛罗国际机场", null], "CZU": ["Las Brujas机场 (哥伦比亚)", null], "CZW": ["琴斯托霍瓦-鲁德尼基格但斯克-泽兹斯卡兹机场", null], "CZX": ["常州奔牛机场", null], "DAA": ["Davison陆军飞行场", null], "DAB": ["戴通纳海滩国际机场", null], "DAC": ["沙阿贾拉勒国际机场", null], "DAD": ["岘港国际机场", null], "DAG": ["巴斯托-达盖特机场", null], "DAK": ["Dakhla绿洲机场", null], "DAL": ["达拉斯爱田机场", null], "DAM": ["大马士革国际机场", null], "DAN": ["丹维尔支线机场", null], "DAR": ["朱利叶斯·尼雷尔国际机场", null], "DAS": ["大熊湖机场", null], "DAT": ["大同云冈国际机场", null], "DAU": ["达鲁机场", null], "DAV": ["Enrique Malek国际机场", null], "DAX": ["达州河市机场", null], "DAY": ["代顿", null], "DAZ": ["Darwaz机场", null], "DBA": ["达尔本丁机场", null], "DBB": ["阿拉曼国际机场", null], "DBC": ["白城长安机场", null], "DBD": ["丹巴德机场", null], "DBN": ["W. H. 'Bud' Barron机场", null], "DBO": ["达博机场", null], "DBQ": ["迪比克支线机场", null], "DBS": ["杜波伊斯市立机场 (爱达荷州)", null], "DBT": ["德卜勒塔博尔机场", null], "DBV": ["杜布罗夫尼克机场", null], "DBY": ["多尔比机场", null], "DCA": ["罗纳德·里根华盛顿国家机场", null], "DCF": ["坎菲尔德机场", null], "DCI": ["德奇莫曼努空军基地", null], "DCK": ["Dahl Creek机场", null], "DCM": ["卡斯特尔-马扎默机场", null], "DCN": ["柯廷澳洲皇家空军基地", null], "DCS": ["唐卡斯特-谢菲尔德机场", null], "DCT": ["邓肯镇机场", null], "DCY": ["稻城亚丁机场", null], "DDC": ["道奇城支线机场", null], "DDG": ["丹东浪头机场", null], "DDR": ["日喀则定日机场", null], "DEA": ["德拉加齐汗国际机场", null], "DEB": ["德布勒森国际机场", null], "DEC": ["迪凯特机场", null], "DED": ["台拉登", null], "DEE": ["门德列夫机场", null], "DEF": ["迪兹富勒机场", null], "DEH": ["迪科拉市立机场", null], "DEI": ["丹尼斯岛机场", null], "DEJ": ["铜仁德江机场", null], "DEL": ["英迪拉·甘地国际机场", null], "DEM": ["登比多洛机场", null], "DEN": ["丹佛国际机场", null], "DEP": ["达波里约机场", null], "DEQ": ["德清莫干山通用机场", null], "DES": ["德罗什机场", null], "DET": ["底特律市政机场", null], "DEX": ["德凯诺普格利亚机场", null], "DEZ": ["代尔祖尔机场", null], "DFI": ["迪法恩斯纪念机场", null], "DFW": ["达拉斯－沃思堡国际机场", null], "DGA": ["丹格里加机场", null], "DGE": ["马奇机场", null], "DGF": ["道格拉斯湖机场", null], "DGL": ["道格拉斯市立机场 (亚利桑那州)", null], "DGO": ["瓜达卢佩·维多利亚将军国际机场", null], "DGP": ["陶格夫匹尔斯国际机场", null], "DGR": ["达格维尔机场", null], "DGT": ["杜马格特", null], "DGU": ["代杜古机场", null], "DGW": ["康弗斯县机场", null], "DHA": ["達曼国际机场", null], "DHB": ["鹿港水上飞机基地", null], "DHF": ["Al Dhafra空军基地", null], "DHG": ["达利涅戈尔斯克机场", null], "DHH": ["巴里坤大河机场", null], "DHI": ["登格迪机场", null], "DHM": ["坎格拉机场", null], "DHN": ["多森支线机场", null], "DHR": ["De Kooy机场", null], "DHT": ["达尔哈特市立机场", null], "DHX": ["多霍国际机场", null], "DIA": ["多哈国际机场", null], "DIB": ["迪布鲁加尔机场", null], "DIE": ["Arrachart机场", null], "DIG": ["迪庆香格里拉机场", null], "DIJ": ["第戎勃艮第机场", null], "DIK": ["迪金森西奥多·罗斯福支线机场", null], "DIL": ["尼古劳·洛巴托总统国际机场", null], "DIM": ["丁博克罗机场", null], "DIN": ["奠边府机场", null], "DIP": ["贾帕加机场", null], "DIQ": ["布里加迪罗·卡布拉尔机场", null], "DIR": ["阿巴·德纳·D·伊尔马国际机场", null], "DIS": ["多利西机场", null], "DIU": ["迪乌", null], "DIV": ["迪沃机场", null], "DIY": ["迪亚巴克尔机场", null], "DJA": ["朱古机场", null], "DJB": ["苏丹塔哈机场", null], "DJE": ["杰尔巴－杰尔吉斯国际机场", null], "DJG": ["贾奈特Inedbirene机场", null], "DJJ": ["仙谷国际机场", null], "DJM": ["兼巴拉机场", null], "DJN": ["德尔塔章克申机场", null], "DJO": ["达洛亚机场", null], "DJU": ["迪尤皮沃于尔机场", null], "DKA": ["卡齐纳机场", null], "DKI": ["邓克岛机场", null], "DKK": ["学托扩县/敦刻尔克机场", null], "DKR": ["达喀尔－约夫－利奥波德·塞达尔·桑戈尔国际机场", null], "DKS": ["迪克森机场", null], "DLA": ["杜阿拉国际机场", null], "DLC": ["大连周水子国际机场", "大连"], "DLE": ["多勒汝拉机场", null], "DLF": ["Laughlin空军基地", null], "DLG": ["迪林厄姆机场", null], "DLH": ["德卢斯国际机场", null], "DLI": ["莲姜机场", null], "DLL": ["狄龙县机场", null], "DLM": ["达拉曼机场", null], "DLN": ["迪龙机场", null], "DLU": ["大理凤仪机场", null], "DLY": ["狄龙湾机场", null], "DLZ": ["达兰扎德嘎德机场", null], "DMA": ["戴维斯－蒙森空军基地", null], "DMB": ["塔拉兹机场", null], "DMD": ["Doomadgee机场", null], "DME": ["多莫杰多沃国际机场", null], "DMK": ["廊曼国际机场", null], "DMM": ["法赫德国王国际机场", null], "DMN": ["德明市立机场", null], "DMO": ["锡代利亚支线机场", null], "DMU": ["迪马普尔机场", null], "DNA": ["嘉手纳空军基地", null], "DND": ["邓迪机场", null], "DNH": ["敦煌机场", null], "DNI": ["瓦德迈达尼机场", null], "DNK": ["第聂伯国际机场", null], "DNL": ["丹尼尔飞行场", null], "DNN": ["多尔顿市立机场", null], "DNQ": ["德尼利昆机场", null], "DNR": ["圣马洛-迪纳尔-普勒尔蒂机场", null], "DNV": ["弗米利恩县支线机场", null], "DNX": ["Galegu机场", null], "DNZ": ["代尼兹利恰尔达克机场", null], "DOB": ["多波机场", null], "DOD": ["多多马机场", null], "DOE": ["朱穆机场", null], "DOG": ["栋古拉机场", null], "DOH": ["哈马德国际机场", null], "DOL": ["多维尔-圣加蒂安机场", null], "DOM": ["道格拉斯-查尔斯机场", null], "DOP": ["德尔帕机场", null], "DOR": ["多里机场", null], "DOU": ["多拉杜斯机场", null], "DOV": ["多佛空军基地", null], "DOY": ["东营胜利机场", null], "DPA": ["杜佩奇机场", null], "DPE": ["迪耶普-圣欧班飞行场", null], "DPG": ["米高陆军飞行场", null], "DPL": ["第波罗", null], "DPO": ["德文港机场", null], "DPS": ["伍拉·赖国际机场", null], "DPT": ["杰普塔茨基机场", null], "DQA": ["大庆萨尔图机场", null], "DQM": ["杜古姆扎阿鲁尼机场", null], "DRA": ["沙漠石机场", null], "DRB": ["德比机场 (澳洲)", null], "DRC": ["Dirico机场", null], "DRE": ["德拉蒙德岛机场", null], "DRG": ["迪灵机场", null], "DRH": ["Dabra机场", null], "DRI": ["波尔格支线机场", null], "DRJ": ["德里塔贝切机场", null], "DRK": ["Drake湾机场", null], "DRN": ["迪兰班代机场", null], "DRO": ["杜兰戈·拉普拉塔机场", null], "DRP": ["比科尔国际机场", null], "DRS": ["德累斯顿机场", null], "DRT": ["德尔里奥国际机场", null], "DRV": ["Dharavandhoo机场", null], "DRW": ["达尔文国际机场", null], "DSA": ["唐卡斯特-谢菲尔德机场", null], "DSC": ["姜镇机场", null], "DSE": ["孔博勒查机场", null], "DSI": ["德斯坦行政机场", null], "DSK": ["德拉伊斯梅尔汗机场", null], "DSM": ["德梅因国际机场", null], "DSN": ["鄂尔多斯机场", null], "DSO": ["善德机场", null], "DSS": ["达喀尔", null], "DSV": ["丹斯维尔市立机场", null], "DSX": ["东沙机场", null], "DSY": ["七星海国际机场", null], "DTA": ["德尔塔市立机场", null], "DTB": ["西朗宜国际机场", null], "DTD": ["Datadawai机场", null], "DTH": ["熔炉溪机场", null], "DTI": ["迪亚曼蒂纳机场", null], "DTL": ["底特律湖机场", null], "DTM": ["多特蒙德机场", null], "DTN": ["什里夫波特下城机场", null], "DTU": ["五大连池德都机场", null], "DTW": ["底特律都会韦恩县机场", null], "DTZ": ["多特蒙德火车总站", null], "DUA": ["杜兰特支线机场-Eaker飞行场", null], "DUB": ["都柏林机场", null], "DUC": ["Halliburton飞行场", null], "DUD": ["达尼丁国际机场", null], "DUE": ["栋多机场", null], "DUF": ["派恩岛机场", null], "DUG": ["比斯比-道格拉斯国际机场", null], "DUJ": ["杜波伊斯支线机场", null], "DUM": ["槟榔·甘派机场", null], "DUQ": ["邓肯机场", null], "DUR": ["沙卡国王国际机场", null], "DUS": ["杜塞尔多夫机场车站", null], "DUT": ["乌纳拉斯卡机场", null], "DVD": ["安达瓦杜阿卡机场", null], "DVK": ["Diavik机场", null], "DVL": ["魔鬼湖支线机场", null], "DVO": ["达沃国际机场", null], "DVT": ["凤凰城鹿谷机场", null], "DWB": ["苏阿拉拉机场", null], "DWC": ["阿勒马克图姆国际机场", null], "DWD": ["杜瓦达米本地机场", null], "DWH": ["David Wayne Hooks纪念机场", null], "DWR": ["Dwyer机场", null], "DXB": ["迪拜国际机场", null], "DXE": ["布鲁斯·坎贝尔飞行场", null], "DXJ": ["湘西边城机场", null], "DXN": ["诺伊达国际机场", null], "DXR": ["丹伯里市立机场", null], "DYA": ["Dysart机场", null], "DYG": ["张家界荷花国际机场", null], "DYL": ["多伊尔斯敦机场", null], "DYM": ["钻石湖机场", null], "DYR": ["乌戈尔尼机场", null], "DYS": ["Dyess空军基地", null], "DYU": ["杜尚别机场", null], "DZA": ["藻德济-帕芒济国际机场", null], "DZH": ["达州金垭机场", null], "DZN": ["杰兹卡兹甘", null], "DZO": ["圣Bernardina国际机场", null], "EAA": ["伊格尔机场", null], "EAB": ["Abbs机场", null], "EAE": ["Siwo机场", null], "EAL": ["Elenak机场", null], "EAM": ["奈季兰国内机场", null], "EAP": ["巴塞尔－米卢斯－弗赖堡欧洲机场", null], "EAR": ["卡尼支线机场", null], "EAS": ["圣塞瓦斯蒂安机场", null], "EAT": ["Pangborn纪念机场", null], "EAU": ["欧克莱尔", null], "EBA": ["Marina di Campo机场", null], "EBB": ["恩德培国际机场", null], "EBD": ["欧拜伊德机场", null], "EBG": ["埃尔巴格莱机场", null], "EBH": ["巴亚兹机场", null], "EBJ": ["埃斯比约机场", null], "EBL": ["埃尔比勒国际机场", null], "EBM": ["博尔马机场", null], "EBO": ["埃崩机场", null], "EBS": ["韦伯斯特城市立机场", null], "EBU": ["圣艾蒂安卢瓦尔机场", null], "EBW": ["埃博洛瓦机场", null], "ECG": ["伊利莎伯城支线机场", null], "ECH": ["艾瑟卡机场", null], "ECN": ["埃尔詹国际机场", null], "ECP": ["西北佛罗里达海滩国际机场", null], "EDB": ["El Debba机场", null], "EDE": ["东北支线机场", null], "EDF": ["埃尔门多夫空军基地", null], "EDI": ["爱丁堡机场", null], "EDK": ["杰克·汤姆斯队长/埃尔多拉多机场", null], "EDL": ["埃尔多雷特国际机场", null], "EDM": ["永河畔拉罗什-莱阿容克飞行场", null], "EDO": ["巴勒克埃西尔Koca Seyit机场", null], "EDR": ["爱德华河机场", null], "EDW": ["爱德华兹空军基地", null], "EED": ["尼德尔斯机场", null], "EEK": ["伊克机场", null], "EEN": ["Dillant–Hopkins机场", null], "EFD": ["埃林顿菲尔德机场", null], "EFG": ["埃福吉机场", null], "EFK": ["新港州立机场 (佛蒙特州)", null], "EFL": ["凯法利尼亚国际机场", null], "EGC": ["贝尔热拉克多尔多涅佩里戈尔机场", null], "EGE": ["伊格爾縣地區机场", null], "EGI": ["Duke飞行场", null], "EGL": ["讷格莱机场", null], "EGM": ["Seghe机场", null], "EGN": ["朱奈纳机场", null], "EGO": ["别尔哥罗德国际机场", null], "EGP": ["马弗里克县纪念国际机场", null], "EGS": ["埃伊尔斯塔济机场", null], "EGV": ["伊格尔河联合机场", null], "EGX": ["伊杰吉克机场", null], "EHL": ["埃爾博爾松機場", null], "EHM": ["Newenham角长距离雷达站机场", null], "EHU": ["鄂州花湖机场", null], "EIE": ["叶尼塞斯克机场", null], "EIK": ["叶伊斯克机场", null], "EIL": ["埃尔森空军基地", null], "EIN": ["埃因霍温機場", null], "EIS": ["托尔托拉岛", null], "EJA": ["Yariguíes机场", null], "EJH": ["沃季赫机场", null], "EJN": ["额济纳旗桃来机场", null], "EJT": ["Enejit机场", null], "EKA": ["默里飞行场", null], "EKB": ["埃基巴斯图兹机场", null], "EKI": ["埃尔克哈特市立机场", null], "EKO": ["埃尔科机场", null], "EKS": ["沙赫乔尔斯克", null], "EKX": ["伊丽莎白镇支线机场", null], "ELC": ["埃尔科岛", null], "ELD": ["Goodwin飞行场的南阿肯色支线机场", null], "ELE": ["埃尔雷亚尔机场", null], "ELF": ["法希尔机场", null], "ELG": ["古莱阿机场", null], "ELH": ["北伊柳塞拉机场", null], "ELI": ["以琳机场", null], "ELM": ["埃尔迈拉市", null], "ELN": ["Bowers机场", null], "ELP": ["艾尔帕索", null], "ELQ": ["卡西姆地区机场", null], "ELS": ["东伦敦机场", null], "ELT": ["艾托机场", null], "ELU": ["盖马机场", null], "ELV": ["埃尔芬湾水上飞机基地", null], "ELX": ["埃尔蒂格雷机场", null], "ELY": ["伊利机场", null], "ELZ": ["韦尔斯维尔市立机场", null], "EMA": ["东密德兰机场", null], "EMD": ["埃默拉尔德", null], "EME": ["埃姆登机场", null], "EMI": ["埃米劳机场", null], "EMK": ["埃莫纳克机场", null], "EML": ["埃门空军基地", null], "EMM": ["凯默勒市立机场", null], "EMN": ["内马机场", null], "EMP": ["恩波里亚市立机场", null], "EMT": ["圣盖博谷机场", null], "EMX": ["埃尔马滕机场", null], "ENA": ["基奈市立机场", null], "ENC": ["南锡-埃塞机场", null], "END": ["万斯空军基地", null], "ENE": ["赫·哈桑·阿罗波斯曼机场", null], "ENF": ["埃农泰基厄机场", null], "ENH": ["恩施许家坪机场", null], "ENI": ["爱妮岛机场", null], "ENK": ["恩尼斯基林/圣天使机场", null], "ENN": ["尼纳纳市立机场", null], "ENO": ["Teniente Amin Ayub Gonzalez机场", null], "ENS": ["恩斯赫德屯特机场", null], "ENT": ["埃内韦塔克辅助飞行场", null], "ENU": ["Akanu Ibiam国际机场", null], "ENV": ["文多弗机场", null], "ENW": ["基诺沙支线机场", null], "ENY": ["延安南泥湾机场", null], "EOH": ["埃雷拉机场", null], "EOI": ["伊迪机场", null], "EOK": ["基奥卡克市立机场", null], "EOZ": ["埃洛萨机场", null], "EPA": ["埃尔帕洛马机场", null], "EPH": ["埃夫拉塔市立机场", null], "EPL": ["埃皮纳勒-米尔库尔机场", null], "EPR": ["埃斯佩兰斯机场", null], "EPS": ["Arroyo Barril机场", null], "EPU": ["派尔努机场", null], "EQS": ["埃斯克尔机场", null], "ERA": ["埃里加博机场", null], "ERC": ["埃尔津詹机场", null], "ERD": ["别尔江斯克机场", null], "ERF": ["爱尔福特-魏玛机场", null], "ERG": ["叶尔博加琼机场", null], "ERH": ["Moulay Ali Cherif机场", null], "ERI": ["伊利国际机场", null], "ERL": ["二连浩特赛乌苏国际机场", null], "ERM": ["埃雷欣机场", null], "ERN": ["埃鲁内佩机场", null], "ERQ": ["埃尔罗斯机场", null], "ERS": ["厄洛斯机场", null], "ERV": ["克尔维尔市立机场", null], "ERZ": ["埃尔祖鲁姆机场", null], "ESB": ["埃森博阿国际机场", null], "ESC": ["德尔塔县机场", null], "ESD": ["奥卡斯岛机场", null], "ESE": ["恩森那达机场", null], "ESF": ["Esler飞行场", null], "ESG": ["Luis María Argaña博士国际机场", null], "ESH": ["肖勒姆机场", null], "ESK": ["埃斯基谢希尔机场", null], "ESL": ["埃利斯塔机场", null], "ESM": ["Carlos Concha Torres国际机场", null], "ESN": ["伊斯顿机场 (马利兰州)", null], "ESO": ["圣胡安机场", null], "ESR": ["Ricardo García Posada机场", null], "ESU": ["索维拉", null], "ESZ": ["埃森火车总站", null], "ETB": ["西本德市立机场", null], "ETH": ["埃拉特机场", null], "ETM": ["拉蒙机场", null], "ETR": ["圣罗莎国际机场", null], "ETS": ["恩特普赖斯市立机场 (阿拉巴马州)", null], "ETZ": ["梅斯机场", null], "EUA": ["埃瓦机场", null], "EUE": ["尤里卡机场 (内华达州)", null], "EUF": ["Weedon飞行场", null], "EUG": ["尤金机场", null], "EUN": ["哈斯桑一世机场", null], "EUQ": ["Evelio Javier机场", null], "EUX": ["罗斯福机场", null], "EVE": ["哈尔斯塔/纳尔维克机场 (埃沃内斯)", null], "EVG": ["斯韦格机场", null], "EVH": ["Evans Head纪念机场", null], "EVN": ["兹瓦尔特诺茨国际机场", null], "EVV": ["埃文斯维尔支线机场", null], "EVX": ["埃夫勒-福维尔105号航空基地", null], "EWB": ["新贝德福德支线机场", null], "EWE": ["Ewer机场", null], "EWI": ["Enarotali机场", null], "EWK": ["牛顿市/县机场", null], "EWN": ["卡罗莱纳海岸支线机场", null], "EWO": ["埃沃机场", null], "EWR": ["纽瓦克自由国际机场", null], "EXI": ["Excursion Inlet水上飞机基地", null], "EXT": ["埃克塞特国际机场", null], "EYK": ["别洛亚尔斯克机场", null], "EYL": ["耶利马内机场", null], "EYP": ["El Alcaraván机场", null], "EYR": ["耶灵顿市立机场", null], "EYS": ["Eliye泉机场", null], "EYW": ["基韦斯特国际机场", null], "EZE": ["皮斯塔里尼部长国际机场", null], "FAA": ["法拉纳机场", null], "FAB": ["范堡罗机场", null], "FAC": ["法艾泰机场", null], "FAE": ["沃格机场", null], "FAG": ["Fagurhólsmýri机场", null], "FAH": ["法拉机场", null], "FAI": ["费尔班克斯国际机场", null], "FAJ": ["Diego Jiménez Torres机场", null], "FAM": ["法明顿支线机场", null], "FAO": ["法鲁", null], "FAQ": ["Frieda河机场", null], "FAR": ["法戈国际机场", null], "FAS": ["福斯克鲁斯菲厄泽机场", null], "FAT": ["弗雷斯诺", null], "FAU": ["Fahud机场", null], "FAV": ["法卡拉瓦机场", null], "FAY": ["费耶特维尔支线机场", null], "FAZ": ["法萨机场", null], "FBA": ["方特堡机场", null], "FBD": ["法扎巴德机场", null], "FBE": ["贝尔德朗机场", null], "FBG": ["Simmons陆军飞行场", null], "FBK": ["Ladd陆军飞行场", null], "FBM": ["卢本巴希国际机场", null], "FBS": ["星期五港水上飞机基地", null], "FBU": ["奥斯陆福讷比机场", null], "FCA": ["卡利斯佩爾机场", null], "FCH": ["佛雷斯诺Chandler行政机场", null], "FCM": ["飞云机场", null], "FCO": ["罗马—菲乌米奇诺机场", null], "FCY": ["福雷斯特城市立机场", null], "FDE": ["弗勒Bringeland机场", null], "FDF": ["马丁尼克-亚米-凯萨国际机场", null], "FDH": ["腓特烈港机场", null], "FDK": ["弗雷德里克市立机场 (马利兰州)", null], "FDR": ["弗雷德里克支线机场", null], "FDU": ["班顿杜机场", null], "FEB": ["Sanfebagar机场", null], "FEC": ["费拉迪圣安娜机场", null], "FEG": ["费尔干纳国际机场", null], "FEJ": ["费若机场", null], "FEK": ["费尔凯塞杜古机场", null], "FEL": ["菲尔斯滕费尔德布鲁克空军基地", null], "FEN": ["费尔南多·迪诺罗尼亚机场", null], "FET": ["弗里蒙特市立机场 (内布拉斯加州)", null], "FEW": ["弗朗西斯.E.沃伦空军基地", null], "FEZ": ["非斯机场", null], "FFA": ["首航机场", null], "FFD": ["费尔福德皇家空军基地", null], "FFL": ["费尔菲尔德市立机场 (艾奥瓦州)", null], "FFM": ["弗格斯福尔斯市立机场", null], "FFO": ["怀特机场", null], "FFT": ["肯塔基州府城市机场", null], "FGD": ["弗德里克机场", null], "FGI": ["法加利机场", null], "FHU": ["谢拉维斯塔市立机场", null], "FID": ["伊利莎伯飞行场", null], "FIE": ["费尔岛机场", null], "FIG": ["弗里亚机场", null], "FIH": ["恩吉利国际机场", null], "FIL": ["菲尔莫尔市立机场", null], "FIN": ["芬什港机场", null], "FIZ": ["菲茨罗伊路口机场", null], "FJR": ["富查伊拉国际机场", null], "FKB": ["卡尔斯鲁厄/巴登-巴登机场", null], "FKI": ["基桑加尼国际机场", null], "FKJ": ["福井机场", null], "FKL": ["韦南戈支线机场", null], "FKN": ["富兰克林市立-John Beverly Rose机场", null], "FKQ": ["法克法克Torea机场", null], "FKS": ["福岛机场", null], "FLA": ["Gustavo Artunduaga Paredes机场", null], "FLD": ["丰迪拉克县机场", null], "FLF": ["弗伦斯堡-Schäferhaus机场", null], "FLG": ["弗拉格斯塔夫Pulliam机场", null], "FLL": ["劳德代尔堡－好莱坞国际机场", null], "FLM": ["菲拉德菲亚机场", null], "FLN": ["弗洛里亚诺波利斯", null], "FLO": ["佛罗伦萨支线机场", null], "FLP": ["马里昂县支线机场", null], "FLR": ["佛罗伦萨－佩雷托拉机场", null], "FLS": ["弗林德斯岛机场", null], "FLV": ["谢尔曼陆军飞行场", null], "FLW": ["弗洛雷斯机场", null], "FLX": ["法伦市立机场", null], "FLZ": ["斐迪楠·伦班·托宾机场", null], "FMA": ["福尔摩莎国际机场", null], "FME": ["蒂普顿机场", null], "FMH": ["奥蒂斯空军国民警卫队基地", null], "FMI": ["卡莱米机场", null], "FMM": ["梅明根机场", null], "FMN": ["四角落支线机场", null], "FMO": ["明斯特奥斯纳布吕克国际机场", null], "FMU": ["佛罗伦斯市立机场", null], "FMY": ["佩吉飞行场", null], "FNA": ["隆吉国际机场", null], "FNB": ["新勃兰登堡机场", null], "FNC": ["马德拉机场", null], "FNE": ["Fane机场", null], "FNG": ["法达恩古尔马机场", null], "FNH": ["Fincha机场", null], "FNI": ["尼姆加龙机场", null], "FNJ": ["平壤顺安国际机场", null], "FNL": ["科林斯堡-拉夫兰市立机场", null], "FNR": ["Funter湾水上飞机基地", null], "FNT": ["主教国际机场", null], "FNU": ["奥里斯塔诺-Fenosu机场", null], "FOA": ["富拉飞行场", null], "FOC": ["福州长乐国际机场", "福州"], "FOD": ["道奇堡支线机场", null], "FOE": ["托皮卡支线机场", null], "FOG": ["福贾「Gino Lisa」机场", null], "FOK": ["Francis S. Gabreski机场", null], "FOM": ["丰班Nkounja机场", null], "FOO": ["Kornasoren机场", null], "FOR": ["平托马丁斯-福塔雷萨国际机场", null], "FOS": ["福雷斯特机场", null], "FOY": ["Foya机场", null], "FPO": ["大巴哈马国际机场", null], "FPY": ["佩里-弗利机场", null], "FQJ": ["凤庆中和机场", null], "FRA": ["法兰克福机场", null], "FRB": ["福布斯机场", null], "FRC": ["弗朗卡机场", null], "FRD": ["星期五港机场", null], "FRE": ["费拉机场", null], "FRF": ["莱茵-美因空军基地", null], "FRG": ["共和机场", null], "FRH": ["弗伦奇利克市立机场", null], "FRI": ["马绍尔陆军飞行场", null], "FRK": ["弗雷格特岛机场", null], "FRL": ["弗利机场", null], "FRM": ["费尔蒙特市立机场 (明尼苏达州)", null], "FRN": ["布莱恩陆军直升机场", null], "FRO": ["弗卢勒机场", null], "FRR": ["弗兰特罗亚尔-沃伦县机场", null], "FRS": ["马雅世界国际机场", null], "FRT": ["弗鲁蒂亚尔机场", null], "FRW": ["弗朗西斯敦机场", null], "FRY": ["东方斜坡支线机场", null], "FRZ": ["弗里茨拉尔空军基地", null], "FSC": ["菲加里-南科西嘉机场", null], "FSD": ["苏瀑", null], "FSI": ["Henry Post陆军飞行场", null], "FSK": ["斯科特堡市立机场", null], "FSM": ["史密斯堡支线机场", null], "FSP": ["圣皮埃尔机场 (圣皮埃尔和密克隆)", null], "FSS": ["金洛斯皇家空军基地", null], "FST": ["斯托克顿堡-贝可斯县机场", null], "FSU": ["萨姆纳堡市立机场", null], "FSZ": ["静冈机场", null], "FTA": ["福杜纳机场", null], "FTE": ["Comandante Armando Tola国际机场", null], "FTI": ["菲图塔机场", null], "FTK": ["Godman陆军飞行场", null], "FTU": ["陶拉纳鲁机场", null], "FTW": ["沃斯堡Meacham国际机场", null], "FTX": ["奥旺多机场", null], "FTY": ["富尔顿县机场 (佐治亚州)", null], "FUE": ["富埃特文图拉机场", null], "FUG": ["阜阳机场", null], "FUJ": ["福江机场", null], "FUK": ["福冈机场", null], "FUL": ["富勒顿市立机场", null], "FUN": ["富纳富提国际机场", null], "FUO": ["佛山沙堤机场", null], "FUT": ["富图纳机场", null], "FVM": ["Fuvahmulah机场", null], "FWA": ["韦恩堡", null], "FWH": ["沃斯堡海軍航空联合预备役基地", null], "FXE": ["劳德代尔堡行政机场", null], "FXO": ["夸姆巴机场", null], "FXY": ["森林城市立机场", null], "FYJ": ["抚远东极机场", null], "FYM": ["费耶特维尔市立机场 (田纳西州)", null], "FYN": ["富蕴可可托海机场", null], "FYT": ["法亚-拉若机场", null], "FYU": ["育空堡机场", null], "FYV": ["Drake飞行场", null], "FZL": ["菲祖利国际机场", null], "FZO": ["布里斯托菲尔顿机场", null], "GAB": ["加布斯机场", null], "GAD": ["东北阿拉巴马支线机场", null], "GAE": ["加贝斯-Matmata国际机场", null], "GAF": ["加夫萨-Ksar国际机场", null], "GAG": ["盖奇机场", null], "GAH": ["盖恩达机场", null], "GAI": ["蒙哥马利县机场", null], "GAJ": ["山形机场", null], "GAL": ["Edward G. Pitka Sr.机场", null], "GAM": ["甘伯尔机场", null], "GAN": ["甘岛国际机场", null], "GAO": ["Mariana Grajales机场", null], "GAQ": ["加奥国际机场", null], "GAS": ["加里萨机场", null], "GAT": ["加普-塔拉尔机场", null], "GAU": ["纳思国际机场", null], "GAX": ["甘巴机场", null], "GAY": ["加雅机场", null], "GAZ": ["Guasopa机场", null], "GBA": ["科茨沃尔德机场", null], "GBB": ["甘巴拉国际机场", null], "GBD": ["大本德市立机场", null], "GBE": ["塞雷茨·卡马爵士国际机场", null], "GBG": ["盖尔斯堡市立机场", null], "GBH": ["Galbraith湖机场", null], "GBJ": ["玛丽-加朗特机场", null], "GBK": ["邦巴托克机场", null], "GBL": ["南高奔岛机场", null], "GBR": ["Walter J. Koladza机场", null], "GBT": ["戈尔甘机场", null], "GBU": ["Khashm el Girba机场", null], "GBZ": ["大屏障机场", null], "GCC": ["吉列-坎贝尔县机场", null], "GCH": ["加奇萨兰机场", null], "GCI": ["根西机场", null], "GCJ": ["中央机场", null], "GCK": ["加登城支线机场", null], "GCM": ["欧文·罗伯茨国际机场", null], "GCN": ["大峡谷国家公园机场", null], "GCW": ["大峡谷西机场", null], "GCY": ["格林维尔-格林县市立机场", null], "GDA": ["Gounda机场", null], "GDC": ["Donaldson中央机场", null], "GDE": ["戈德机场", null], "GDG": ["马格达加奇机场", null], "GDI": ["戈尔迪勒机场", null], "GDJ": ["甘达吉卡机场", null], "GDL": ["瓜达拉哈拉", null], "GDM": ["加德纳市立机场 (麻萨诸塞州)", null], "GDN": ["格但斯克莱赫·瓦文萨机场", null], "GDO": ["瓜斯杜阿利托机场", null], "GDQ": ["贡德尔机场", null], "GDT": ["JAGS麦卡特尼国际机场", null], "GDV": ["道生社區機場", null], "GDW": ["格拉德温Zettel纪念机场", null], "GDX": ["索科尔机场", null], "GDZ": ["格连吉克机场", null], "GEA": ["努美阿洋红机场", null], "GEC": ["列夫科尼科空军基地", null], "GED": ["苏塞克斯县机场", null], "GEG": ["斯波坎国际机场", null], "GEL": ["圣安热卢机场", null], "GEM": ["奥比昂·恩圭马总统国际机场", null], "GEO": ["乔治敦国际机场", null], "GEP": ["热那亚布利吉奥莱车站", null], "GEQ": ["赫塔菲空军基地", null], "GER": ["Rafael Cabrera Mustelier机场", null], "GES": ["三投斯将军国际机场", null], "GET": ["杰拉尔顿机场", null], "GEV": ["耶利瓦勒机场", null], "GEX": ["吉朗机场", null], "GFA": ["马姆斯特罗姆空军基地", null], "GFD": ["Pope飞行场 (印第安纳州)", null], "GFF": ["葛瑞菲斯机场", null], "GFK": ["大福克斯国际机场", null], "GFL": ["Floyd Bennett纪念机场", null], "GFN": ["克拉伦斯", null], "GFR": ["格朗维尔-蒙圣米歇尔飞行场", null], "GFY": ["赫鲁特方丹空军基地", null], "GGC": ["隆巴拉机场", null], "GGE": ["乔治敦县机场", null], "GGF": ["阿尔梅林机场", null], "GGG": ["东德克萨斯支线机场", null], "GGM": ["卡卡梅加机场", null], "GGN": ["加尼奥阿机场", null], "GGO": ["吉格洛机场", null], "GGR": ["加罗韦机场", null], "GGS": ["格雷戈雷斯省长镇机场", null], "GGT": ["埃克苏马国际机场", null], "GGW": ["格拉斯哥机场 (美国)", null], "GHA": ["Noumérat默福迪·扎卡里亚机场", null], "GHB": ["加弗纳港", null], "GHC": ["大哈伯岛机场", null], "GHE": ["加拉奇内机场", null], "GHF": ["吉伯尔施塔特机场", null], "GHM": ["森特维尔市立机场 (田纳西州)", null], "GHN": ["广汉机场", null], "GHS": ["梅拉朗机场", null], "GHT": ["加特机场", null], "GHU": ["瓜莱瓜伊丘机场", null], "GHV": ["布拉索夫-金巴夫国际机场", null], "GIB": ["直布罗陀机场", null], "GIC": ["玻古岛机场", null], "GID": ["基特加机场", null], "GIF": ["温特黑文吉尔伯特机场", null], "GIG": ["里约热内卢/加利昂－安东尼奥·卡洛斯·若宾国际机场", null], "GII": ["锡吉里机场", null], "GIL": ["吉尔吉特", null], "GIR": ["圣地牙哥Vila机场", null], "GIS": ["吉斯伯恩机场", null], "GIU": ["锡吉里耶机场", null], "GIZ": ["吉赞支线机场", null], "GJA": ["瓜纳哈机场", null], "GJL": ["吉杰勒费尔哈特·阿巴斯机场", null], "GJR": ["Gjögur机场", null], "GJT": ["大章克申支线机场", null], "GKA": ["戈罗卡机场", null], "GKD": ["格克切机场", null], "GKE": ["盖伦基兴北约空军基地", null], "GKK": ["Kooddoo机场", null], "GKN": ["格尔卡纳机场", null], "GKT": ["加特林堡-鸽子谷机场", null], "GLA": ["格拉斯哥国际机场", null], "GLB": ["圣卡洛斯Apache机场", null], "GLD": ["古德兰市立机场", null], "GLE": ["盖恩斯维尔市立机场", null], "GLF": ["戈尔菲托机场", null], "GLH": ["中三角洲支线机场", null], "GLI": ["格伦因尼斯机场", null], "GLK": ["阿卜杜拉希·优素福机场", null], "GLL": ["古尔机场", null], "GLN": ["盖勒敏机场", null], "GLO": ["格洛斯特郡机场", null], "GLR": ["盖洛德支线机场", null], "GLS": ["加尔维斯敦的Scholes国际机场", null], "GLT": ["格拉德斯通机场", null], "GLU": ["Gelephu机场", null], "GLV": ["戈洛文机场", null], "GLW": ["格拉斯哥市立机场", null], "GLX": ["加马马拉莫机场", null], "GMA": ["盖梅纳机场", null], "GMB": ["甘贝拉机场", null], "GMD": ["本苏莱曼机场", null], "GME": ["戈梅利机场", null], "GMI": ["加斯马塔机场", null], "GML": ["安东诺夫机场", null], "GMM": ["甘博马机场", null], "GMN": ["格雷默斯机场", null], "GMO": ["贡贝Lawanti国际机场", null], "GMP": ["金浦国际机场", null], "GMQ": ["果洛玛沁机场", null], "GMR": ["托泰盖吉耶机场", null], "GMT": ["花岗山空中停靠站", null], "GMU": ["格林维尔下城机场", null], "GMZ": ["戈梅拉机场", null], "GNA": ["格罗德诺机场", null], "GNB": ["格勒诺布尔-伊泽尔机场", null], "GND": ["弗林特国际机场", null], "GNF": ["Gansner飞行场", null], "GNI": ["绿岛机场", null], "GNJ": ["占贾国际机场", null], "GNM": ["瓜南比机场", null], "GNN": ["吉尼尔机场", null], "GNR": ["Arturo Umberto Illia博士机场", null], "GNS": ["Binaka机场", null], "GNU": ["古德纽斯机场", null], "GNV": ["盖恩斯维尔区域机场", null], "GNY": ["尚勒乌尔法GAP机场", null], "GNZ": ["杭济机场", null], "GOA": ["热那亚－克里斯托弗·哥伦布机场", null], "GOB": ["Robe机场", null], "GOG": ["戈巴比斯机场", null], "GOH": ["努克机场", null], "GOI": ["果阿国际机场", null], "GOJ": ["斯特里吉诺机场", null], "GOK": ["加斯里-爱德蒙支线机场", null], "GOL": ["黄金海滩市立机场", null], "GOM": ["戈马国际机场", null], "GON": ["格罗顿-新伦敦机场", null], "GOO": ["贡迪温迪机场", null], "GOP": ["戈勒克布爾機場", null], "GOQ": ["格尔木机场", null], "GOR": ["戈雷机场", null], "GOT": ["哥德堡－兰德维特机场", null], "GOU": ["加鲁阿国际机场", null], "GOV": ["戈夫机场", null], "GOX": ["莫帕机场", null], "GOZ": ["上奥里亚霍维察机场", null], "GPA": ["帕特雷", null], "GPB": ["瓜拉普阿瓦机场", null], "GPD": ["哥顿山机场", null], "GPI": ["瓜比机场", null], "GPL": ["瓜皮莱斯机场", null], "GPN": ["花园角机场", null], "GPO": ["皮科将军机场", null], "GPS": ["西摩机场", null], "GPT": ["格尔夫波特-比洛克西國際機場", null], "GPZ": ["大急流城-伊塔斯加县机场", null], "GQQ": ["加里安市立机场", null], "GRB": ["格林贝-奥斯汀·斯特劳贝尔国际机场", null], "GRF": ["格雷陆军机场", null], "GRJ": ["乔治机场", null], "GRK": ["基林-胡德堡区域机场", null], "GRO": ["赫罗纳－布拉瓦海岸机场", null], "GRQ": ["格罗宁根机场", null], "GRR": ["杰拉尔德·福特国际机场", null], "GRU": ["圣保罗/瓜鲁柳斯－安德烈·弗朗哥·蒙托罗州长国际机场", null], "GRV": ["格罗兹尼", null], "GRW": ["格拉西奥萨机场", null], "GRX": ["费德里科·加西亚·洛尔卡-格拉纳达机场", null], "GRZ": ["格拉茨机场", null], "GSA": ["伦巴西亚机场", null], "GSB": ["西摩强森空军基地", null], "GSE": ["哥德堡市镇机场", null], "GSI": ["格朗桑蒂机场", null], "GSM": ["格什姆岛国际机场", null], "GSO": ["皮埃蒙特三子城国际机场", null], "GSP": ["格林维尔国际机场", null], "GST": ["古斯塔夫机场", null], "GSV": ["加加林国际机场", null], "GTA": ["恩加托卡埃机场", null], "GTF": ["大瀑布城国际机场", null], "GTO": ["加拉鲁丁机场", null], "GTS": ["The Granites机场", null], "GUA": ["拉奥罗拉国际机场", null], "GUC": ["甘尼森-克雷斯蒂德·比尤特地区机场", null], "GUM": ["安东尼奥·汪帕特国际机场", null], "GUO": ["居里埃尔", null], "GUR": ["格尼机场", null], "GUT": ["英国皇家空军居特斯洛基地", null], "GUW": ["阿特劳机场", null], "GVA": ["日内瓦国际机场", null], "GVW": ["理查兹-格鲍尔空军基地", null], "GWD": ["瓜达尔国际机场", null], "GWL": ["辛迪亚航空站", null], "GWT": ["叙尔特岛机场", null], "GWW": ["加图空军基地", null], "GXH": ["甘南夏河机场", null], "GYA": ["瓜亚拉梅林机场", null], "GYD": ["盖达尔·阿利耶夫国际机场", null], "GYE": ["瓜亚基尔", null], "GYN": ["戈亚尼亚国际机场", null], "GYO": ["塞努邦机场", null], "GYR": ["凤凰城固特异机场", null], "GYS": ["广元盘龙机场", null], "GYU": ["固原六盘山机场", null], "GYY": ["加里/芝加哥国际机场", null], "GZA": ["亚西尔·阿拉法特国际机场", null], "GZG": ["甘孜格萨尔机场", null], "GZI": ["加兹尼机场", null], "GZP": ["加济帕夏机场", null], "GZT": ["加济安泰普", null], "HAA": ["哈什维克机场", null], "HAB": ["兰金菲特机场", null], "HAC": ["八丈岛机场", null], "HAD": ["哈尔姆斯塔德机场", null], "HAE": ["海州机场", null], "HAF": ["半月湾机场", null], "HAH": ["赛义德·易卜拉欣王子国际机场", null], "HAJ": ["汉诺威-朗根哈根机场", null], "HAK": ["海口美兰国际机场", "海口"], "HAL": ["哈拉立机场", null], "HAM": ["汉堡机场", null], "HAN": ["内排国际机场", null], "HAQ": ["Hanimaadhoo国际机场", null], "HAR": ["首都城市机场", null], "HAS": ["哈伊勒地区机场", null], "HAU": ["海于格松機場", null], "HAV": ["何塞·马蒂国际机场", null], "HBA": ["霍巴特国际机场", null], "HBQ": ["祁连机场", null], "HBU": ["科布多省布尔干机场", null], "HBX": ["胡布利机场", null], "HCJ": ["河池金城江机场", null], "HCN": ["恒春机场", null], "HCZ": ["郴州北湖机场", null], "HDG": ["邯郸机场", null], "HDH": ["迪林厄姆机场", null], "HDM": ["哈马丹机场", null], "HDN": ["扬帕谷机场", null], "HDS": ["胡德斯普雷特空军基地", null], "HDY": ["合艾国际机场", null], "HEA": ["赫拉特机场", null], "HEH": ["黑河机场 (缅甸)", null], "HEK": ["黑河瑷珲机场", null], "HEL": ["赫尔辛基-万塔机场", null], "HEM": ["赫尔辛基－马尔米机场", null], "HER": ["伊拉克利翁尼科斯·卡赞察基斯国际机场", null], "HET": ["呼和浩特白塔国际机场", "呼和浩特"], "HEW": ["雅典Ellinikon国际机场", null], "HEX": ["赫雷拉国际机场", null], "HFA": ["海法机场", null], "HFD": ["Brainard机场", null], "HFE": ["合肥新桥国际机场", "合肥"], "HFF": ["麦卡尔营", null], "HFN": ["赫本机场", null], "HFS": ["哈格福什机场", null], "HFT": ["亨墨菲斯机场", null], "HGA": ["埃加勒国际机场", null], "HGH": ["杭州萧山国际机场", "杭州"], "HGN": ["湄宏顺机场", null], "HGR": ["黑格斯敦地方机场", null], "HGU": ["芒特哈根机场", null], "HHE": ["八户航空基地", null], "HHH": ["希尔顿黑德岛机场", null], "HHI": ["惠勒陆军飞行场", null], "HHN": ["哈恩机场", null], "HHP": ["港澳客轮码头", null], "HHQ": ["华欣机场", null], "HHR": ["霍桑市际机场", null], "HHZ": ["希库埃鲁机场", null], "HIA": ["淮安涟水机场", null], "HIB": ["蓝杰地区机场", null], "HID": ["霍恩岛机场", null], "HIF": ["希尔空军基地", null], "HIJ": ["广岛机场", null], "HIK": ["珍珠港-希卡姆联合基地", null], "HIL": ["西拉夫机场", null], "HIN": ["泗川机场", null], "HIR": ["霍尼亚拉国际机场", null], "HIW": ["广岛西机场", null], "HJB": ["和静巴音布鲁克机场", null], "HJJ": ["怀化芷江机场", null], "HJR": ["克久拉霍民用机场", null], "HJT": ["呼吉尔特机场", null], "HKD": ["函馆机场", null], "HKG": ["香港国际机场", "香港"], "HKK": ["霍基蒂卡机场", null], "HKN": ["霍斯金斯机场", null], "HKS": ["霍金斯菲尔德机场", null], "HKT": ["布吉国际机场", null], "HKY": ["希科里地区机场", null], "HLA": ["兰塞里亚国际机场", null], "HLC": ["希尔城市立机场", null], "HLD": ["呼伦贝尔海拉尔机场", null], "HLE": ["圣赫勒拿岛机场", null], "HLG": ["惠灵俄亥俄县机场", null], "HLH": ["乌兰浩特机场", null], "HLN": ["海伦娜区域机场", null], "HLP": ["达哈利姆-珀达纳库苏马机场", null], "HLZ": ["哈密尔顿国际机场", null], "HMA": ["汉特-曼西斯克机场", null], "HMB": ["索哈杰国际机场", null], "HMI": ["哈密机场", null], "HMJ": ["赫梅利尼茨基机场", null], "HMN": ["霍洛曼空军基地", null], "HMO": ["埃莫西约国际机场", null], "HMV": ["赫马凡机场", null], "HMY": ["瑞山飞行场", null], "HNA": ["花卷机场", null], "HND": ["东京国际机场", null], "HNH": ["霍纳机场", null], "HNL": ["丹尼尔·K·井上国际机场", null], "HNM": ["哈纳机场", null], "HNS": ["海恩斯机场", null], "HNY": ["衡阳南岳机场", null], "HOB": ["利郡区域机场", null], "HOD": ["荷台达国际机场", null], "HOE": ["会晒机场", null], "HOF": ["胡富夫", null], "HOG": ["奥尔金", null], "HOM": ["荷马机场", null], "HOP": ["坎贝尔陆军机场", null], "HOR": ["奥尔塔机场", null], "HOU": ["威廉·佩特斯·霍比机场", null], "HOV": ["霍夫登厄什塔-沃尔达机场", null], "HOX": ["霍马林", null], "HPA": ["汤加哈岛机场", null], "HPG": ["神农架机场", null], "HPH": ["吉碑国际机场", null], "HPN": ["威斯特彻斯特县机场", null], "HQL": ["塔什库尔干红其拉甫机场", null], "HQQ": ["安阳红旗渠机场", null], "HRB": ["哈尔滨太平国际机场", "哈尔滨"], "HRE": ["哈拉雷国际机场", null], "HRG": ["赫尔格达国际机场", null], "HRI": ["汉班托塔国际机场", null], "HRK": ["哈尔科夫国际机场", null], "HRL": ["河谷国际机场", null], "HRT": ["乌兹河畔林顿皇家空军基地", null], "HSA": ["哈兹拉特苏丹国际机场", null], "HSC": ["韶关丹霞机场", null], "HSF": ["绥芬河东宁机场", null], "HSG": ["佐贺机场", null], "HSH": ["亨德森公务机机场", null], "HSJ": ["郑州上街机场", null], "HSN": ["舟山普陀山国际机场", null], "HST": ["霍姆斯泰德空军预备役基地", null], "HSV": ["亨茨維爾国际机场", null], "HSZ": ["新竹机场", null], "HTA": ["赤塔机场", null], "HTI": ["汉密尔顿岛", null], "HTM": ["哈特嘎勒机场", null], "HTN": ["和田机场", null], "HTO": ["东汉普顿机场", null], "HTR": ["波照间机场", null], "HTT": ["海西茫崖机场", null], "HTY": ["哈塔伊机场", null], "HUF": ["特雷霍特地区机场", null], "HUI": ["富牌国际机场", null], "HUN": ["花莲机场", null], "HUO": ["霍林郭勒霍林河机场", null], "HUT": ["哈钦森市立机场 (堪萨斯州)", null], "HUU": ["瓦努科", null], "HUX": ["华渡口国际机场", null], "HUY": ["亨伯赛德机场", null], "HUZ": ["惠州平潭机场", null], "HVB": ["赫维湾机场", null], "HVD": ["科布多城", null], "HVG": ["洪宁斯沃格瓦兰机场", null], "HVN": ["特威德纽哈芬机场", null], "HVR": ["哈佛县机场", null], "HWN": ["万基国家公园机场", null], "HWO": ["北佩里机场", null], "HXD": ["德令哈机场", null], "HYA": ["科德角门户机场", null], "HYD": ["拉吉夫·甘地国际机场", null], "HYG": ["海达堡水用机场", null], "HYN": ["台州路桥机场", null], "HYS": ["海斯地区机场", null], "HYV": ["许温凯机场", null], "HZA": ["菏泽牡丹机场", null], "HZB": ["梅维尔-卡洛讷机场", null], "HZG": ["汉中城固机场", null], "HZH": ["黎平机场", null], "HZK": ["胡萨维克机场", null], "HZU": ["成都淮州机场", null], "IAA": ["伊加尔卡机场", null], "IAB": ["麦康奈尔空军基地", null], "IAD": ["华盛顿杜勒斯国际机场", null], "IAG": ["尼亚加拉瀑布城国际机场", null], "IAH": ["乔治·布什洲际机场", null], "IAO": ["席亚高", null], "IAR": ["图诺什纳机场", null], "IAS": ["雅西", null], "IAX": ["米昂阿斯机场", null], "IBA": ["伊巴丹机场", null], "IBR": ["百里飞行场", null], "IBZ": ["伊比沙机场", null], "ICN": ["仁川國際機場", null], "ICT": ["懷特·大衛·艾森豪威爾國家机场", null], "IDA": ["爱达荷福尔斯", null], "IDR": ["霍克尔机场", null], "IEG": ["吉洛纳格拉-巴比莫斯特机场", null], "IEJ": ["伊江岛机场", null], "IEV": ["基辅国际机场", null], "IFN": ["伊斯法罕国际机场", null], "IFO": ["伊万诺-弗兰科夫斯克", null], "IGA": ["马修镇", null], "IGB": ["亚科巴奇工程师机场", null], "IGD": ["厄德尔机场", null], "IGM": ["金曼机场", null], "IGR": ["伊瓜苏瀑布国际机场", null], "IGS": ["英戈尔施塔特/曼兴空军基地", null], "IGT": ["马加斯", null], "IGU": ["伊瓜苏", null], "IIL": ["伊拉姆机场", null], "IJK": ["伊热夫斯克机场", null], "IKA": ["伊玛目霍梅尼国际机场", null], "IKB": ["威尔克斯机场", null], "IKI": ["壹岐机场", null], "IKS": ["季克西机场", null], "IKT": ["伊尔库茨克国际机场", null], "IKU": ["伊塞克湖国际机场", null], "ILD": ["莱里达-阿尔瓜伊雷机场", null], "ILG": ["纽卡斯尔", null], "ILM": ["威明顿国际机场", null], "ILN": ["威尔明顿机场", null], "ILO": ["伊洛伊洛国际机场", null], "ILP": ["松树岛机场", null], "ILR": ["伊洛林国际机场", null], "ILS": ["圣萨尔瓦多-伊洛潘戈", null], "ILY": ["内赫布里底群岛艾拉（ILY）", null], "IMF": ["因帕尔国际机场", null], "IMI": ["伊奈机场", null], "IMK": ["锡米科特机场", null], "IMP": ["因佩拉特里斯机场", null], "INC": ["银川河东机场", "银川"], "IND": ["印第安纳波利斯国际机场", null], "ING": ["阿根廷湖机场", null], "INI": ["尼什", null], "INN": ["因斯布鲁克机场", null], "INS": ["克里奇空军基地", null], "INU": ["诺鲁国际机场", null], "INV": ["印威内斯机场", null], "INW": ["温斯洛-林德伯格地区机场", null], "IOB": ["因斯布鲁克火车总站", null], "IOM": ["马恩岛", null], "IOS": ["伊列乌斯·豪尔赫·阿马多机场", null], "IPA": ["伊波塔机场", null], "IPC": ["马塔维里国际机场", null], "IPH": ["怡保苏丹阿斯兰沙国际机场", null], "IPI": ["圣路易斯机场 (哥伦比亚)", null], "IPT": ["威廉斯波特区域机场", null], "IQA": ["阿萨德空军基地", null], "IQM": ["且末机场", null]}
+{
+"AAA": [
+"阿纳环礁机场",
+"阿纳"
+],
+"AAB": [
+"阿拉伯里机场",
+"阿拉伯里"
+],
+"AAC": [
+"阿里什国际机场",
+"阿里什"
+],
+"AAD": [
+"阿达多",
+null
+],
+"AAE": [
+"安纳巴机场",
+"安纳巴"
+],
+"AAF": [
+"阿巴拉契科拉机场",
+"阿巴拉契科拉"
+],
+"AAG": [
+"阿拉波蒂机场",
+null
+],
+"AAH": [
+"亚琛梅茨布鲁克机场",
+"亚琛"
+],
+"AAI": [
+"阿拉亚斯机场",
+null
+],
+"AAJ": [
+"卡亚那机场",
+"阿瓦拉达姆"
+],
+"AAK": [
+"布阿里基机场",
+"布阿里基"
+],
+"AAL": [
+"奥尔堡机场",
+"奥尔堡"
+],
+"AAM": [
+"马拉马拉机场",
+"马拉马拉"
+],
+"AAN": [
+"艾因国际机场",
+"艾因"
+],
+"AAO": [
+"阿纳科机场",
+"阿纳科"
+],
+"AAP": [
+"安德劳机场",
+"休斯敦"
+],
+"AAQ": [
+"阿那巴机场",
+"阿那巴"
+],
+"AAR": [
+"奥胡斯机场.",
+"奥胡斯"
+],
+"AAS": [
+"阿帕拉普希里机场",
+null
+],
+"AAT": [
+"阿尔泰机场",
+"阿尔泰"
+],
+"AAU": [
+"阿萨奥机场",
+"阿萨奥"
+],
+"AAV": [
+"阿拉山谷机场",
+"苏莱拉"
+],
+"AAX": [
+"罗梅乌泽马机场",
+"阿拉沙"
+],
+"AAY": [
+"艾尔格哈达机场",
+"艾尔格哈达"
+],
+"AAZ": [
+"克萨尔特南戈机场",
+"克萨尔特南戈"
+],
+"ABA": [
+"阿巴坎机场",
+"阿巴坎"
+],
+"ABB": [
+"阿宾登机场",
+"阿宾登"
+],
+"ABC": [
+"阿尔巴塞特机场",
+"阿尔瓦塞特省"
+],
+"ABD": [
+"阿巴丹机场",
+"阿巴丹"
+],
+"ABE": [
+"阿伦敦机场",
+"阿伦敦"
+],
+"ABF": [
+"阿拜昂环礁机场",
+"阿拜昂环礁"
+],
+"ABG": [
+"阿宾登丘陵机场",
+"阿宾登"
+],
+"ABH": [
+"阿尔法机场",
+"阿尔法"
+],
+"ABI": [
+"阿比林机场",
+"阿比林"
+],
+"ABJ": [
+"阿必尚国际机场",
+"阿比让"
+],
+"ABK": [
+"卡布里达机场",
+"卡布里达"
+],
+"ABL": [
+"安布勒机场",
+"安布勒"
+],
+"ABM": [
+"巴马加机场",
+"巴马加"
+],
+"ABN": [
+"阿尔比纳",
+"阿尔比纳"
+],
+"ABO": [
+"阿博伊索机场",
+null
+],
+"ABP": [
+"阿塔坎巴机场",
+null
+],
+"ABQ": [
+"阿尔伯克基国际机场",
+"阿尔伯克基"
+],
+"ABR": [
+"阿伯丁机场",
+"阿伯丁"
+],
+"ABS": [
+"阿布辛拜勒机场",
+"阿布辛拜勒"
+],
+"ABT": [
+"巴哈机场",
+"巴哈"
+],
+"ABU": [
+"阿坦布阿机场",
+"阿坦布阿"
+],
+"ABV": [
+"阿布贾机场",
+"阿布贾"
+],
+"ABW": [
+"阿包机场",
+null
+],
+"ABX": [
+"奥尔伯里机场",
+"奥尔伯里"
+],
+"ABY": [
+"佐治亚州奥尔巴尼机场",
+"奥尔巴尼"
+],
+"ABZ": [
+"亚伯丁国际机场",
+"亚伯丁"
+],
+"ACA": [
+"阿卡普尔科机场",
+"阿卡普尔科"
+],
+"ACB": [
+"安特里姆郡机场",
+"贝莱尔"
+],
+"ACC": [
+"科托卡机场",
+"阿克拉"
+],
+"ACD": [
+"阿尔西德斯·费尔南德斯机场",
+"阿坎迪"
+],
+"ACE": [
+"阿雷西费兰萨罗特机场",
+"兰萨罗特"
+],
+"ACF": [
+"阿拉尔塔里木机场",
+null
+],
+"ACH": [
+"圣加伦-阿尔滕海恩机场",
+null
+],
+"ACI": [
+"奥尔德尼机场",
+null
+],
+"ACJ": [
+"阿奴拉达普勒机场",
+"阿努拉德普勒"
+],
+"ACK": [
+"南塔克特纪念机场",
+null
+],
+"ACN": [
+"阿库尼亚国际机场",
+"阿库尼亚城"
+],
+"ACP": [
+"萨哈德机场",
+"马拉盖"
+],
+"ACR": [
+"阿拉拉夸拉",
+"阿拉拉夸拉"
+],
+"ACS": [
+"阿钦斯克",
+"阿钦斯克"
+],
+"ACT": [
+"韦科机场",
+"韦科"
+],
+"ACU": [
+"阿速图波机场",
+null
+],
+"ACV": [
+"阿克塔机场",
+"欧雷"
+],
+"ACX": [
+"兴义机场",
+"兴义"
+],
+"ACY": [
+"大西洋城机场",
+"大西洋城"
+],
+"ACZ": [
+"扎博勒机场",
+"扎博勒"
+],
+"ADA": [
+"亚达那机场",
+"亚达那"
+],
+"ADB": [
+"阿德南·曼德列斯机场",
+"伊兹密尔"
+],
+"ADC": [
+"安达孔贝机场",
+"安达孔贝"
+],
+"ADD": [
+"博莱国际机场",
+"亚的斯亚贝巴"
+],
+"ADE": [
+"亚丁国际机场",
+"亚丁"
+],
+"ADF": [
+"阿德亚曼",
+"阿德亚曼"
+],
+"ADG": [
+"阿德里安机场",
+"阿德里安"
+],
+"ADH": [
+"阿尔丹河机场",
+"阿尔丹河"
+],
+"ADI": [
+"阿兰迪斯机场",
+null
+],
+"ADJ": [
+"安曼",
+"安曼"
+],
+"ADK": [
+"埃达克岛机场",
+"埃达克岛"
+],
+"ADL": [
+"阿德莱德机场",
+"阿德莱德"
+],
+"ADM": [
+"阿德莫尔",
+"阿德莫尔"
+],
+"ADO": [
+"安达穆卡机场",
+"安达穆卡"
+],
+"ADP": [
+"阿努拉德普勒",
+"阿努拉德普勒"
+],
+"ADQ": [
+"科迪亚克机场",
+"科迪亚克"
+],
+"ADR": [
+"安德鲁斯罗伯特机场",
+"安德鲁斯"
+],
+"ADS": [
+"达拉斯机场",
+"达拉斯"
+],
+"ADT": [
+"埃达的机场",
+"埃达"
+],
+"ADU": [
+"阿尔达比勒",
+"阿尔达比勒"
+],
+"ADV": [
+"杜艾因机场",
+null
+],
+"ADW": [
+"安德鲁斯空军基地",
+"坎普泉"
+],
+"ADX": [
+"卢赫斯基地",
+"圣安德列"
+],
+"ADY": [
+"奥尔代斯",
+"奥尔代斯"
+],
+"ADZ": [
+"圣安德烈斯岛机场",
+"圣安德烈斯"
+],
+"AEA": [
+"阿贝马马机场",
+"阿贝马马"
+],
+"AEB": [
+"右江机场",
+"百色市"
+],
+"AEG": [
+"埃克戈当机场",
+"巴东实林泮"
+],
+"AEH": [
+"阿贝歇机场",
+"阿贝歇"
+],
+"AEI": [
+"阿尔赫西拉斯直升机场",
+null
+],
+"AEK": [
+"阿塞奇机场",
+"阿塞奇"
+],
+"AEL": [
+"艾伯特利机场",
+"艾伯特利"
+],
+"AEO": [
+"阿尤恩阿特鲁斯",
+"阿尤恩阿特鲁斯"
+],
+"AEP": [
+"霍尔赫纽贝里机场",
+"布宜诺斯艾利斯"
+],
+"AER": [
+"索契机场",
+"索契"
+],
+"AES": [
+"奥勒松维格拉机场",
+"奥勒松"
+],
+"AET": [
+"阿拉卡基特",
+"阿拉卡基特"
+],
+"AEU": [
+"阿布穆萨岛机场",
+"阿布穆萨岛"
+],
+"AEX": [
+"美国亚历山大机场",
+"亚历山大,美国"
+],
+"AEY": [
+"阿克雷里",
+"阿克雷里"
+],
+"AFA": [
+"圣拉斐尔机场",
+"圣拉斐尔"
+],
+"AFD": [
+"艾尔弗雷德港",
+"艾尔弗雷德港"
+],
+"AFF": [
+"科罗拉多斯普林斯",
+"科罗拉多斯普林斯"
+],
+"AFI": [
+"阿马尔菲",
+"阿马尔菲"
+],
+"AFL": [
+"上弗洛雷斯塔",
+"上弗洛雷斯塔"
+],
+"AFN": [
+"加夫雷机场",
+"加夫雷"
+],
+"AFO": [
+"阿夫顿",
+"阿夫顿"
+],
+"AFR": [
+"阿佛雷机场",
+"阿佛雷"
+],
+"AFS": [
+"扎拉夫尚机场",
+"扎拉夫尚"
+],
+"AFT": [
+"阿富塔拉机场",
+"阿富塔拉"
+],
+"AFW": [
+"沃思堡机场",
+"沃思堡"
+],
+"AFY": [
+"阿菲永机场",
+"阿菲永"
+],
+"AFZ": [
+"萨卜泽瓦尔机场",
+"萨卜泽瓦尔"
+],
+"AGA": [
+"阿加迪尔机场",
+"阿加迪尔"
+],
+"AGB": [
+"奥尔斯堡机场",
+"奥尔斯堡"
+],
+"AGC": [
+"匹兹堡机场",
+"匹兹堡"
+],
+"AGD": [
+"安基机场",
+null
+],
+"AGE": [
+"旺格奥格机场",
+null
+],
+"AGF": [
+"阿让机场",
+"阿让"
+],
+"AGH": [
+"恩厄尔霍尔姆",
+"恩厄尔霍尔姆"
+],
+"AGI": [
+"瓦赫宁恩",
+"瓦赫宁恩"
+],
+"AGJ": [
+"粟国村机场",
+"粟国村"
+],
+"AGL": [
+"瓦尼盖拉机场",
+null
+],
+"AGM": [
+"塔西拉克直升机场",
+null
+],
+"AGN": [
+"安贡水上飞机基地",
+null
+],
+"AGO": [
+"木兰市立机场",
+null
+],
+"AGP": [
+"马拉加机场",
+"马拉加"
+],
+"AGQ": [
+"阿格里尼翁军用机场",
+null
+],
+"AGR": [
+"阿格拉机场",
+"阿格拉"
+],
+"AGS": [
+"奥古斯塔机场",
+"奥古斯塔"
+],
+"AGT": [
+"东方市国际机场",
+"东方市(埃斯特城)"
+],
+"AGU": [
+"阿瓜斯卡连特斯机场",
+"阿瓜斯卡连特斯"
+],
+"AGV": [
+"阿卡里瓜机场",
+"阿卡里瓜"
+],
+"AGW": [
+"阿格纽机场",
+null
+],
+"AGX": [
+"阿格蒂岛机场",
+"阿格蒂岛"
+],
+"AGZ": [
+"阿赫内斯机场",
+"阿赫内斯"
+],
+"AHB": [
+"艾卜哈支线机场",
+"海米斯穆谢特"
+],
+"AHC": [
+"赫尔隆机场",
+"赫尔隆"
+],
+"AHD": [
+"阿德摩尔市中心行政机场",
+null
+],
+"AHE": [
+"阿黑机场",
+"阿黑"
+],
+"AHF": [
+"阿拉珀霍市立机场",
+null
+],
+"AHH": [
+"埃默里机场",
+"埃默里"
+],
+"AHI": [
+"阿马哈尔机场",
+"阿马哈尔"
+],
+"AHJ": [
+"阿坝红原机场",
+"阿坝/红原"
+],
+"AHL": [
+"艾沙尔顿机场",
+"艾沙尔顿"
+],
+"AHN": [
+"雅典机场",
+"雅典"
+],
+"AHO": [
+"阿尔盖罗机场",
+"阿尔盖罗"
+],
+"AHS": [
+"阿华斯机场",
+"阿华斯"
+],
+"AHU": [
+"谢里夫艾迪里斯机场",
+"胡塞马"
+],
+"AHZ": [
+"阿尔普迪埃机场",
+"阿尔普迪埃"
+],
+"AIA": [
+"阿莱恩斯市立机场",
+null
+],
+"AIC": [
+"埃林拉普拉普艾罗克机场",
+null
+],
+"AID": [
+"安德森机场",
+"安德森"
+],
+"AIE": [
+"艾奥梅机场",
+"艾奥梅"
+],
+"AIF": [
+"阿西斯机场",
+null
+],
+"AIG": [
+"亚林加机场",
+"亚林加"
+],
+"AIH": [
+"埃阿姆巴克机场",
+"埃阿姆巴克"
+],
+"AII": [
+"阿里萨比耶机场",
+"阿里萨比耶"
+],
+"AIK": [
+"艾肯机场",
+"艾肯"
+],
+"AIM": [
+"艾卢克机场",
+null
+],
+"AIN": [
+"温赖特机场 (阿拉斯加州)",
+null
+],
+"AIO": [
+"大西洋镇机场",
+"大西洋镇"
+],
+"AIP": [
+"艾林拉帕拉普环礁",
+"艾林拉帕拉普环礁"
+],
+"AIR": [
+"阿里普阿南机场",
+null
+],
+"AIS": [
+"阿罗赖岛机场",
+"阿罗赖岛"
+],
+"AIT": [
+"艾图塔基机场",
+"艾图塔基"
+],
+"AIU": [
+"阿蒂乌岛机场",
+"阿蒂乌岛"
+],
+"AIV": [
+"艾丽斯维尔机场",
+"艾丽斯维尔"
+],
+"AIW": [
+"埃埃斯机场",
+"埃埃斯"
+],
+"AIY": [
+"拜德菲尔德机场",
+null
+],
+"AIZ": [
+"凯撒机场",
+"凯撒"
+],
+"AJA": [
+"阿雅克肖机场",
+"阿雅克修"
+],
+"AJF": [
+"朱夫地区",
+"朱夫地区"
+],
+"AJI": [
+"阿勒机场",
+"阿勒"
+],
+"AJJ": [
+"阿克茹特",
+"阿克茹特"
+],
+"AJK": [
+"阿拉克机场",
+"阿拉克"
+],
+"AJL": [
+"艾藻尔机场",
+"艾藻尔"
+],
+"AJN": [
+"昂儒昂机场",
+"昂儒昂"
+],
+"AJR": [
+"阿尔维斯尧尔",
+"阿尔维斯尧尔"
+],
+"AJU": [
+"阿拉卡茹机场",
+"阿拉卡茹"
+],
+"AJY": [
+"阿加德兹机场",
+"阿加德兹"
+],
+"AKA": [
+"安康富强机场",
+null
+],
+"AKB": [
+"阿特卡机场",
+"阿特卡"
+],
+"AKC": [
+"阿克伦机场",
+"阿克伦"
+],
+"AKD": [
+"阿科拉",
+"阿科拉"
+],
+"AKE": [
+"阿基埃尼机场",
+null
+],
+"AKF": [
+"库夫机场",
+"库夫"
+],
+"AKG": [
+"奥克港机场",
+"奥克港"
+],
+"AKH": [
+"苏丹王子空军基地",
+null
+],
+"AKI": [
+"阿基亚克机场",
+null
+],
+"AKJ": [
+"旭川机场",
+"旭川"
+],
+"AKK": [
+"阿克希奥克机场",
+"阿克希奥克"
+],
+"AKL": [
+"奥克兰机场",
+"奥克兰"
+],
+"AKM": [
+"扎库马机场",
+null
+],
+"AKN": [
+"萨蒙王村机场",
+"萨蒙王村"
+],
+"AKO": [
+"科罗拉多平原支线机场",
+null
+],
+"AKP": [
+"阿纳克图沃克帕斯机场",
+"阿纳克图沃克帕斯"
+],
+"AKQ": [
+"阿斯特拉·克赛特拉空军基地",
+null
+],
+"AKR": [
+"阿克雷里",
+"阿克雷里"
+],
+"AKS": [
+"奥基",
+"奥基"
+],
+"AKT": [
+"亚克罗提利",
+"亚克罗提利"
+],
+"AKU": [
+"阿克苏机场",
+"阿克苏"
+],
+"AKV": [
+"阿库利维克机场",
+null
+],
+"AKW": [
+"艾哈加里机场",
+"艾哈加里"
+],
+"AKX": [
+"阿克托比机场",
+"阿克纠宾斯克"
+],
+"AKY": [
+"阿恰布",
+"阿恰布"
+],
+"ALA": [
+"阿拉木图机场",
+"阿拉木图"
+],
+"ALB": [
+"奥尔巴尼机场",
+"奥尔巴尼"
+],
+"ALC": [
+"阿里坎特机场",
+"阿利坎特"
+],
+"ALD": [
+"阿莱尔塔机场",
+null
+],
+"ALE": [
+"阿尔派恩-卡斯帕利斯市立机场",
+null
+],
+"ALF": [
+"阿尔塔机场",
+"阿尔塔"
+],
+"ALG": [
+"阿尔及尔机场",
+"阿尔及尔"
+],
+"ALH": [
+"奥尔巴尼",
+"奥尔巴尼"
+],
+"ALI": [
+"爱丽斯国际机场",
+null
+],
+"ALJ": [
+"亚历山大贝",
+"亚历山大贝"
+],
+"ALL": [
+"阿尔本加机场",
+null
+],
+"ALM": [
+"阿拉莫戈多白沙区域机场",
+null
+],
+"ALN": [
+"伯索尔托地方机场",
+null
+],
+"ALO": [
+"滑铁卢支线机场",
+null
+],
+"ALP": [
+"阿勒波机场",
+"阿勒波"
+],
+"ALQ": [
+"阿莱格雷蒂机场",
+"阿莱格雷蒂"
+],
+"ALR": [
+"亚历山德拉机场",
+"亚历山德拉"
+],
+"ALS": [
+"圣路易斯谷地区机场",
+null
+],
+"ALT": [
+"阿伦克尔机场",
+null
+],
+"ALU": [
+"阿卢拉机场",
+null
+],
+"ALW": [
+"沃拉沃拉地区机场",
+"沃拉沃拉"
+],
+"ALX": [
+"亚历山大城",
+"亚历山大城"
+],
+"ALY": [
+"阿拉伯堡机场",
+null
+],
+"ALZ": [
+"Alitak水上飞机基地",
+null
+],
+"AMA": [
+"阿马里洛机场",
+"阿马里洛"
+],
+"AMB": [
+"安比卢贝机场",
+null
+],
+"AMC": [
+"安提曼",
+"安提曼"
+],
+"AMD": [
+"艾哈迈达巴德国际机场",
+"艾哈迈达巴德"
+],
+"AMF": [
+"阿马机场",
+"阿马"
+],
+"AMH": [
+"阿尔巴门奇",
+"阿尔巴门奇"
+],
+"AMI": [
+"瑟拉帕朗机场",
+null
+],
+"AMJ": [
+"阿尔梅纳拉机场",
+"阿尔梅纳拉"
+],
+"AMK": [
+"阿尼马斯机场",
+null
+],
+"AMM": [
+"阿勒娅王后国际机场",
+"安曼"
+],
+"AMN": [
+"阿勒马机场",
+"阿勒马"
+],
+"AMO": [
+"马奥机场",
+null
+],
+"AMP": [
+"安帕尼希机场",
+null
+],
+"AMQ": [
+"安汶机场",
+"安汶"
+],
+"AMS": [
+"西佛尔机场",
+"阿姆斯特丹"
+],
+"AMT": [
+"阿马塔机场",
+"阿马塔"
+],
+"AMV": [
+"阿姆杰尔马",
+"阿姆杰尔马"
+],
+"AMW": [
+"艾姆斯",
+"艾姆斯"
+],
+"AMY": [
+"安巴图迈因蒂",
+"安巴图迈因蒂"
+],
+"AMZ": [
+"阿德莫尔",
+"阿德莫尔"
+],
+"ANA": [
+"安加玛马拉机场",
+null
+],
+"ANB": [
+"安尼斯敦支线机场",
+null
+],
+"ANC": [
+"泰德·史蒂文斯安克雷奇国际机场",
+"安克雷奇"
+],
+"AND": [
+"安德森支线机场",
+null
+],
+"ANE": [
+"昂热-卢瓦尔机场",
+null
+],
+"ANF": [
+"安托法加斯塔机场",
+"安托法加斯塔"
+],
+"ANG": [
+"昂古莱姆-干邑国际机场",
+null
+],
+"ANI": [
+"阿尼亚克机场",
+null
+],
+"ANJ": [
+"扎纳加机场",
+null
+],
+"ANK": [
+"安卡拉伊蒂梅斯机场",
+"安卡拉"
+],
+"ANL": [
+"安杜洛机场",
+null
+],
+"ANM": [
+"安达拉哈机场",
+"安达拉哈"
+],
+"ANN": [
+"安妮特岛机场",
+null
+],
+"ANO": [
+"安戈谢机场",
+null
+],
+"ANP": [
+"安纳波利斯",
+"安纳波利斯"
+],
+"ANQ": [
+"安哥拉城机场",
+"安哥拉"
+],
+"ANR": [
+"安特卫普国际机场",
+"安特卫普"
+],
+"ANS": [
+"安达韦拉斯机场",
+null
+],
+"ANU": [
+"维尔伯德国际机场",
+"安提瓜"
+],
+"ANV": [
+"安维克机场",
+"安维克"
+],
+"ANW": [
+"安斯沃思机场",
+"安斯沃思"
+],
+"ANX": [
+"安德内斯机场",
+"安德内斯"
+],
+"ANY": [
+"安东尼市立机场",
+null
+],
+"AOC": [
+"诺比茨机场",
+"阿尔滕堡"
+],
+"AOD": [
+"阿布德亚机场",
+null
+],
+"AOE": [
+"安纳托里亚机场",
+"埃斯基谢希尔"
+],
+"AOG": [
+"鞍山机场",
+"鞍山"
+],
+"AOH": [
+"利马机场",
+"利马"
+],
+"AOI": [
+"安科纳机场",
+"安科纳"
+],
+"AOJ": [
+"青森机场",
+"青森县"
+],
+"AOK": [
+"喀帕苏斯机场",
+"喀帕苏斯岛"
+],
+"AOL": [
+"帕索德洛斯利布雷斯",
+"帕索德洛斯利布雷斯"
+],
+"AOM": [
+"亚当机场",
+null
+],
+"AOO": [
+"阿尔托纳机场",
+"阿尔托纳"
+],
+"AOP": [
+"Alférez FAP Alfredo Vladimir Sara Bauer机场",
+null
+],
+"AOR": [
+"亚罗士打机场",
+"亚罗士打"
+],
+"AOS": [
+"Amook湾水上飞机基地",
+null
+],
+"AOT": [
+"奥斯塔",
+"奥斯塔"
+],
+"AOU": [
+"阿速坡",
+"阿速坡"
+],
+"APA": [
+"百周年纪念机场",
+null
+],
+"APB": [
+"阿波洛",
+"阿波洛"
+],
+"APC": [
+"纳帕机场",
+"纳帕"
+],
+"APD": [
+"阿隆·帕拉卡机场",
+null
+],
+"APF": [
+"那不勒斯机场",
+"那不勒斯"
+],
+"APG": [
+"阿伯丁(巴尔蒂摩尔)机场",
+"阿伯丁(巴尔蒂摩尔)"
+],
+"APH": [
+"鲍灵格林机场",
+"鲍灵格林"
+],
+"API": [
+"路易斯·F·戈梅兹·尼诺上尉空军基地",
+null
+],
+"APJ": [
+"阿里普兰机场",
+null
+],
+"APK": [
+"阿帕塔基机场",
+"阿帕塔基"
+],
+"APL": [
+"楠普拉机场",
+"楠普拉"
+],
+"APN": [
+"阿尔皮纳机场",
+"阿尔皮纳"
+],
+"APO": [
+"安东尼奥·劳丹·贝滕各尔特机场",
+null
+],
+"APQ": [
+"阿拉皮拉卡机场",
+"阿拉皮拉卡"
+],
+"APR": [
+"阿普里尔里弗机场",
+"阿普里尔里弗"
+],
+"APS": [
+"阿纳波利斯机场",
+"阿纳波利斯"
+],
+"APT": [
+"贾斯珀机场",
+"贾斯珀"
+],
+"APU": [
+"阿普卡拉纳机场",
+null
+],
+"APV": [
+"苹果谷机场",
+"苹果谷"
+],
+"APW": [
+"法莱奥洛国际机场",
+"阿皮亚"
+],
+"APX": [
+"阿拉蓬加斯机场",
+"阿拉蓬加斯"
+],
+"APZ": [
+"萨帕拉机场",
+"萨帕拉"
+],
+"AQA": [
+"阿拉拉夸拉机场",
+"阿拉拉夸拉"
+],
+"AQB": [
+"圣克鲁斯－德尔基切机场",
+"圣克鲁斯－德尔基切"
+],
+"AQG": [
+"安庆机场",
+"安庆"
+],
+"AQI": [
+"凯苏马机场",
+"凯苏马"
+],
+"AQJ": [
+"侯赛因国王国际机场",
+"亚喀巴"
+],
+"AQP": [
+"阿雷基帕机场",
+"阿雷基帕"
+],
+"AQY": [
+"Girdwood机场",
+null
+],
+"ARA": [
+"阿加迪亚纳支线机场",
+null
+],
+"ARB": [
+"安娜堡城市机场",
+null
+],
+"ARC": [
+"北极村机场",
+null
+],
+"ARD": [
+"阿洛岛机场",
+null
+],
+"ARE": [
+"安东尼奥Juarbe Pol机场",
+null
+],
+"ARG": [
+"沃尔纳特岭支线机场",
+null
+],
+"ARH": [
+"阿尔汉格尔斯克机场",
+"阿尔汉格尔斯克"
+],
+"ARI": [
+"阿里卡国际机场",
+"阿里卡"
+],
+"ARJ": [
+"阿尔索机场",
+null
+],
+"ARK": [
+"阿鲁沙机场",
+null
+],
+"ARL": [
+"阿尔利机场",
+null
+],
+"ARM": [
+"阿米代尔",
+"阿米代尔"
+],
+"ARN": [
+"阿兰达机场",
+"斯德哥尔摩"
+],
+"ARQ": [
+"阿劳奎塔机场",
+"阿劳奎塔"
+],
+"ARR": [
+"上里奥森格尔机场",
+null
+],
+"ART": [
+"水镇国际机场",
+null
+],
+"ARU": [
+"阿拉萨图巴机场",
+null
+],
+"ARV": [
+"米诺阔机场",
+"米诺阔"
+],
+"ARW": [
+"阿拉德机场",
+"阿拉德"
+],
+"ARY": [
+"亚拉腊山",
+"亚拉腊山"
+],
+"ARZ": [
+"恩泽托机场",
+"恩泽托"
+],
+"ASA": [
+"阿萨布机场",
+"阿萨布"
+],
+"ASB": [
+"阿什哈巴德国际机场",
+"阿什哈巴德"
+],
+"ASC": [
+"阿森松岛",
+"阿森松岛"
+],
+"ASD": [
+"安德罗斯城机场",
+"安德罗斯城"
+],
+"ASE": [
+"阿斯彭机场",
+"阿斯彭"
+],
+"ASF": [
+"阿斯特拉罕机场",
+"阿斯特拉罕"
+],
+"ASG": [
+"艾士伯顿机场",
+"艾士伯顿"
+],
+"ASH": [
+"纳舒厄机场",
+null
+],
+"ASI": [
+"乔治敦机场",
+"詹姆斯敦"
+],
+"ASJ": [
+"奄美大岛机场",
+"奄美大岛"
+],
+"ASK": [
+"亚穆苏克罗机场",
+"亚穆苏克罗"
+],
+"ASL": [
+"马歇尔机场",
+"马歇尔"
+],
+"ASM": [
+"阿斯马拉机场",
+"阿斯马拉"
+],
+"ASN": [
+"塔拉迪拉机场",
+"塔拉迪拉"
+],
+"ASO": [
+"阿索萨机场",
+null
+],
+"ASP": [
+"艾丽斯斯普林斯机场",
+"艾丽斯斯普林斯"
+],
+"ASQ": [
+"奥斯汀机场",
+null
+],
+"ASR": [
+"埃尔基莱特国际机场",
+"开塞利"
+],
+"AST": [
+"阿斯托里亚机场",
+"阿斯托里亚"
+],
+"ASU": [
+"亚松森机场",
+"亚松森"
+],
+"ASV": [
+"安博塞利机场",
+"安博塞利"
+],
+"ASW": [
+"阿斯旺国际机场",
+"阿斯旺"
+],
+"ASX": [
+"阿什兰机场",
+"阿什兰"
+],
+"ASY": [
+"阿什利机场",
+"阿什利"
+],
+"ATA": [
+"瓦拉斯机场",
+null
+],
+"ATB": [
+"阿特巴拉",
+"阿特巴拉"
+],
+"ATC": [
+"阿瑟镇机场",
+"阿瑟镇"
+],
+"ATD": [
+"阿托伊菲机场",
+"阿托伊菲"
+],
+"ATE": [
+"安特勒斯市立机场",
+null
+],
+"ATF": [
+"安巴托机场",
+"安巴托"
+],
+"ATG": [
+"巴基斯坦敏哈斯空军基地",
+null
+],
+"ATH": [
+"雅典国际机场",
+"雅典"
+],
+"ATJ": [
+"安齐拉贝机场",
+"安齐拉贝"
+],
+"ATK": [
+"阿特卡什克机场",
+"阿特卡什克"
+],
+"ATL": [
+"哈兹菲尔德.杰克逊国际机场",
+"亚特兰大"
+],
+"ATM": [
+"阿尔塔米拉机场",
+"阿尔塔米拉"
+],
+"ATN": [
+"纳马塔奈机场",
+"纳马塔奈"
+],
+"ATO": [
+"哥顿·K·布什机场",
+null
+],
+"ATP": [
+"艾塔佩机场",
+"艾塔佩"
+],
+"ATQ": [
+"阿姆利泽机场",
+"阿姆利则"
+],
+"ATR": [
+"阿塔尔",
+"阿塔尔"
+],
+"ATS": [
+"阿蒂西亚市立机场",
+null
+],
+"ATT": [
+"Atmautluak机场",
+null
+],
+"ATU": [
+"阿图岛机场",
+"阿图岛"
+],
+"ATV": [
+"阿提机场",
+"阿提"
+],
+"ATW": [
+"阿普尔顿机场",
+"阿普尔顿"
+],
+"ATX": [
+"阿特巴萨尔机场",
+null
+],
+"ATY": [
+"沃特敦机场",
+"沃特敦"
+],
+"ATZ": [
+"阿西尤特机场",
+"阿西尤特"
+],
+"AUA": [
+"雷纳－比特里克斯机场",
+"阿鲁巴"
+],
+"AUC": [
+"阿劳卡机场",
+"阿劳卡"
+],
+"AUD": [
+"奥古斯塔斯当斯机场",
+"奥古斯塔斯当斯"
+],
+"AUE": [
+"Abu Rudeis机场",
+null
+],
+"AUF": [
+"欧塞尔机场",
+"欧塞尔"
+],
+"AUG": [
+"奥古斯塔机场",
+"奥古斯塔"
+],
+"AUH": [
+"阿布扎比国际机场",
+"阿布扎比"
+],
+"AUI": [
+"阿乌阿岛机场",
+"阿乌阿岛"
+],
+"AUJ": [
+"安布恩提机场",
+"安布恩提"
+],
+"AUK": [
+"阿拉卡纳克机场",
+null
+],
+"AUL": [
+"奥尔机场",
+null
+],
+"AUM": [
+"奥斯汀",
+"奥斯汀"
+],
+"AUN": [
+"奥本机场",
+"奥本"
+],
+"AUO": [
+"奥本",
+"奥本"
+],
+"AUP": [
+"阿高恩机场",
+"阿高恩"
+],
+"AUQ": [
+"阿图奥纳机场",
+"阿图奥纳"
+],
+"AUR": [
+"欧里亚克-Tronquières机场",
+null
+],
+"AUS": [
+"奥斯汀国际机场",
+"奥斯汀"
+],
+"AUT": [
+"阿陶罗机场",
+"阿陶罗"
+],
+"AUU": [
+"奥卢昆机场",
+"奥卢昆"
+],
+"AUV": [
+"奥默机场",
+"奥默"
+],
+"AUW": [
+"沃索机场",
+"沃索"
+],
+"AUX": [
+"阿拉瓜伊纳机场",
+"阿拉瓜伊纳"
+],
+"AUY": [
+"阿内蒂乌姆机场",
+"阿内蒂乌姆"
+],
+"AUZ": [
+"奥罗拉机场",
+"奥罗拉"
+],
+"AVA": [
+"黄果树机场",
+null
+],
+"AVB": [
+"阿维亚诺机场",
+"阿维亚诺"
+],
+"AVG": [
+"奥文机场",
+"奥文"
+],
+"AVI": [
+"马克西莫·戈麦斯机场",
+null
+],
+"AVK": [
+"阿法伊克希尔机场",
+"阿法伊克希尔"
+],
+"AVL": [
+"阿什维尔机场",
+"阿什维尔"
+],
+"AVN": [
+"阿维尼翁机场",
+"阿维尼翁"
+],
+"AVO": [
+"埃文帕克机场",
+"埃文帕克"
+],
+"AVP": [
+"威克斯巴勒国际机场",
+"斯克兰顿"
+],
+"AVR": [
+"阿尔韦卡机场",
+"阿尔韦卡"
+],
+"AVU": [
+"阿武阿武机场",
+"阿武阿武"
+],
+"AVV": [
+"爱华隆机场",
+"劳拉"
+],
+"AVW": [
+"图森机场",
+"图森"
+],
+"AVX": [
+"卡塔莉娜机场",
+null
+],
+"AWA": [
+"阿瓦萨机场",
+null
+],
+"AWB": [
+"阿瓦巴机场",
+"阿瓦巴"
+],
+"AWD": [
+"阿尼瓦机场",
+"阿尼瓦"
+],
+"AWE": [
+"阿洛维机场",
+"阿洛维"
+],
+"AWK": [
+"复活岛机场",
+"复活岛"
+],
+"AWM": [
+"西孟菲斯机场",
+"西孟菲斯"
+],
+"AWZ": [
+"阿瓦士机场",
+"阿瓦士"
+],
+"AXA": [
+"克莱顿·劳埃德国际机场",
+"峡谷"
+],
+"AXB": [
+"Maxson飞行场",
+null
+],
+"AXC": [
+"阿拉马克机场",
+"阿拉马克"
+],
+"AXD": [
+"阿历山德鲁波利斯机场",
+"阿历山德鲁波利斯"
+],
+"AXF": [
+"阿拉善左旗",
+"阿拉善左旗"
+],
+"AXG": [
+"阿尔戈纳机场",
+"阿尔戈纳"
+],
+"AXJ": [
+"天草市",
+"天草市"
+],
+"AXK": [
+"阿塔格机场",
+"阿塔格"
+],
+"AXL": [
+"亚历山德里亚机场",
+"亚历山德里亚"
+],
+"AXM": [
+"亚美尼亚城",
+"亚美尼亚城"
+],
+"AXN": [
+"亚历山德里亚机场",
+"亚历山大"
+],
+"AXP": [
+"春点机场",
+"春点"
+],
+"AXR": [
+"阿鲁图亚机场",
+"阿鲁图亚"
+],
+"AXS": [
+"阿尔特斯机场",
+"阿尔特斯"
+],
+"AXT": [
+"秋田机场",
+"秋田市"
+],
+"AXU": [
+"阿克苏姆",
+"阿克苏姆"
+],
+"AXV": [
+"沃帕科内塔机场",
+"沃帕科内塔"
+],
+"AXX": [
+"安吉尔法厄机场",
+"安吉尔法厄"
+],
+"AYA": [
+"阿亚佩尔机场",
+null
+],
+"AYG": [
+"亚瓜拉机场",
+"亚瓜拉"
+],
+"AYH": [
+"奥尔康伯里皇家空军基地",
+null
+],
+"AYJ": [
+"马哈里希瓦尔米基国际机场",
+null
+],
+"AYK": [
+"阿尔卡雷克机场",
+"阿尔卡雷克"
+],
+"AYN": [
+"安阳机场",
+"安阳"
+],
+"AYO": [
+"Juan de Ayolas机场",
+null
+],
+"AYP": [
+"阿亚库乔机场",
+"阿亚库乔"
+],
+"AYQ": [
+"艾尔斯岩机场",
+"艾尔斯岩"
+],
+"AYR": [
+"艾尔机场",
+"艾尔"
+],
+"AYS": [
+"韦克罗斯机场",
+"韦克罗斯"
+],
+"AYT": [
+"安塔利亚机场",
+"安塔利亚"
+],
+"AYU": [
+"埃尤拉机场",
+"埃尤拉"
+],
+"AYW": [
+"阿亚瓦西机场",
+"阿亚瓦西"
+],
+"AYZ": [
+"Zahn's机场",
+null
+],
+"AZA": [
+"凤凰城-梅萨关口机场",
+null
+],
+"AZD": [
+"亚兹德机场",
+"亚兹德"
+],
+"AZI": [
+"阿尔巴庭宫机场",
+"阿布扎比"
+],
+"AZL": [
+"萨佩扎尔庄园机场",
+"萨佩扎尔"
+],
+"AZN": [
+"安集延国际机场",
+"安集延"
+],
+"AZO": [
+"卡拉马祖机场",
+"卡拉马祖"
+],
+"AZP": [
+"墨西哥城",
+"墨西哥城"
+],
+"AZR": [
+"阿德拉尔机场",
+"阿德拉尔"
+],
+"AZS": [
+"萨马纳机场",
+"萨马纳"
+],
+"AZZ": [
+"安布里什",
+"安布里什"
+],
+"BAA": [
+"比亚拉机场",
+"比亚拉"
+],
+"BAB": [
+"马里斯维尔",
+"马里斯维尔"
+],
+"BAD": [
+"巴克斯代尔空军基地",
+null
+],
+"BAE": [
+"巴斯洛内特",
+"巴斯洛内特"
+],
+"BAF": [
+"韦斯特菲尔德机场",
+"韦斯特菲尔德"
+],
+"BAG": [
+"碧瑶机场",
+"碧瑶"
+],
+"BAH": [
+"巴林国际机场",
+"麦纳麦"
+],
+"BAL": [
+"巴特曼机场",
+null
+],
+"BAM": [
+"巴特尔芒廷机场",
+null
+],
+"BAN": [
+"巴松戈机场",
+null
+],
+"BAQ": [
+"巴兰基亚国际机场",
+"巴兰基亚"
+],
+"BAR": [
+"琼海博鳌机场",
+null
+],
+"BAS": [
+"巴拉莱机场",
+null
+],
+"BAT": [
+"巴雷图斯机场",
+null
+],
+"BAV": [
+"包头机场",
+"包头"
+],
+"BAX": [
+"巴尔瑙尔机场",
+"巴尔瑙尔"
+],
+"BAY": [
+"巴亚马雷机场",
+"巴亚马雷"
+],
+"BAZ": [
+"巴塞卢斯机场",
+"巴塞卢斯"
+],
+"BBA": [
+"巴尔马塞达机场",
+"巴尔马塞达"
+],
+"BBB": [
+"本森机场",
+"本森"
+],
+"BBC": [
+"贝城机场",
+"贝城"
+],
+"BBD": [
+"布雷迪机场",
+"布雷迪"
+],
+"BBG": [
+"布塔里塔里环礁机场",
+"布塔里塔里环礁"
+],
+"BBH": [
+"巴特机场",
+"巴特"
+],
+"BBI": [
+"布巴内斯瓦尔机场",
+"布巴内斯瓦尔"
+],
+"BBJ": [
+"比特堡机场",
+"比特堡"
+],
+"BBK": [
+"卡萨内机场",
+"卡萨内"
+],
+"BBL": [
+"巴博尔萨机场",
+"巴博尔萨"
+],
+"BBM": [
+"马德望机场",
+"马德望"
+],
+"BBN": [
+"巴里奥机场",
+"巴里奥"
+],
+"BBO": [
+"柏培拉机场",
+"柏培拉"
+],
+"BBP": [
+"本布里奇机场",
+"本布里奇"
+],
+"BBQ": [
+"巴布达科德灵顿机场",
+"科德灵顿"
+],
+"BBR": [
+"巴斯特尔",
+"巴斯特尔"
+],
+"BBS": [
+"布莱克布什机场",
+"布莱克沃特"
+],
+"BBT": [
+"贝贝拉蒂机场",
+"贝贝拉蒂"
+],
+"BBU": [
+"尼亚萨国际机场",
+"布加勒斯特"
+],
+"BBV": [
+"贝雷比机场",
+"贝雷比"
+],
+"BBW": [
+"布罗肯鲍机场",
+"布罗肯鲍"
+],
+"BBX": [
+"费城",
+"费城"
+],
+"BBY": [
+"班巴里机场",
+"班巴里"
+],
+"BBZ": [
+"赞比西",
+"赞比西"
+],
+"BCA": [
+"古斯塔沃·里佐机场",
+"巴拉科阿"
+],
+"BCB": [
+"布莱克斯堡机场",
+"布莱克斯堡"
+],
+"BCC": [
+"熊溪3机场",
+null
+],
+"BCD": [
+"巴科洛德机场",
+"巴科洛德"
+],
+"BCE": [
+"布里斯机场",
+"布里斯"
+],
+"BCF": [
+"布卡机场",
+"布卡"
+],
+"BCG": [
+"贝米齐机场",
+"贝米齐"
+],
+"BCH": [
+"卡贡国际机场",
+"包考"
+],
+"BCI": [
+"巴卡尔丁机场",
+"巴卡尔丁"
+],
+"BCL": [
+"巴拉科罗拉多机场",
+"巴拉科罗拉多"
+],
+"BCM": [
+"巴克乌机场",
+"巴克乌"
+],
+"BCN": [
+"巴塞罗纳国际机场",
+"巴塞罗那"
+],
+"BCO": [
+"金卡机场",
+"金卡"
+],
+"BCP": [
+"班布机场",
+"班布"
+],
+"BCR": [
+"博卡杜阿克里机场",
+"博卡杜阿克里"
+],
+"BCS": [
+"南方水上机场",
+null
+],
+"BCT": [
+"博卡拉顿",
+null
+],
+"BCU": [
+"包奇",
+"包奇"
+],
+"BCW": [
+"本盖鲁阿岛机场",
+null
+],
+"BCX": [
+"别洛列茨克",
+"别洛列茨克"
+],
+"BDA": [
+"L.F.韦德国际机场",
+"圣乔治"
+],
+"BDB": [
+"班达伯格机场",
+"班达伯格"
+],
+"BDC": [
+"巴拉－杜科尔达",
+"巴拉－杜科尔达"
+],
+"BDD": [
+"巴都岛",
+"巴都岛"
+],
+"BDE": [
+"鲍德特",
+"鲍德特"
+],
+"BDG": [
+"布兰丁机场",
+"布兰丁"
+],
+"BDH": [
+"伦格港机场",
+"伦格港"
+],
+"BDI": [
+"伯德岛机场",
+"伯德岛"
+],
+"BDJ": [
+"班加曼森机场",
+"马辰(班贾尔马辛)"
+],
+"BDK": [
+"邦杜库",
+"邦杜库"
+],
+"BDL": [
+"布拉德利国际机场",
+"哈特福特"
+],
+"BDM": [
+"班德尔马",
+"班德尔马"
+],
+"BDN": [
+"伯丁机场",
+"伯丁"
+],
+"BDO": [
+"万隆国际机场",
+"万隆"
+],
+"BDP": [
+"巴德拉普尔",
+"巴德拉普尔"
+],
+"BDQ": [
+"巴罗达",
+"巴罗达"
+],
+"BDR": [
+"布里奇波特机场",
+"布里奇波特"
+],
+"BDS": [
+"布林迪西机场",
+"布林迪西"
+],
+"BDT": [
+"巴多利特",
+"巴多利特"
+],
+"BDU": [
+"巴度弗斯机场",
+"巴度弗斯"
+],
+"BDV": [
+"莫巴机场",
+"莫巴"
+],
+"BDW": [
+"贝德福德当斯机场",
+"贝德福德当斯"
+],
+"BDX": [
+"布罗德斯机场",
+null
+],
+"BDY": [
+"班登州立机场",
+null
+],
+"BDZ": [
+"拜因多恩机场",
+"拜因多恩"
+],
+"BEB": [
+"本贝丘拉岛",
+"本贝丘拉岛"
+],
+"BEC": [
+"威奇托机场",
+"威奇托"
+],
+"BED": [
+"贝德福德",
+"贝德福德"
+],
+"BEF": [
+"布卢菲尔兹",
+"布卢菲尔兹"
+],
+"BEG": [
+"贝尔格莱德尼古拉·特斯拉机场",
+"贝尔格莱德"
+],
+"BEH": [
+"本顿港机场",
+"本顿港"
+],
+"BEI": [
+"贝卡机场",
+null
+],
+"BEJ": [
+"丹戎雷德机场",
+"丹戎雷德"
+],
+"BEK": [
+"巴雷利机场",
+"巴雷利"
+],
+"BEL": [
+"贝伦机场",
+"贝伦"
+],
+"BEM": [
+"博森贝莱",
+"博森贝莱"
+],
+"BEN": [
+"贝尼纳国际机场",
+"班加西"
+],
+"BEO": [
+"纽卡斯尔机场",
+"纽卡斯尔"
+],
+"BEP": [
+"贝拉里机场",
+"贝拉里"
+],
+"BEQ": [
+"贝里圣埃德蒙兹机场",
+"贝里圣埃德蒙兹"
+],
+"BER": [
+"柏林-勃兰登堡国际机场",
+"柏林"
+],
+"BES": [
+"布雷斯特机场",
+"布雷斯特"
+],
+"BET": [
+"贝塞尔机场",
+"贝塞尔"
+],
+"BEU": [
+"贝杜里机场",
+"贝杜里"
+],
+"BEV": [
+"贝尔谢巴机场",
+"贝尔谢巴"
+],
+"BEW": [
+"贝拉机场",
+"贝拉"
+],
+"BEX": [
+"本森机场",
+"本森"
+],
+"BEY": [
+"贝鲁特机场",
+"贝鲁特"
+],
+"BEZ": [
+"贝鲁机场",
+"贝鲁"
+],
+"BFA": [
+"内格拉港机场",
+"内格拉港"
+],
+"BFD": [
+"布拉德福德机场",
+"布拉德福德"
+],
+"BFE": [
+"比勒费尔德机场",
+"比勒费尔德"
+],
+"BFF": [
+"斯科茨布拉夫机场",
+"斯科茨布拉夫"
+],
+"BFG": [
+"Bullfrog盆地机场",
+null
+],
+"BFH": [
+"库里蒂巴机场",
+"库里蒂巴"
+],
+"BFI": [
+"西雅图机场",
+"西雅图"
+],
+"BFJ": [
+"毕节机场",
+"毕节"
+],
+"BFK": [
+"丹佛国际机场",
+"丹佛"
+],
+"BFL": [
+"贝克斯菲尔德机场",
+"贝克斯菲尔德"
+],
+"BFM": [
+"莫比尔机场",
+"莫比尔"
+],
+"BFN": [
+"布隆方丹机场",
+"布隆方丹"
+],
+"BFO": [
+"布法罗兰奇机场",
+"奇雷济"
+],
+"BFP": [
+"比弗福尔斯机场",
+"比弗福尔斯"
+],
+"BFQ": [
+"皮尼亚斯港机场",
+"皮尼亚斯港"
+],
+"BFR": [
+"贝德福德机场",
+"贝德福德"
+],
+"BFS": [
+"贝尔法斯特国际机场",
+"贝尔法斯特"
+],
+"BFT": [
+"波弗特海机场",
+"波弗特海"
+],
+"BFU": [
+"蚌埠机场",
+"蚌埠"
+],
+"BFV": [
+"布里兰机场",
+"布里兰"
+],
+"BFW": [
+"西迪贝勒阿巴斯机场",
+"西迪贝勒阿巴斯"
+],
+"BFX": [
+"巴富萨姆",
+"巴富萨姆"
+],
+"BFY": [
+"蚌埠滕湖机场",
+null
+],
+"BGA": [
+"帕洛内格罗国际机场",
+"布卡拉曼加"
+],
+"BGB": [
+"博韦机场",
+"博韦"
+],
+"BGC": [
+"布拉干萨机场",
+"布拉干萨"
+],
+"BGD": [
+"博格机场",
+"博格"
+],
+"BGE": [
+"班布里奇机场",
+"班布里奇"
+],
+"BGF": [
+"班吉姆波科机场",
+"班吉"
+],
+"BGG": [
+"邦瓜努机场",
+"邦瓜努"
+],
+"BGH": [
+"博盖机场",
+"博盖"
+],
+"BGI": [
+"布里奇敦国际机场",
+"布里奇顿"
+],
+"BGJ": [
+"博加福约杜尔伊斯特里机场",
+"博加福约杜尔伊斯特里"
+],
+"BGK": [
+"比格克里克机场",
+"比格克里克"
+],
+"BGL": [
+"巴格隆机场",
+"巴格隆"
+],
+"BGM": [
+"宾厄姆顿机场",
+"宾厄姆顿"
+],
+"BGN": [
+"布吕根",
+"布吕根"
+],
+"BGO": [
+"卑尔根机场",
+"卑尔根"
+],
+"BGQ": [
+"比格莱克机场",
+"比格莱克"
+],
+"BGR": [
+"邦哥尔国际机场",
+"邦哥尔"
+],
+"BGT": [
+"巴格达机场",
+null
+],
+"BGU": [
+"班加苏",
+"班加苏"
+],
+"BGW": [
+"巴格达国际机场",
+"巴格达"
+],
+"BGX": [
+"巴热机场",
+"巴热"
+],
+"BGY": [
+"贝加莫机场",
+"贝加莫"
+],
+"BGZ": [
+"布拉加机场",
+null
+],
+"BHA": [
+"卡拉克斯港机场",
+"卡拉克斯港"
+],
+"BHB": [
+"巴尔港机场",
+"巴尔港"
+],
+"BHD": [
+"贝尔法斯特机场",
+"贝尔法斯特"
+],
+"BHE": [
+"布莱尼姆机场",
+"布莱尼姆"
+],
+"BHF": [
+"库皮卡港机场",
+"库皮卡港"
+],
+"BHH": [
+"比沙机场",
+"比沙"
+],
+"BHI": [
+"布兰卡机场",
+"布兰卡港"
+],
+"BHJ": [
+"普杰机场",
+"普杰"
+],
+"BHK": [
+"布哈拉机场",
+"布哈拉"
+],
+"BHL": [
+"天使湾机场",
+null
+],
+"BHM": [
+"伯明翰机场",
+"伯明翰"
+],
+"BHN": [
+"拜汉机场",
+"拜汉"
+],
+"BHO": [
+"博帕尔机场",
+"博帕尔"
+],
+"BHP": [
+"博基布尔机场",
+"博基布尔"
+],
+"BHQ": [
+"布罗肯希尔机场",
+"布罗肯希尔"
+],
+"BHR": [
+"珀勒特普尔机场",
+"珀勒特普尔"
+],
+"BHS": [
+"巴瑟斯特机场",
+"巴瑟斯特"
+],
+"BHU": [
+"包纳加尔机场",
+"包纳加尔"
+],
+"BHV": [
+"巴哈瓦尔布尔机场",
+"巴哈瓦尔布尔"
+],
+"BHX": [
+"伯明翰机场",
+"伯明翰"
+],
+"BHY": [
+"北海福城机场",
+"北海"
+],
+"BIA": [
+"巴斯提亚机场",
+"巴斯蒂亚"
+],
+"BIB": [
+"拜多阿机场",
+"拜多阿"
+],
+"BID": [
+"布洛克岛机场",
+"布洛克岛"
+],
+"BIE": [
+"比阿特丽斯机场",
+"比阿特丽斯"
+],
+"BIF": [
+"布利斯堡机场",
+"布利斯堡"
+],
+"BIG": [
+"Allen陆军飞行场",
+null
+],
+"BIH": [
+"毕晓普机场",
+"毕晓普"
+],
+"BII": [
+"比基尼环礁机场",
+null
+],
+"BIK": [
+"比亚克机场",
+"比亚克"
+],
+"BIL": [
+"比灵斯洛根国际机场",
+"比灵斯"
+],
+"BIM": [
+"比米尼群岛南部国际机场",
+"比米尼"
+],
+"BIN": [
+"巴米扬机场",
+null
+],
+"BIO": [
+"毕尔巴鄂机场",
+"毕尔巴鄂"
+],
+"BIQ": [
+"比亚里茨机场",
+"比亚里茨"
+],
+"BIR": [
+"比拉德讷格尔机场",
+"比拉德讷格尔"
+],
+"BIS": [
+"俾斯麦机场",
+"俾斯麦"
+],
+"BIT": [
+"拜塔蒂机场",
+"拜塔蒂"
+],
+"BIU": [
+"比尔都达勒尔机场",
+"比尔都达勒尔"
+],
+"BIV": [
+"布里亚机场",
+"布里亚"
+],
+"BIX": [
+"拜洛希机场",
+"拜洛希"
+],
+"BIY": [
+"南非比绍机场",
+"比绍"
+],
+"BJA": [
+"贝贾亚机场",
+"贝贾亚"
+],
+"BJB": [
+"博季努尔德机场",
+"博季努尔德"
+],
+"BJC": [
+"洛基山首都机场",
+"丹佛"
+],
+"BJF": [
+"伯茨菲尤尔机场",
+"伯茨菲尤尔"
+],
+"BJH": [
+"巴章机场",
+"巴章"
+],
+"BJI": [
+"伯米吉地区机场",
+null
+],
+"BJJ": [
+"韦恩郡机场",
+null
+],
+"BJK": [
+"本基纳机场",
+"本基纳"
+],
+"BJL": [
+"班珠尔机场",
+"班珠尔"
+],
+"BJM": [
+"布琼布拉国际机场",
+"布琼布拉"
+],
+"BJO": [
+"贝尔梅霍",
+"贝尔梅霍"
+],
+"BJP": [
+"布拉干萨-保利斯塔机场",
+null
+],
+"BJR": [
+"巴赫达尔机场",
+"巴赫达尔"
+],
+"BJT": [
+"本托特河机场",
+null
+],
+"BJU": [
+"巴茹拉机场",
+"巴茹拉"
+],
+"BJV": [
+"米拉斯机场",
+"博德鲁姆"
+],
+"BJW": [
+"Turelelo Soa机场",
+null
+],
+"BJX": [
+"莱昂机场",
+"莱昂"
+],
+"BJY": [
+"巴塔伊尼察机场",
+"巴塔伊尼察"
+],
+"BJZ": [
+"巴达霍斯机场",
+"巴达霍斯"
+],
+"BKA": [
+"彼科沃机场",
+null
+],
+"BKB": [
+"比卡内尔机场",
+"比卡内尔"
+],
+"BKC": [
+"巴克兰机场",
+"巴克兰"
+],
+"BKD": [
+"布雷肯里奇机场",
+"布雷肯里奇"
+],
+"BKE": [
+"贝克城市机场",
+"贝克城"
+],
+"BKG": [
+"布兰森机场",
+"布兰森"
+],
+"BKH": [
+"凯卡哈机场",
+"凯卡哈"
+],
+"BKI": [
+"沙巴亚庇国际机场",
+"哥打基纳巴鲁"
+],
+"BKJ": [
+"博凯机场",
+"博凯"
+],
+"BKK": [
+"素万那普机场",
+"曼谷"
+],
+"BKL": [
+"伯克湖畔机场",
+"克利夫兰"
+],
+"BKM": [
+"巴卡拉兰机场",
+"巴卡拉兰"
+],
+"BKN": [
+"伯尔尼恩孔尼机场",
+"伯尔尼恩孔尼"
+],
+"BKO": [
+"巴马科机场",
+"巴马科"
+],
+"BKP": [
+"巴克利当斯机场",
+"巴克利当斯"
+],
+"BKQ": [
+"布莱科尔机场",
+"布莱科尔"
+],
+"BKR": [
+"博科罗机场",
+"博科罗"
+],
+"BKS": [
+"明古鲁机场",
+"明古鲁"
+],
+"BKT": [
+"布莱克斯通机场",
+"布莱克斯通"
+],
+"BKU": [
+"贝蒂乌基机场",
+"贝蒂乌基"
+],
+"BKW": [
+"贝克利机场",
+"贝克利"
+],
+"BKX": [
+"布鲁金斯机场",
+"布鲁金斯"
+],
+"BKY": [
+"布卡武机场",
+"布卡武"
+],
+"BKZ": [
+"布科巴机场",
+"布科巴"
+],
+"BLA": [
+"根安佐阿特圭机场",
+"巴塞罗那"
+],
+"BLB": [
+"巴尔博亚机场",
+"巴尔博亚"
+],
+"BLC": [
+"巴门达机场",
+"巴厘"
+],
+"BLD": [
+"博尔德城机场",
+"博尔德城"
+],
+"BLE": [
+"达拉机场",
+null
+],
+"BLF": [
+"布卢菲尔德机场",
+"布卢菲尔德"
+],
+"BLG": [
+"贝拉贾机场",
+"贝拉贾"
+],
+"BLH": [
+"布莱斯机场",
+"布莱斯"
+],
+"BLI": [
+"贝灵翰姆机场",
+"贝灵翰姆"
+],
+"BLJ": [
+"巴特纳机场",
+"巴特纳"
+],
+"BLK": [
+"黑潭国际机场",
+"黑潭"
+],
+"BLL": [
+"比隆德机场",
+"比隆德"
+],
+"BLM": [
+"贝尔马机场",
+"贝尔马"
+],
+"BLN": [
+"贝纳拉机场",
+"贝纳拉"
+],
+"BLO": [
+"布伦迪欧斯机场",
+"布伦迪欧斯"
+],
+"BLQ": [
+"博洛尼亚机场",
+"博洛尼亚"
+],
+"BLR": [
+"班加罗尔机场",
+"班加罗尔"
+],
+"BLS": [
+"博隆机场",
+"博隆"
+],
+"BLT": [
+"布莱克沃特机场",
+"布莱克沃特"
+],
+"BLU": [
+"布卢卡尼昂机场",
+"布卢卡尼昂"
+],
+"BLV": [
+"贝尔维尔机场",
+"贝尔维尔"
+],
+"BLW": [
+"贝莱德文机场",
+null
+],
+"BLX": [
+"贝卢诺机场",
+"贝卢诺"
+],
+"BLY": [
+"贝尔马立特机场",
+"贝尔马立特"
+],
+"BLZ": [
+"布兰太尔奇莱卡国际机场",
+"布兰太尔"
+],
+"BMA": [
+"布罗马机场",
+"斯德哥尔摩"
+],
+"BMB": [
+"本巴机场",
+"本巴"
+],
+"BMC": [
+"布里格姆机场",
+"布里格姆"
+],
+"BMD": [
+"贝洛机场",
+"贝洛"
+],
+"BME": [
+"布鲁姆机场",
+"布鲁姆"
+],
+"BMF": [
+"巴姆菲尔德机场",
+"巴姆菲尔德"
+],
+"BMG": [
+"布卢明顿机场",
+"布卢明顿"
+],
+"BMH": [
+"博马伊机场",
+"博马伊"
+],
+"BMI": [
+"布卢明顿诺马尔机场",
+"布卢明顿诺马尔"
+],
+"BMJ": [
+"巴拉米塔机场",
+"巴拉米塔"
+],
+"BMK": [
+"博尔库姆机场",
+"博尔库姆"
+],
+"BML": [
+"柏林机场",
+"柏林"
+],
+"BMM": [
+"比塔姆机场",
+"比塔姆"
+],
+"BMN": [
+"巴莫尼机场",
+"巴莫尼"
+],
+"BMO": [
+"八莫",
+"八莫"
+],
+"BMP": [
+"布兰普顿岛机场",
+"布兰普顿岛"
+],
+"BMR": [
+"巴尔特鲁姆机场",
+"巴尔特鲁姆"
+],
+"BMS": [
+"布鲁马杜机场",
+"布鲁马杜"
+],
+"BMT": [
+"博蒙特",
+"博蒙特"
+],
+"BMU": [
+"比马机场",
+"比马"
+],
+"BMV": [
+"邦美蜀机场",
+"邦美蜀"
+],
+"BMW": [
+"波尔吉机场",
+"波尔吉"
+],
+"BMX": [
+"比格芒顿机场",
+"比格芒顿"
+],
+"BMY": [
+"贝莱普群岛机场",
+"瓦拉"
+],
+"BMZ": [
+"巴姆机场",
+"巴姆"
+],
+"BNA": [
+"那什维尔国际机场",
+"纳布维克"
+],
+"BNB": [
+"博恩代机场",
+"博恩代"
+],
+"BNC": [
+"贝尼机场",
+"贝尼"
+],
+"BND": [
+"阿巴斯机场",
+"阿巴斯港"
+],
+"BNE": [
+"布里斯班机场",
+"布里斯班"
+],
+"BNG": [
+"班宁机场",
+"班宁"
+],
+"BNI": [
+"贝宁城",
+"贝宁城"
+],
+"BNJ": [
+"波恩火车总站",
+null
+],
+"BNK": [
+"巴利纳机场",
+"巴利纳"
+],
+"BNL": [
+"巴恩韦尔机场",
+"巴恩韦尔"
+],
+"BNM": [
+"博迪努努机场",
+"博迪努努"
+],
+"BNN": [
+"布伦讷于松机场",
+"布伦讷于松"
+],
+"BNO": [
+"伯恩斯机场",
+"伯恩斯"
+],
+"BNP": [
+"本努机场",
+null
+],
+"BNR": [
+"邦福拉机场",
+"邦福拉"
+],
+"BNS": [
+"巴利纳斯机场",
+"巴利纳斯"
+],
+"BNT": [
+"本迪机场",
+"本迪"
+],
+"BNU": [
+"布卢梅瑙机场",
+"布卢梅瑙"
+],
+"BNW": [
+"布恩机场",
+"布恩"
+],
+"BNX": [
+"巴尼亚卢卡机场",
+"巴尼亚卢卡"
+],
+"BNY": [
+"贝洛纳机场",
+"贝洛纳"
+],
+"BOA": [
+"博马",
+"博马"
+],
+"BOB": [
+"博拉博拉机场",
+"博拉博拉"
+],
+"BOC": [
+"博卡斯-德尔托罗",
+"博卡斯-德尔托罗"
+],
+"BOD": [
+"波尔多机场",
+"波尔多"
+],
+"BOE": [
+"本吉机场",
+"本吉"
+],
+"BOF": [
+"博林空军基地",
+null
+],
+"BOG": [
+"埃尔多拉多国际机场",
+"波哥大"
+],
+"BOH": [
+"伯恩茅斯机场",
+"伯恩茅斯"
+],
+"BOI": [
+"博伊西机场",
+"博伊西"
+],
+"BOJ": [
+"布尔加斯机场",
+"布尔加斯"
+],
+"BOK": [
+"布鲁金斯机场",
+"布鲁金斯"
+],
+"BOM": [
+"孟买贾特拉帕蒂·希瓦吉国际机场",
+"孟买"
+],
+"BON": [
+"博内尔岛机场",
+"博内尔岛"
+],
+"BOO": [
+"波尔多机场",
+"波尔多"
+],
+"BOP": [
+"布阿尔机场",
+"布阿尔"
+],
+"BOR": [
+"博胶国际机场",
+null
+],
+"BOS": [
+"波士顿洛根国际机场",
+"波士顿"
+],
+"BOT": [
+"博赛特机场",
+"博赛特"
+],
+"BOU": [
+"布尔日机场",
+null
+],
+"BOW": [
+"巴托机场",
+"巴托"
+],
+"BOX": [
+"博洛罗拉机场",
+"博洛罗拉"
+],
+"BOY": [
+"博博迪乌拉机场",
+"博博迪乌拉"
+],
+"BOZ": [
+"博祖姆",
+"博祖姆"
+],
+"BPC": [
+"巴门达机场",
+"巴门达"
+],
+"BPD": [
+"巴皮机场",
+"巴皮"
+],
+"BPE": [
+"秦皇岛北戴河机场",
+"秦皇岛"
+],
+"BPF": [
+"巴图纳机场",
+"巴图纳"
+],
+"BPG": [
+"巴拉杜加萨机场",
+"巴拉杜加萨"
+],
+"BPH": [
+"比斯利格机场",
+"比斯利格"
+],
+"BPI": [
+"大派尼机场",
+"大派尼"
+],
+"BPK": [
+"比安加比普机场",
+"比安加比普"
+],
+"BPL": [
+"阿拉山口机场",
+"勃乐"
+],
+"BPM": [
+"比甘姆比特机场",
+"海德拉巴"
+],
+"BPN": [
+"塔纳格罗戈机场",
+"塔纳格罗戈"
+],
+"BPS": [
+"塞古鲁港机场",
+"塞古鲁港"
+],
+"BPT": [
+"波蒙特机场",
+"阿瑟港"
+],
+"BPX": [
+"昌都邦达机场",
+"昌都"
+],
+"BPY": [
+"贝萨兰皮机场",
+"贝萨兰皮"
+],
+"BQA": [
+"巴莱尔机场",
+"巴莱尔"
+],
+"BQB": [
+"巴瑟尔顿机场",
+"巴瑟尔顿"
+],
+"BQE": [
+"布巴基机场",
+"布巴基"
+],
+"BQG": [
+"波格若德斯库伊机场",
+"波格若德斯库伊"
+],
+"BQH": [
+"比根希尔机场",
+"比根希尔"
+],
+"BQJ": [
+"巴塔盖机场",
+"巴塔盖"
+],
+"BQK": [
+"不伦瑞克机场",
+"不伦瑞克"
+],
+"BQL": [
+"布里亚机场",
+"布里亚"
+],
+"BQN": [
+"阿瓜迪亚机场",
+"阿瓜迪亚"
+],
+"BQO": [
+"布纳机场",
+"布纳"
+],
+"BQQ": [
+"巴拉机场",
+"巴拉"
+],
+"BQS": [
+"布拉弋维申斯克机场",
+"布拉弋维申斯克"
+],
+"BQT": [
+"布雷斯特机场",
+"布雷斯特"
+],
+"BQU": [
+"米切尔机场",
+"贝基亚岛"
+],
+"BQW": [
+"巴尔戈希尔机场",
+"巴尔戈希尔"
+],
+"BRA": [
+"巴雷拉斯机场",
+null
+],
+"BRB": [
+"巴雷里尼亚斯机场",
+"巴雷里尼亚斯"
+],
+"BRC": [
+"圣卡洛斯-德巴里洛切机场",
+"圣卡洛斯-德巴里洛切"
+],
+"BRD": [
+"布雷纳德机场",
+"布雷纳德"
+],
+"BRE": [
+"不来梅机场",
+"不来梅"
+],
+"BRI": [
+"巴里机场",
+"巴里"
+],
+"BRK": [
+"伯克机场",
+"伯克"
+],
+"BRL": [
+"柏林顿机场",
+"柏林顿"
+],
+"BRM": [
+"巴基西梅托机场",
+"巴基西梅托"
+],
+"BRN": [
+"伯尔尼机场",
+"伯尔尼"
+],
+"BRO": [
+"南帕诸岛国际机场",
+"布朗斯维尔"
+],
+"BRP": [
+"比亚鲁机场",
+"比亚鲁"
+],
+"BRQ": [
+"布尔诺机场",
+"布尔诺"
+],
+"BRR": [
+"巴拉岛机场",
+"巴拉岛"
+],
+"BRS": [
+"布里斯托尔机场",
+"布里斯托尔"
+],
+"BRT": [
+"巴瑟斯特岛机场",
+"巴瑟斯特岛"
+],
+"BRU": [
+"布鲁塞尔国际机场",
+"布鲁塞尔"
+],
+"BRV": [
+"不来梅哈芬机场",
+null
+],
+"BRW": [
+"巴罗机场",
+"巴罗"
+],
+"BRX": [
+"巴拉奥纳机场",
+"巴拉奥纳"
+],
+"BRY": [
+"巴兹敦机场",
+"巴兹敦"
+],
+"BSA": [
+"博萨索机场",
+"博萨索"
+],
+"BSB": [
+"巴西利亚国际机场",
+"巴西利亚"
+],
+"BSC": [
+"巴希亚索拉诺机场",
+"巴希亚索拉诺"
+],
+"BSD": [
+"保山云瑞机场",
+"保山"
+],
+"BSE": [
+"瑟马丹机场",
+"瑟马丹"
+],
+"BSF": [
+"波哈库罗阿机场",
+"波哈库罗阿"
+],
+"BSG": [
+"巴塔机场",
+"巴塔"
+],
+"BSJ": [
+"拜恩斯代尔机场",
+"拜恩斯代尔"
+],
+"BSK": [
+"比斯克拉机场",
+"比斯克拉"
+],
+"BSL": [
+"巴塞尔-米卢斯-弗赖堡欧洲机场",
+"巴塞尔"
+],
+"BSM": [
+"比斯考拉机场",
+"比斯考拉"
+],
+"BSN": [
+"博桑戈阿",
+"博桑戈阿"
+],
+"BSO": [
+"巴示戈机场",
+"巴示戈"
+],
+"BSP": [
+"本斯巴赫机场",
+"本斯巴赫"
+],
+"BSQ": [
+"比斯比市立机场",
+null
+],
+"BSR": [
+"巴士拉机场",
+"巴士拉"
+],
+"BSS": [
+"巴尔萨斯机场",
+"巴尔萨斯"
+],
+"BST": [
+"拉什卡尔加机场",
+"拉什卡尔加"
+],
+"BSU": [
+"巴桑库苏机场",
+"巴桑库苏"
+],
+"BSW": [
+"Boswell湾机场",
+null
+],
+"BSX": [
+"伯赛恩机场",
+"伯赛恩"
+],
+"BSY": [
+"巴尔代雷机场",
+"巴尔代雷"
+],
+"BSZ": [
+"玛纳斯国际机场",
+null
+],
+"BTA": [
+"贝尔图阿",
+"贝尔图阿"
+],
+"BTB": [
+"贝图机场",
+"贝图"
+],
+"BTC": [
+"拜蒂克洛",
+"拜蒂克洛"
+],
+"BTE": [
+"歇尔布罗国际机场",
+null
+],
+"BTF": [
+"邦蒂富尔机场",
+"邦蒂富尔"
+],
+"BTG": [
+"巴坦加福机场",
+"巴坦加福"
+],
+"BTH": [
+"汉纳丁国际机场",
+"巴淡岛"
+],
+"BTI": [
+"巴特岛卡克托维克机场",
+"卡克托维克"
+],
+"BTJ": [
+"班达亚齐机场",
+"班达亚齐"
+],
+"BTK": [
+"布拉茨克机场",
+"布拉茨克"
+],
+"BTL": [
+"巴特克里机场",
+"巴特克里市"
+],
+"BTM": [
+"伯特穆尼机场",
+"伯特"
+],
+"BTN": [
+"本尼茨维尔机场",
+"本尼茨维尔"
+],
+"BTO": [
+"波多巴西机场",
+null
+],
+"BTP": [
+"巴特勒机场",
+"巴特勒"
+],
+"BTQ": [
+"布塔雷机场",
+"布塔雷"
+],
+"BTR": [
+"巴吞鲁日机场",
+"巴吞鲁日"
+],
+"BTS": [
+"伯拉第斯拉瓦机场",
+"布拉迪斯拉发"
+],
+"BTT": [
+"贝特尔斯机场",
+"贝特尔斯"
+],
+"BTU": [
+"民都鲁机场",
+"民都鲁"
+],
+"BTV": [
+"柏林顿机场",
+"柏林顿"
+],
+"BTW": [
+"巴都利金机场",
+"巴都利金"
+],
+"BTX": [
+"贝图塔机场",
+"贝图塔"
+],
+"BTY": [
+"比蒂机场",
+"比蒂"
+],
+"BTZ": [
+"布尔萨机场",
+"布尔萨"
+],
+"BUA": [
+"布卡机场",
+"布卡"
+],
+"BUB": [
+"伯韦尔机场",
+"伯韦尔"
+],
+"BUC": [
+"伯克敦机场",
+"伯克敦"
+],
+"BUD": [
+"布达佩斯机场",
+"布达佩斯"
+],
+"BUE": [
+"布宜诺斯艾利斯",
+null
+],
+"BUF": [
+"布法罗机场",
+"布法罗"
+],
+"BUG": [
+"本格拉机场",
+"本格拉"
+],
+"BUI": [
+"博康迪尼机场",
+"博康迪尼"
+],
+"BUJ": [
+"布萨达机场",
+"布萨达"
+],
+"BUK": [
+"Albuq机场",
+null
+],
+"BUL": [
+"布洛洛机场",
+null
+],
+"BUM": [
+"巴特勒机场",
+"巴特勒"
+],
+"BUN": [
+"布埃纳文图拉机场",
+"布埃纳文图拉"
+],
+"BUO": [
+"布劳机场",
+"布劳"
+],
+"BUP": [
+"珀丁达机场",
+"珀丁达"
+],
+"BUQ": [
+"布拉瓦约国际机场",
+"布拉瓦约"
+],
+"BUR": [
+"伯班克鲍勃·霍普机场",
+"伯班克"
+],
+"BUS": [
+"巴统机场",
+"巴统"
+],
+"BUT": [
+"伯顿伍德机场",
+"伯顿伍德"
+],
+"BUU": [
+"布尤机场",
+"布尤"
+],
+"BUV": [
+"贝拉乌尼翁机场",
+"贝拉乌尼翁"
+],
+"BUW": [
+"巴务巴务机场",
+"巴务巴务"
+],
+"BUX": [
+"布尼亚机场",
+"布尼亚"
+],
+"BUY": [
+"班伯里机场",
+"班伯里"
+],
+"BUZ": [
+"布什尔机场",
+"布什尔"
+],
+"BVA": [
+"博韦机场",
+"博韦"
+],
+"BVB": [
+"博阿维斯塔机场",
+"博阿维斯塔"
+],
+"BVC": [
+"博阿维斯塔",
+"博阿维斯塔"
+],
+"BVE": [
+"布里夫拉盖亚尔德机场",
+"布里夫拉盖亚尔德"
+],
+"BVG": [
+"贝勒沃格机场",
+"贝勒沃格"
+],
+"BVH": [
+"维列纳机场",
+"维列纳"
+],
+"BVI": [
+"伯兹维尔机场",
+"伯兹维尔"
+],
+"BVK": [
+"瓦卡拉赫机场",
+"瓦卡拉赫"
+],
+"BVO": [
+"巴特尔斯维尔机场",
+"巴特尔斯维尔"
+],
+"BVR": [
+"Esperadinha机场",
+null
+],
+"BVS": [
+"布雷维斯机场",
+"布雷维斯"
+],
+"BVU": [
+"贝卢加机场",
+"贝卢加"
+],
+"BVV": [
+"伊土鲁朴岛机场",
+"伊土鲁朴岛"
+],
+"BVX": [
+"贝茨维尔机场",
+"贝茨维尔"
+],
+"BVY": [
+"贝弗莉机场",
+"贝弗莉"
+],
+"BVZ": [
+"贝弗利斯普林斯机场",
+"贝弗利斯普林斯"
+],
+"BWA": [
+"帕伊拉瓦佛陀机场",
+"帕伊拉瓦"
+],
+"BWB": [
+"巴罗岛机场",
+"巴罗岛"
+],
+"BWC": [
+"布劳雷机场",
+"布劳雷"
+],
+"BWD": [
+"布朗伍德机场",
+"布朗伍德"
+],
+"BWE": [
+"布劳恩史维希机场",
+"布劳恩史维希"
+],
+"BWF": [
+"巴罗因弗内斯地区机场",
+"巴罗因弗内斯地区"
+],
+"BWG": [
+"鲍灵格林机场",
+"鲍灵格林"
+],
+"BWH": [
+"巴特沃思机场",
+"巴特沃思"
+],
+"BWI": [
+"华盛顿国际机场",
+"巴尔的摩"
+],
+"BWK": [
+"博尔机场",
+"博尔"
+],
+"BWL": [
+"布莱克韦尔机场",
+"布莱克韦尔"
+],
+"BWM": [
+"鲍曼市立机场",
+null
+],
+"BWN": [
+"文莱国际机场",
+"斯里巴加湾市"
+],
+"BWO": [
+"巴拉科沃",
+"巴拉科沃"
+],
+"BWP": [
+"贝瓦尼机场",
+"贝瓦尼"
+],
+"BWQ": [
+"布雷瓦里纳机场",
+"布雷瓦里纳"
+],
+"BWT": [
+"伯尼机场",
+"伯尼"
+],
+"BWU": [
+"银都机场",
+"悉尼"
+],
+"BWW": [
+"拉斯机场",
+"外南梦"
+],
+"BWX": [
+"外南梦机场",
+"外南梦"
+],
+"BXA": [
+"博加卢萨机场",
+"博加卢萨"
+],
+"BXB": [
+"巴博机场",
+"巴博"
+],
+"BXD": [
+"巴德机场",
+"巴德"
+],
+"BXE": [
+"巴克尔机场",
+"巴克尔"
+],
+"BXF": [
+"贝尔伯恩机场",
+"贝尔伯恩"
+],
+"BXG": [
+"本迪戈机场",
+"本迪戈"
+],
+"BXH": [
+"巴尔喀什机场",
+"巴尔喀什"
+],
+"BXI": [
+"本贾里机场",
+"本贾里"
+],
+"BXJ": [
+"布隆迪机场",
+"布隆迪"
+],
+"BXK": [
+"巴克艾机场",
+"巴克艾"
+],
+"BXM": [
+"Batom机场",
+null
+],
+"BXN": [
+"博德鲁姆机场",
+"米拉斯"
+],
+"BXO": [
+"布奥克斯机场",
+"布奥克斯"
+],
+"BXP": [
+"比亚瓦-波德拉斯卡机场",
+null
+],
+"BXR": [
+"巴姆机场",
+"巴姆"
+],
+"BXS": [
+"Borrego谷机场",
+null
+],
+"BXT": [
+"邦坦机场",
+"邦坦"
+],
+"BXU": [
+"武端机场",
+"武端"
+],
+"BXV": [
+"布雷达尔斯维克",
+"布雷达尔斯维克"
+],
+"BXW": [
+"巴伟安岛",
+null
+],
+"BXX": [
+"博拉马机场",
+null
+],
+"BXZ": [
+"班希尔机场",
+"班希尔"
+],
+"BYB": [
+"Dibba机场",
+null
+],
+"BYC": [
+"亚奎瓦",
+"亚奎瓦"
+],
+"BYD": [
+"贝达机场 (也門)",
+null
+],
+"BYF": [
+"布雷机场",
+"艾伯特"
+],
+"BYG": [
+"布法罗国家机场",
+"布法罗"
+],
+"BYH": [
+"布莱斯维尔机场",
+"布莱斯维尔"
+],
+"BYI": [
+"鲁珀特机场",
+"鲁珀特"
+],
+"BYJ": [
+"贝雅国际机场",
+"贝雅"
+],
+"BYK": [
+"布瓦凯机场",
+"布瓦凯"
+],
+"BYM": [
+"巴亚莫机场",
+"巴亚莫"
+],
+"BYN": [
+"巴扬克洪戈机场",
+"巴扬克洪戈"
+],
+"BYO": [
+"博尼托机场",
+"博尼托"
+],
+"BYP": [
+"巴里穆亚机场",
+"巴里穆亚"
+],
+"BYQ": [
+"布纽机场",
+null
+],
+"BYR": [
+"莱斯岛机场",
+"莱斯岛"
+],
+"BYS": [
+"厄文堡机场",
+"厄文堡"
+],
+"BYT": [
+"班特里机场",
+"班特里"
+],
+"BYU": [
+"拜罗伊特机场",
+"拜罗伊特"
+],
+"BYW": [
+"布莱克利岛机场",
+"布莱克利岛"
+],
+"BZA": [
+"博南萨机场",
+"博南萨"
+],
+"BZB": [
+"巴扎鲁托岛机场",
+null
+],
+"BZC": [
+"Umberto Modiano机场",
+null
+],
+"BZD": [
+"巴尔兰纳德机场",
+"巴尔兰纳德"
+],
+"BZE": [
+"菲利普戈尔德森国际机场",
+"伯利兹城"
+],
+"BZF": [
+"Benton飞行场",
+null
+],
+"BZG": [
+"比得哥什机场",
+"比得哥什"
+],
+"BZI": [
+"巴勒克埃希尔机场",
+"巴勒克埃希尔"
+],
+"BZJ": [
+"亳州机场",
+null
+],
+"BZK": [
+"布良斯克机场",
+"布良斯克"
+],
+"BZL": [
+"巴里萨尔机场",
+"巴里萨尔"
+],
+"BZN": [
+"博兹曼机场",
+"博兹曼"
+],
+"BZO": [
+"博尔扎诺机场",
+"博尔扎诺"
+],
+"BZR": [
+"贝济耶机场",
+"贝济耶"
+],
+"BZU": [
+"布塔机场",
+"布塔"
+],
+"BZV": [
+"马亚-马亚国际机场",
+"布拉柴维尔"
+],
+"BZX": [
+"巴中机场",
+null
+],
+"BZY": [
+"伯尔兹机场",
+"伯尔兹"
+],
+"BZZ": [
+"布莱兹诺顿皇家空军机场",
+"牛津"
+],
+"CAA": [
+"卡塔卡马斯机场",
+"卡塔卡马斯"
+],
+"CAB": [
+"卡宾达机场",
+"卡宾达"
+],
+"CAC": [
+"卡斯卡韦尔机场",
+"卡斯卡韦尔"
+],
+"CAD": [
+"卡迪拉科机场",
+"卡迪拉科"
+],
+"CAE": [
+"哥伦比亚国际机场",
+"哥伦比亚"
+],
+"CAF": [
+"卡劳阿里机场",
+"卡劳阿里"
+],
+"CAG": [
+"卡利亚里机场",
+"卡利亚里"
+],
+"CAH": [
+"金瓯机场",
+"金瓯"
+],
+"CAI": [
+"开罗国际机场",
+"开罗"
+],
+"CAJ": [
+"卡奈玛机场",
+"卡奈玛"
+],
+"CAK": [
+"阿克伦机场",
+"阿克伦"
+],
+"CAL": [
+"坎贝尔城（CAL）",
+null
+],
+"CAM": [
+"卡米利",
+"卡米利"
+],
+"CAN": [
+"广州白云国际机场",
+"广州"
+],
+"CAO": [
+"克莱顿机场",
+"克莱顿"
+],
+"CAP": [
+"乌戈·查维兹国际机场",
+null
+],
+"CAQ": [
+"高加索机场",
+"高加索"
+],
+"CAR": [
+"卡里布市立机场",
+null
+],
+"CAS": [
+"卡萨布兰卡-安发机场",
+null
+],
+"CAU": [
+"卡鲁阿鲁机场",
+"卡鲁阿鲁"
+],
+"CAV": [
+"卡宗博机场",
+"卡宗博"
+],
+"CAW": [
+"坎普斯机场",
+"坎普斯"
+],
+"CAX": [
+"卡莱尔机场",
+"卡莱尔"
+],
+"CAY": [
+"卡宴机场",
+"卡宴"
+],
+"CAZ": [
+"科巴机场",
+"科巴"
+],
+"CBB": [
+"科恰班巴机场",
+"科恰班巴"
+],
+"CBD": [
+"卡尔尼科巴机场",
+"卡尔尼科巴"
+],
+"CBE": [
+"坎伯兰机场",
+"坎伯兰"
+],
+"CBF": [
+"康瑟尔布拉夫斯机场",
+"康瑟尔布拉夫斯"
+],
+"CBG": [
+"剑桥机场",
+"剑桥"
+],
+"CBH": [
+"贝沙尔贝沙尔",
+"贝沙尔"
+],
+"CBJ": [
+"卡布罗卓机场",
+"卡布罗卓"
+],
+"CBK": [
+"科尔比机场",
+"科尔比"
+],
+"CBL": [
+"玻利瓦尔城",
+"玻利瓦尔城"
+],
+"CBM": [
+"哥伦布",
+"哥伦布"
+],
+"CBN": [
+"井里汶机场",
+"井里汶"
+],
+"CBO": [
+"哥打巴托机场",
+"哥打巴托"
+],
+"CBP": [
+"科英布拉机场",
+null
+],
+"CBQ": [
+"卡拉巴尔",
+"卡拉巴尔"
+],
+"CBR": [
+"堪培拉国际机场",
+"堪培拉"
+],
+"CBS": [
+"卡维马斯机场",
+"卡维马斯"
+],
+"CBT": [
+"卡通贝拉机场",
+"卡通贝拉"
+],
+"CBU": [
+"科特布斯-Drewitz机场",
+null
+],
+"CBV": [
+"科万机场",
+"科万"
+],
+"CBW": [
+"坎普莫朗",
+"坎普莫朗"
+],
+"CBX": [
+"康多博林机场",
+"康多博林"
+],
+"CCB": [
+"阿普兰机场",
+"阿普兰"
+],
+"CCC": [
+"国王花园群岛机场",
+"科科岛"
+],
+"CCE": [
+"雷斯贝兰斯机场",
+"格兰德凯斯"
+],
+"CCF": [
+"卡尔卡松机场",
+"卡尔卡松"
+],
+"CCH": [
+"奇里齐科机场",
+"奇里齐科"
+],
+"CCI": [
+"康科迪亚机场",
+"康科迪亚"
+],
+"CCJ": [
+"卡利卡特机场",
+"卡利卡特"
+],
+"CCK": [
+"科科斯群岛机场",
+"科科斯群岛"
+],
+"CCL": [
+"钦奇拉机场",
+"钦奇拉"
+],
+"CCM": [
+"克里西乌马机场",
+"克里西乌马"
+],
+"CCN": [
+"恰赫恰兰",
+"恰赫恰兰"
+],
+"CCO": [
+"卡里马瓜机场",
+"卡里马瓜"
+],
+"CCP": [
+"康塞普西翁国际机场",
+"康塞普西翁"
+],
+"CCR": [
+"康科德机场",
+"康科德"
+],
+"CCS": [
+"迈克蒂亚西蒙·玻利瓦尔国际机场",
+"加拉加斯"
+],
+"CCT": [
+"Colonia Catriel机场",
+null
+],
+"CCU": [
+"加尔各答国际机场",
+"加尔各答"
+],
+"CCV": [
+"克雷格考夫机场",
+"克雷格考夫"
+],
+"CCW": [
+"考厄尔机场",
+"考厄尔"
+],
+"CCX": [
+"卡塞雷斯机场",
+"卡塞雷斯"
+],
+"CCY": [
+"查尔斯城机场",
+"查尔斯城"
+],
+"CCZ": [
+"恰波岛机场",
+"恰波岛"
+],
+"CDA": [
+"库因达机场",
+"库因达"
+],
+"CDB": [
+"科尔德湾机场",
+"科尔德湾"
+],
+"CDC": [
+"喜达尔市机场",
+"锡达城"
+],
+"CDE": [
+"决定岬直升飞机场",
+"决定岬"
+],
+"CDG": [
+"夏尔.戴高乐机场",
+"巴黎"
+],
+"CDH": [
+"肯顿机场",
+"肯顿"
+],
+"CDI": [
+"迪伊塔佩米林",
+"迪伊塔佩米林"
+],
+"CDJ": [
+"卡拉瓜亚河畔康塞桑机场",
+"卡拉瓜亚河畔康塞桑"
+],
+"CDK": [
+"锡达基机场",
+"锡达基"
+],
+"CDN": [
+"卡姆登机场",
+"卡姆登"
+],
+"CDO": [
+"克拉多克机场",
+"克拉多克"
+],
+"CDP": [
+"古德伯",
+"古德伯"
+],
+"CDQ": [
+"克罗伊登",
+"克罗伊登"
+],
+"CDR": [
+"查德隆机场",
+"查德隆"
+],
+"CDS": [
+"柴尔德里斯机场",
+"柴尔德里斯"
+],
+"CDT": [
+"卡斯特利翁-德拉普拉纳机场",
+"卡斯特利翁-德拉普拉纳"
+],
+"CDU": [
+"卡姆登机场",
+"卡姆登"
+],
+"CDV": [
+"科尔多瓦机场",
+"科尔多瓦"
+],
+"CDW": [
+"考德威尔机场",
+"考德威尔"
+],
+"CDY": [
+"卡加廷德苏鲁机场",
+"麻普"
+],
+"CEA": [
+"威奇托机场",
+"威奇托"
+],
+"CEB": [
+"麦克坦-宿务国际机场",
+"奥蓬"
+],
+"CEC": [
+"克雷森特城机场",
+"克雷森特城"
+],
+"CED": [
+"塞杜纳机场",
+"塞杜纳"
+],
+"CEE": [
+"切列波维茨机场",
+"切列波维茨"
+],
+"CEF": [
+"韦斯托弗空军储备基地",
+null
+],
+"CEG": [
+"切斯特",
+"切斯特"
+],
+"CEH": [
+"谢林达机场",
+"谢林达"
+],
+"CEI": [
+"清莱国际机场",
+"清莱"
+],
+"CEK": [
+"车里雅宾斯克机场",
+"车里雅宾斯克"
+],
+"CEM": [
+"森特勒尔机场",
+"森特勒尔"
+],
+"CEN": [
+"奥夫雷贡城国际机场",
+null
+],
+"CEO": [
+"瓦科孔戈机场",
+"瓦科孔戈"
+],
+"CEP": [
+"康塞普西翁机场",
+"康塞普西翁"
+],
+"CEQ": [
+"戛纳机场",
+"戛纳"
+],
+"CER": [
+"瑟堡机场",
+"瑟堡"
+],
+"CES": [
+"塞斯诺克机场",
+"塞斯诺克"
+],
+"CET": [
+"绍莱机场",
+"绍莱"
+],
+"CEU": [
+"克雷姆森机场",
+"克雷姆森"
+],
+"CEV": [
+"康纳斯维尔机场",
+"康纳斯维尔"
+],
+"CEW": [
+"克雷斯特维尤机场",
+"克雷斯特维尤"
+],
+"CEY": [
+"默里机场",
+"默里"
+],
+"CEZ": [
+"科特斯机场",
+"科特斯"
+],
+"CFB": [
+"卡波弗里奥国际机场",
+"卡布弗里乌"
+],
+"CFC": [
+"卡萨多尔机场",
+"卡萨多尔"
+],
+"CFD": [
+"布赖恩机场",
+"布赖恩"
+],
+"CFE": [
+"克莱蒙费朗机场",
+"克莱蒙费朗"
+],
+"CFF": [
+"卡丰佛机场",
+"卡丰佛"
+],
+"CFG": [
+"西恩富戈斯机场",
+"西恩富戈斯"
+],
+"CFI": [
+"卡姆菲尔德机场",
+"卡姆菲尔德"
+],
+"CFK": [
+"谢里夫机场",
+"谢里夫"
+],
+"CFN": [
+"多尼戈尔机场",
+"多尼戈尔"
+],
+"CFQ": [
+"克雷斯顿机场",
+null
+],
+"CFR": [
+"卡昂机场",
+"卡昂"
+],
+"CFS": [
+"科夫斯港机场",
+"科夫斯港"
+],
+"CFT": [
+"克利夫顿机场",
+"克利夫顿"
+],
+"CFU": [
+"科孚岛机场",
+"科孚岛"
+],
+"CFV": [
+"考菲维尔机场",
+"考菲维尔"
+],
+"CGA": [
+"克雷格水上飞机基地",
+null
+],
+"CGB": [
+"库亚巴机场",
+"库亚巴"
+],
+"CGC": [
+"开普格洛塞斯特机场",
+"开普格洛塞斯特"
+],
+"CGD": [
+"常德机场",
+"常德"
+],
+"CGE": [
+"剑桥机场",
+"剑桥"
+],
+"CGF": [
+"克利夫兰机场",
+"克利夫兰"
+],
+"CGH": [
+"孔戈尼亚斯机场",
+"圣保罗"
+],
+"CGI": [
+"拉杜角机场",
+"拉杜角"
+],
+"CGJ": [
+"卡松佩机场",
+"钦戈拉"
+],
+"CGK": [
+"苏加诺-哈达国际机场",
+"雅加达"
+],
+"CGM": [
+"甘米银机场",
+"甘米银"
+],
+"CGN": [
+"科隆波恩机场",
+"科隆"
+],
+"CGO": [
+"郑州新郑国际机场",
+"郑州"
+],
+"CGP": [
+"吉大港国际机场",
+"吉大港"
+],
+"CGQ": [
+"长春龙嘉国际机场",
+"长春"
+],
+"CGR": [
+"大坎普国际机场",
+"大坎普"
+],
+"CGS": [
+"科利奇帕克机场",
+"科利奇帕克"
+],
+"CGV": [
+"凯古纳机场",
+"凯古纳"
+],
+"CGY": [
+"卡加延德奥罗机场",
+"卡加延德奥罗"
+],
+"CGZ": [
+"萨格兰德机场",
+"萨格兰德"
+],
+"CHA": [
+"查塔努加机场",
+"查塔努加"
+],
+"CHB": [
+"奇拉斯机场",
+"奇拉斯"
+],
+"CHC": [
+"克赖斯特彻奇国际机场",
+"基督城"
+],
+"CHF": [
+"金海机场",
+"金海"
+],
+"CHG": [
+"朝阳机场",
+"朝阳"
+],
+"CHH": [
+"查查波亚斯机场",
+"查查波亚斯"
+],
+"CHI": [
+"芝加哥",
+null
+],
+"CHJ": [
+"奇平加机场",
+"奇平加"
+],
+"CHK": [
+"奇克谢机场",
+"奇克谢"
+],
+"CHL": [
+"查利斯机场",
+"查利斯"
+],
+"CHM": [
+"钦博特机场",
+"钦博特"
+],
+"CHN": [
+"全州市机场",
+"全州市"
+],
+"CHO": [
+"夏洛茨维尔-阿尔伯马尔机场",
+null
+],
+"CHP": [
+"圆形温泉机场",
+null
+],
+"CHQ": [
+"哈尼亚扬尼斯·达斯卡洛伊安尼斯国际机场",
+null
+],
+"CHR": [
+"沙托鲁机场",
+"沙托鲁"
+],
+"CHS": [
+"查尔斯顿国际机场",
+"查尔斯顿"
+],
+"CHT": [
+"查塔姆岛图塔机场",
+"图塔"
+],
+"CHU": [
+"Chuathbaluk机场",
+null
+],
+"CHV": [
+"查韦斯机场",
+null
+],
+"CHX": [
+"昌金努拉机场",
+"昌金努拉"
+],
+"CHY": [
+"乔依绍尔湾机场",
+"乔依绍尔湾"
+],
+"CHZ": [
+"奇洛昆州立机场",
+null
+],
+"CIA": [
+"罗马",
+"罗马"
+],
+"CIC": [
+"奇科机场",
+"奇科"
+],
+"CID": [
+"锡达拉皮兹",
+"锡达拉皮兹"
+],
+"CIE": [
+"科利机场",
+"科利"
+],
+"CIF": [
+"赤峰玉龙机场",
+"赤峰"
+],
+"CIG": [
+"克雷格机场",
+"克雷格"
+],
+"CIH": [
+"长治机场",
+"长治"
+],
+"CII": [
+"艾登机场",
+"艾登"
+],
+"CIJ": [
+"科维哈机场",
+"科维哈"
+],
+"CIK": [
+"查尔基奇克机场",
+"查尔基奇克"
+],
+"CIL": [
+"康瑟尔机场",
+null
+],
+"CIM": [
+"西米塔拉机场",
+"西米塔拉"
+],
+"CIN": [
+"卡罗尔机场",
+"卡罗尔"
+],
+"CIO": [
+"特尼恩特科罗内尔卡梅罗佩拉尔塔机场",
+null
+],
+"CIP": [
+"奇帕塔机场",
+"奇帕塔"
+],
+"CIR": [
+"开罗机场",
+"开罗"
+],
+"CIS": [
+"坎顿岛机场",
+"坎顿岛"
+],
+"CIT": [
+"奇姆肯特机场",
+"奇姆肯特"
+],
+"CIU": [
+"契皮瓦县国际机场",
+null
+],
+"CIW": [
+"卡努安机场",
+"卡努安岛"
+],
+"CIX": [
+"奇克拉约机场",
+"奇克拉约"
+],
+"CIY": [
+"科米索机场",
+"科米索"
+],
+"CIZ": [
+"科阿里机场",
+"科阿里"
+],
+"CJA": [
+"卡哈马卡机场",
+"卡哈马卡"
+],
+"CJB": [
+"哥印拜陀机场",
+"哥印拜陀市"
+],
+"CJC": [
+"卡拉马机场",
+"卡拉马"
+],
+"CJF": [
+"纽曼库德万纳机场",
+"纽曼"
+],
+"CJH": [
+"奇尔科湖(Tsylos Park Lodge)机场",
+null
+],
+"CJJ": [
+"清州国际机场",
+"清州"
+],
+"CJL": [
+"奇德拉尔机场",
+"奇德拉尔"
+],
+"CJM": [
+"春蓬机场",
+"春蓬"
+],
+"CJN": [
+"芝朱朗·努沙威鲁机场",
+null
+],
+"CJS": [
+"华雷斯城机场",
+"华雷斯城"
+],
+"CJT": [
+"科米坦机场",
+"科米坦"
+],
+"CJU": [
+"济州机场",
+"济州岛"
+],
+"CKA": [
+"切罗基机场",
+"切罗基"
+],
+"CKB": [
+"克拉克斯堡机场",
+"克拉克斯堡"
+],
+"CKC": [
+"切卡希机场",
+"切卡希"
+],
+"CKD": [
+"克鲁克溪机场",
+"克鲁克溪"
+],
+"CKG": [
+"重庆江北国际机场",
+"重庆"
+],
+"CKH": [
+"乔库尔达赫机场",
+"乔库尔达赫"
+],
+"CKI": [
+"克罗克岛机场",
+"克罗克岛"
+],
+"CKK": [
+"灰平",
+"灰平"
+],
+"CKL": [
+"奇卡洛夫斯基机场",
+"奇卡洛夫斯基"
+],
+"CKM": [
+"克拉克斯代尔机场",
+"克拉克斯代尔"
+],
+"CKN": [
+"克鲁克斯顿机场",
+"克鲁克斯顿"
+],
+"CKO": [
+"科内利乌普罗科皮乌机场",
+"科内利乌普罗科皮乌"
+],
+"CKP": [
+"重庆北站",
+null
+],
+"CKS": [
+"卡拉加斯机场",
+"卡拉加斯"
+],
+"CKT": [
+"萨拉赫斯机场",
+"萨拉赫斯"
+],
+"CKU": [
+"科尔多瓦市立机场",
+null
+],
+"CKV": [
+"克拉克斯维尔机场",
+"克拉克斯维尔"
+],
+"CKW": [
+"圣诞矿区机场",
+"圣诞矿区"
+],
+"CKX": [
+"齐肯机场",
+"齐肯"
+],
+"CKY": [
+"格贝西亚机场",
+"科纳克里"
+],
+"CKZ": [
+"恰纳卡莱机场",
+"恰纳卡莱"
+],
+"CLA": [
+"库米拉",
+"库米拉"
+],
+"CLD": [
+"卡尔斯巴德机场",
+"卡尔斯巴德"
+],
+"CLE": [
+"克利夫兰机场",
+"克利夫兰"
+],
+"CLG": [
+"新科灵加市立机场",
+null
+],
+"CLH": [
+"库拉机场",
+"库拉"
+],
+"CLI": [
+"克林顿维尔机场",
+"克林顿维尔"
+],
+"CLJ": [
+"克鲁日国际机场",
+"克鲁日"
+],
+"CLK": [
+"克林顿机场",
+"克林顿"
+],
+"CLL": [
+"克利奇站机场",
+"克利奇站"
+],
+"CLM": [
+"安吉利斯港机场",
+"安吉利斯港"
+],
+"CLN": [
+"卡罗林纳",
+"卡罗林纳"
+],
+"CLO": [
+"卡利机场",
+"卡利"
+],
+"CLP": [
+"克拉克斯角机场",
+"克拉克斯角"
+],
+"CLQ": [
+"科利马机场",
+"科利马"
+],
+"CLR": [
+"卡利帕特里亚机场",
+"卡利帕特里亚"
+],
+"CLS": [
+"奇黑利斯机场",
+"奇黑利斯"
+],
+"CLT": [
+"夏洛特机场",
+"夏洛特"
+],
+"CLU": [
+"哥伦布机场",
+"哥伦布"
+],
+"CLV": [
+"新卡尔达斯机场",
+"新卡尔达斯"
+],
+"CLW": [
+"清水市机场",
+"清水市"
+],
+"CLX": [
+"克洛林达机场",
+"克洛林达"
+],
+"CLY": [
+"卡尔维机场",
+"卡尔维"
+],
+"CLZ": [
+"卡拉沃索机场",
+"卡拉沃索"
+],
+"CMA": [
+"坎纳马拉机场",
+"坎纳马拉"
+],
+"CMB": [
+"班达拉奈克国际机场",
+"科伦坡"
+],
+"CMC": [
+"卡莫辛机场",
+"卡莫辛"
+],
+"CMD": [
+"库塔曼德拉机场",
+"库塔曼德拉"
+],
+"CME": [
+"卡门机场",
+"卡门城"
+],
+"CMF": [
+"尚贝里机场",
+"尚贝里"
+],
+"CMG": [
+"科伦巴国际机场",
+"科伦巴"
+],
+"CMH": [
+"哥伦布机场",
+"哥伦布"
+],
+"CMI": [
+"尚佩恩机场",
+"尚佩恩"
+],
+"CMJ": [
+"七美机场",
+"七美"
+],
+"CMK": [
+"克拉布马考考拉机场",
+"克拉布马考考拉"
+],
+"CML": [
+"卡穆威尔机场",
+"卡穆威尔"
+],
+"CMM": [
+"卡梅利塔机场",
+"卡梅利塔"
+],
+"CMN": [
+"穆罕默德五世国际机场",
+"卡萨布兰卡市"
+],
+"CMO": [
+"奥比阿机场",
+"奥比阿"
+],
+"CMP": [
+"桑塔纳杜阿拉瓜亚机场",
+null
+],
+"CMQ": [
+"克莱蒙特机场",
+"克莱蒙特"
+],
+"CMR": [
+"科尔马机场",
+"科尔马"
+],
+"CMS": [
+"斯库斯休班机场",
+"斯库斯休班"
+],
+"CMU": [
+"孔迪亚瓦机场",
+"孔迪亚瓦"
+],
+"CMV": [
+"科罗曼德尔机场",
+"科罗曼德尔"
+],
+"CMW": [
+"卡马圭",
+"卡马圭"
+],
+"CMX": [
+"汉考克机场",
+"汉考克"
+],
+"CMY": [
+"斯巴达机场",
+"斯巴达"
+],
+"CNA": [
+"卡纳内阿机场",
+"卡纳内阿"
+],
+"CNB": [
+"库南布尔机场",
+"库南布尔"
+],
+"CNC": [
+"可可纳特岛机场",
+"可可纳特岛"
+],
+"CND": [
+"康斯坦察",
+"康斯坦察"
+],
+"CNF": [
+"贝洛奥里藏特机场",
+"贝洛奥里藏特"
+],
+"CNG": [
+"干邑-沙托贝尔納尔空军基地",
+null
+],
+"CNH": [
+"克莱尔蒙特机场",
+"克莱尔蒙特"
+],
+"CNI": [
+"长海机场",
+"大连"
+],
+"CNJ": [
+"克朗克里机场",
+"克朗克里"
+],
+"CNK": [
+"康科迪亚机场",
+"康科迪亚"
+],
+"CNL": [
+"辛代尔机场",
+"辛代尔"
+],
+"CNM": [
+"卡尔斯巴德机场",
+"卡尔斯巴德"
+],
+"CNN": [
+"涅留恩格里机场",
+"涅留恩格"
+],
+"CNO": [
+"奇诺机场",
+"奇诺"
+],
+"CNP": [
+"尼尔勒里特(康斯特布尔)机场",
+"尼尔勒里特"
+],
+"CNQ": [
+"科连特斯机场",
+"科连特斯"
+],
+"CNR": [
+"查尼亚拉尔机场",
+"查尼亚拉尔"
+],
+"CNS": [
+"凯恩斯国际机场",
+"凯恩斯"
+],
+"CNU": [
+"沙努特机场",
+"沙努特"
+],
+"CNV": [
+"卡纳维埃拉斯机场",
+"卡纳维埃拉斯"
+],
+"CNW": [
+"韦科机场",
+"韦科"
+],
+"CNX": [
+"清迈国际机场",
+"清迈"
+],
+"CNY": [
+"摩押机场",
+"摩押"
+],
+"CNZ": [
+"坎甘巴机场",
+null
+],
+"COA": [
+"哥伦比亚机场 (加利福尼亚州)",
+null
+],
+"COC": [
+"康科迪亚机场",
+"康科迪亚"
+],
+"COD": [
+"科迪机场",
+"科迪"
+],
+"COE": [
+"科达伦机场",
+"科达伦"
+],
+"COF": [
+"可可比奇机场",
+"可可比奇"
+],
+"COG": [
+"康多托机场",
+"康多托"
+],
+"COH": [
+"库奇贝哈机场",
+"库奇贝哈"
+],
+"COI": [
+"可可机场",
+"可可"
+],
+"COJ": [
+"库纳巴拉布兰机场",
+"库纳巴拉布兰"
+],
+"COK": [
+"科钦机场",
+"科钦"
+],
+"COL": [
+"科尔机场",
+null
+],
+"COM": [
+"科尔曼市立机场",
+null
+],
+"CON": [
+"康科德市立机场",
+null
+],
+"COO": [
+"科托努卡杰抗机场",
+"科托努"
+],
+"COP": [
+"库珀斯敦-西城机场",
+null
+],
+"COQ": [
+"乔巴山机场",
+"乔巴山"
+],
+"COR": [
+"麦德林何塞·玛丽亚·科尔多瓦国际机场",
+"科尔多瓦"
+],
+"COS": [
+"科泉机场",
+"科罗拉多斯普林斯"
+],
+"COT": [
+"科图拉-拉萨尔县机场",
+null
+],
+"COU": [
+"哥伦比亚",
+"哥伦比亚"
+],
+"COV": [
+"科维良机场",
+"科维良"
+],
+"COY": [
+"库拉完亚机场",
+"库拉完亚"
+],
+"COZ": [
+"康斯坦察机场",
+"康斯坦察"
+],
+"CPA": [
+"开普帕尔马斯机场",
+"开普帕尔马斯"
+],
+"CPB": [
+"卡珀加纳机场",
+"卡珀加纳"
+],
+"CPC": [
+"查佩尔克机场",
+"圣米格尔-德图库曼"
+],
+"CPD": [
+"库伯佩迪机场",
+"库伯佩迪"
+],
+"CPE": [
+"坎佩切机场",
+"坎佩切"
+],
+"CPF": [
+"炽布机场",
+"炽布"
+],
+"CPH": [
+"哥本哈根凯斯楚普国际机场",
+"哥本哈根"
+],
+"CPJ": [
+"卡斯特利翁-德拉普拉纳站",
+null
+],
+"CPL": [
+"查帕拉尔机场",
+"查帕拉尔"
+],
+"CPM": [
+"康普顿机场",
+"康普顿"
+],
+"CPO": [
+"科皮亚波机场",
+"科皮亚波"
+],
+"CPR": [
+"卡斯珀机场",
+"卡斯珀"
+],
+"CPS": [
+"卡霍基亚机场",
+"卡霍基亚"
+],
+"CPT": [
+"开普敦国际机场",
+"开普敦"
+],
+"CPV": [
+"坎皮纳格兰德机场",
+"坎皮纳格兰德"
+],
+"CPX": [
+"库莱布拉机场",
+"库莱布拉"
+],
+"CQA": [
+"卡纳拉纳机场",
+"卡纳拉纳"
+],
+"CQD": [
+"夏赫雷科德机场",
+"夏赫雷科德"
+],
+"CQF": [
+"加莱机场",
+"加莱"
+],
+"CQM": [
+"雷阿尔城机场",
+"雷阿尔城"
+],
+"CQS": [
+"科斯塔马科斯机场",
+"科斯塔马科斯"
+],
+"CQW": [
+"武隆仙女山机场",
+null
+],
+"CRA": [
+"克拉约瓦",
+"克拉约瓦"
+],
+"CRB": [
+"克拉雷内布莱机场",
+"克拉雷内布莱"
+],
+"CRC": [
+"卡塔戈机场",
+"卡塔戈"
+],
+"CRD": [
+"里瓦达维亚机场",
+"里瓦达维亚"
+],
+"CRE": [
+"大河岸机场",
+null
+],
+"CRF": [
+"卡诺机场",
+"卡诺"
+],
+"CRG": [
+"杰克逊维尔",
+"杰克逊维尔"
+],
+"CRI": [
+"上校山机场",
+"克鲁克德岛"
+],
+"CRK": [
+"克拉克国际机场",
+"马巴拉卡特"
+],
+"CRL": [
+"布鲁塞尔南机场",
+"沙勒罗瓦"
+],
+"CRM": [
+"卡塔曼机场",
+"卡塔曼"
+],
+"CRO": [
+"科克伦机场",
+null
+],
+"CRP": [
+"科珀斯科里斯蒂机场",
+"科珀斯科里斯蒂"
+],
+"CRR": [
+"塞里斯机场",
+"塞里斯"
+],
+"CRS": [
+"科西卡纳机场",
+"科西卡纳"
+],
+"CRT": [
+"克罗塞特机场",
+"克罗塞特"
+],
+"CRU": [
+"Lauriston机场",
+null
+],
+"CRV": [
+"克罗托内机场",
+"克罗托内"
+],
+"CRW": [
+"耶格尔机场",
+"查尔斯顿"
+],
+"CRX": [
+"科林斯",
+"科林斯"
+],
+"CRZ": [
+"土库曼阿巴德机场",
+"土库曼阿巴德"
+],
+"CSA": [
+"科伦塞岛机场",
+"科伦塞岛"
+],
+"CSB": [
+"卡兰萨贝什机场",
+"卡兰萨贝什"
+],
+"CSC": [
+"卡纳斯机场",
+"卡纳斯"
+],
+"CSF": [
+"克雷尔机场",
+"克雷尔"
+],
+"CSG": [
+"哥伦布",
+"哥伦布"
+],
+"CSH": [
+"索洛维茨基机场",
+"索洛维茨基"
+],
+"CSI": [
+"卡西诺机场",
+"卡西诺"
+],
+"CSK": [
+"斯克林角机场",
+"斯克林角"
+],
+"CSM": [
+"伯恩斯平机场",
+"伯恩斯平"
+],
+"CSN": [
+"卡森城机场",
+"卡森城"
+],
+"CSO": [
+"马格德堡机场",
+"马格德堡"
+],
+"CSQ": [
+"克雷斯顿机场",
+"克雷斯顿"
+],
+"CSS": [
+"卡西兰迪亚机场",
+"卡西兰迪亚"
+],
+"CSU": [
+"桑塔克鲁斯机场",
+"桑塔克鲁斯"
+],
+"CSV": [
+"克罗斯韦尔机场",
+"克罗斯韦尔"
+],
+"CSW": [
+"科罗拉机场",
+"科罗拉"
+],
+"CSX": [
+"长沙黄花国际机场",
+"长沙"
+],
+"CSY": [
+"切博克萨雷",
+"切博克萨雷"
+],
+"CSZ": [
+"科罗内尔合金苏亚雷斯",
+"科罗内尔合金苏亚雷斯"
+],
+"CTA": [
+"卡塔尼亚机场",
+"卡塔尼亚"
+],
+"CTB": [
+"卡特班克",
+"卡特班克"
+],
+"CTC": [
+"卡塔马卡",
+"卡塔马卡"
+],
+"CTD": [
+"奇特雷机场",
+"奇特雷"
+],
+"CTE": [
+"Cartí机场",
+null
+],
+"CTF": [
+"科阿特佩克",
+"科阿特佩克"
+],
+"CTG": [
+"拉法埃尔·努涅斯国际机场",
+"卡塔赫纳"
+],
+"CTH": [
+"科茨维尔",
+"科茨维尔"
+],
+"CTI": [
+"奎托夸纳瓦莱机场",
+"奎托夸纳瓦莱"
+],
+"CTL": [
+"查尔斯维尔",
+"查尔斯维尔"
+],
+"CTM": [
+"切图马尔城",
+"切图马尔城"
+],
+"CTN": [
+"库克敦",
+"库克敦"
+],
+"CTO": [
+"卡尔弗顿行政机场",
+null
+],
+"CTS": [
+"北海道(新千岁)机场",
+"千岁市"
+],
+"CTT": [
+"勒卡斯特雷特机场",
+"勒卡斯特雷特"
+],
+"CTU": [
+"成都双流国际机场",
+"成都"
+],
+"CTX": [
+"科特兰县机场",
+null
+],
+"CTY": [
+"克罗斯城机场",
+"克罗斯城"
+],
+"CTZ": [
+"克林顿机场",
+"克林顿"
+],
+"CUA": [
+"宪法城机场",
+null
+],
+"CUB": [
+"哥伦比亚机场",
+"哥伦比亚"
+],
+"CUC": [
+"卡米洛·达萨国际机场",
+"库库塔"
+],
+"CUD": [
+"卡罗旺德拉机场",
+"卡罗旺德拉"
+],
+"CUE": [
+"昆卡",
+"昆卡"
+],
+"CUF": [
+"库内奥机场",
+"库内奥"
+],
+"CUG": [
+"库达尔机场",
+"库达尔"
+],
+"CUH": [
+"库欣机场",
+"库欣"
+],
+"CUK": [
+"恰耶考尔克机场",
+"恰耶考尔克"
+],
+"CUL": [
+"库利亚坎机场",
+"库利亚坎"
+],
+"CUM": [
+"库马纳",
+"库马纳"
+],
+"CUN": [
+"坎昆机场",
+"坎昆"
+],
+"CUO": [
+"卡鲁鲁机场",
+"卡鲁鲁"
+],
+"CUP": [
+"卡鲁帕诺机场",
+"卡鲁帕诺"
+],
+"CUQ": [
+"科恩机场",
+"科恩"
+],
+"CUR": [
+"哈托机场",
+"威廉斯塔德"
+],
+"CUS": [
+"哥伦布市立机场 (新墨西哥州)",
+null
+],
+"CUT": [
+"卡特拉尔机场",
+"卡特拉尔"
+],
+"CUU": [
+"奇瓦瓦机场",
+"奇瓦瓦"
+],
+"CUV": [
+"卡西古阿机场",
+"卡西古阿"
+],
+"CUY": [
+"克尤机场",
+"克尤"
+],
+"CUZ": [
+"库斯科机场",
+"库斯科"
+],
+"CVB": [
+"楚恩里布机场",
+"楚恩里布"
+],
+"CVC": [
+"克利夫机场",
+"克利夫"
+],
+"CVE": [
+"科韦尼亚斯机场",
+"科韦尼亚斯"
+],
+"CVF": [
+"库尔舍维勒机场",
+"库尔舍维勒"
+],
+"CVG": [
+"北肯塔基国际机场",
+"辛辛那堤"
+],
+"CVH": [
+"Caviahue机场",
+null
+],
+"CVJ": [
+"库埃纳瓦卡机场",
+"库埃纳瓦卡"
+],
+"CVM": [
+"维多利亚城机场",
+"维多利亚城"
+],
+"CVN": [
+"克洛维斯机场",
+"克洛维斯"
+],
+"CVO": [
+"奥尔巴尼机场",
+"奥尔巴尼"
+],
+"CVQ": [
+"卡那封机场",
+"卡那封"
+],
+"CVS": [
+"克洛维斯机场",
+"克洛维斯"
+],
+"CVT": [
+"考文垂机场",
+null
+],
+"CVU": [
+"科尔武岛机场",
+"科尔武岛"
+],
+"CWA": [
+"莫西尼机场",
+"莫西尼"
+],
+"CWB": [
+"库里蒂巴机场",
+"库里蒂巴"
+],
+"CWC": [
+"切尔诺夫策机场",
+"切尔诺夫策"
+],
+"CWE": [
+"开罗西空军基地",
+null
+],
+"CWF": [
+"谢诺尔特国际机场",
+"查尔斯湖"
+],
+"CWI": [
+"克林顿机场",
+"克林顿"
+],
+"CWJ": [
+"沧源佤山机场",
+null
+],
+"CWL": [
+"加的夫机场",
+"加的夫"
+],
+"CWR": [
+"考华利机场",
+"考华利"
+],
+"CWS": [
+"森特岛机场",
+"森特岛"
+],
+"CWT": [
+"考拉机场",
+"考拉"
+],
+"CWW": [
+"科罗瓦机场",
+"科罗瓦"
+],
+"CWX": [
+"科奇斯县机场",
+null
+],
+"CXA": [
+"凯卡拉机场",
+"凯卡拉"
+],
+"CXB": [
+"科克斯巴扎尔机场",
+"科克斯巴扎尔"
+],
+"CXF": [
+"科尔德福特机场",
+"科尔德福特"
+],
+"CXH": [
+"温哥华港飞行中心",
+null
+],
+"CXI": [
+"圣诞岛机场",
+"圣诞岛"
+],
+"CXJ": [
+"南卡希亚斯",
+"南卡希亚斯"
+],
+"CXL": [
+"加利西哥机场",
+"加利西哥"
+],
+"CXN": [
+"坎德拉机场",
+"坎德拉"
+],
+"CXO": [
+"休斯敦机场",
+"休斯敦"
+],
+"CXP": [
+"芝拉扎机场",
+"芝拉扎"
+],
+"CXQ": [
+"圣诞溪机场",
+null
+],
+"CXR": [
+"金兰国际机场",
+"芽庄"
+],
+"CXT": [
+"查特斯堡机场",
+"查特斯堡"
+],
+"CXY": [
+"凯特凯斯机场",
+"凯特凯斯"
+],
+"CYA": [
+"莱凯机场",
+"莱凯"
+],
+"CYB": [
+"开曼布拉克机场",
+"开曼布拉克"
+],
+"CYC": [
+"香波岛机场",
+"卡耶查帕尔"
+],
+"CYF": [
+"切福纳克机场",
+"切福纳克"
+],
+"CYG": [
+"科里扬机场",
+"科里扬"
+],
+"CYI": [
+"嘉义机场",
+"嘉义市"
+],
+"CYL": [
+"凯伊尔斯机场",
+"凯伊尔斯"
+],
+"CYM": [
+"查塔姆水上飞机基地",
+null
+],
+"CYO": [
+"萨格拉岛机场",
+"萨格拉岛"
+],
+"CYP": [
+"甲描育",
+"甲描育"
+],
+"CYR": [
+"科洛尼亚国际机场",
+"科洛尼亚"
+],
+"CYS": [
+"夏延机场",
+"夏延"
+],
+"CYT": [
+"亚卡塔加机场",
+"亚卡塔加"
+],
+"CYU": [
+"库约机场",
+"库约"
+],
+"CYW": [
+"塞拉亚机场",
+"塞拉亚"
+],
+"CYX": [
+"切尔斯基机场",
+"切尔斯基"
+],
+"CYZ": [
+"卡瓦廷机场",
+"卡瓦廷"
+],
+"CZA": [
+"奇琴伊查机场",
+"奇琴伊查"
+],
+"CZC": [
+"铜中心机场",
+null
+],
+"CZE": [
+"科罗机场",
+"科罗"
+],
+"CZF": [
+"开普罗曼佐夫机场",
+"开普罗曼佐夫"
+],
+"CZH": [
+"科罗萨尔机场",
+"科罗萨尔"
+],
+"CZK": [
+"喀斯喀特洛克斯机场",
+"喀斯喀特洛克斯"
+],
+"CZL": [
+"君士坦丁机场",
+"君士坦丁"
+],
+"CZM": [
+"科苏梅尔机场",
+"科苏梅尔"
+],
+"CZN": [
+"奇萨纳机场",
+null
+],
+"CZS": [
+"南克鲁塞罗机场",
+"南克鲁塞罗"
+],
+"CZT": [
+"卡里索斯普林斯机场",
+"卡里索斯普林斯"
+],
+"CZU": [
+"科罗萨尔机场",
+"科罗萨尔"
+],
+"CZW": [
+"琴斯托霍瓦-鲁德尼基格但斯克-泽兹斯卡兹机场",
+null
+],
+"CZX": [
+"常州机场",
+"常州"
+],
+"CZY": [
+"克卢尼机场",
+"克卢尼"
+],
+"DAA": [
+"贝尔佛阿堡机场",
+"贝尔佛阿堡"
+],
+"DAB": [
+"代托纳比奇机场",
+"代托纳海滩"
+],
+"DAC": [
+"齐亚国际机场",
+"达卡"
+],
+"DAD": [
+"岘港国际机场",
+"岘港"
+],
+"DAG": [
+"达盖特机场",
+"达盖特"
+],
+"DAK": [
+"达赫拉机场",
+"达赫拉绿洲"
+],
+"DAL": [
+"达拉斯爱田机场",
+"达拉斯"
+],
+"DAM": [
+"大马士革机场",
+"大马士革"
+],
+"DAN": [
+"丹维尔支线机场",
+null
+],
+"DAP": [
+"达楚拉机场",
+"达楚拉"
+],
+"DAR": [
+"达累斯萨拉姆朱利叶斯尼雷尔国际机场",
+"达累斯萨拉姆"
+],
+"DAS": [
+"大熊湖机场",
+null
+],
+"DAT": [
+"大同机场",
+"大同"
+],
+"DAU": [
+"达鲁机场",
+"达鲁"
+],
+"DAV": [
+"恩里克马莱克国际机场",
+"戴准"
+],
+"DAX": [
+"达州河市机场",
+"达州"
+],
+"DAY": [
+"代顿机场",
+"代顿"
+],
+"DAZ": [
+"达尔瓦兹机场",
+"达尔瓦兹"
+],
+"DBA": [
+"达尔本丁机场",
+"达尔本丁"
+],
+"DBB": [
+"达巴赫机场",
+"达巴赫"
+],
+"DBC": [
+"白城长安机场",
+"白城"
+],
+"DBD": [
+"丹巴德机场",
+"丹巴德"
+],
+"DBM": [
+"戴布拉马科斯机场",
+"戴布拉马科斯"
+],
+"DBN": [
+"都柏林机场",
+"都柏林"
+],
+"DBO": [
+"达博机场",
+"达博"
+],
+"DBP": [
+"德贝帕尔机场",
+"德贝帕尔"
+],
+"DBQ": [
+"迪比克机场",
+"迪比克"
+],
+"DBS": [
+"杜波伊斯市立机场 (爱达荷州)",
+null
+],
+"DBT": [
+"戴布拉塔珀机场",
+"戴布拉塔珀"
+],
+"DBV": [
+"杜布罗夫尼克机场",
+"杜布罗夫尼克"
+],
+"DBY": [
+"多尔比机场",
+"多尔比"
+],
+"DCA": [
+"里根机场",
+"华盛顿"
+],
+"DCF": [
+"坎菲尔德机场",
+"索罗"
+],
+"DCI": [
+"代奇莫曼努机场",
+"代奇莫曼努"
+],
+"DCK": [
+"Dahl Creek机场",
+null
+],
+"DCM": [
+"卡斯特尔机场",
+"卡斯特尔"
+],
+"DCN": [
+"德比机场",
+"德比"
+],
+"DCS": [
+"唐卡斯特-谢菲尔德机场",
+null
+],
+"DCT": [
+"邓肯镇机场",
+"邓肯镇"
+],
+"DCU": [
+"迪凯特机场",
+"迪凯特"
+],
+"DCY": [
+"稻城亚丁机场",
+"稻城"
+],
+"DDC": [
+"道奇城机场",
+"道奇城"
+],
+"DDG": [
+"丹东浪头机场",
+"丹东"
+],
+"DDN": [
+"德尔塔当斯机场",
+"德尔塔当斯"
+],
+"DDR": [
+"日喀则定日机场",
+null
+],
+"DEA": [
+"德拉加齐汗国际机场",
+null
+],
+"DEB": [
+"德布勒森机场",
+"德布勒森"
+],
+"DEC": [
+"迪凯特机场",
+"迪凯特"
+],
+"DED": [
+"台拉登机场",
+"台拉登"
+],
+"DEE": [
+"门德列夫机场",
+null
+],
+"DEF": [
+"迪兹富勒机场",
+"迪兹富勒"
+],
+"DEH": [
+"迪考拉机场",
+"迪考拉"
+],
+"DEI": [
+"丹尼斯岛机场",
+"丹尼斯岛"
+],
+"DEJ": [
+"铜仁德江机场",
+null
+],
+"DEL": [
+"英迪拉·甘地国际机场",
+"新德里"
+],
+"DEM": [
+"登比多洛机场",
+"登比多洛"
+],
+"DEN": [
+"丹佛机场",
+"丹佛"
+],
+"DEP": [
+"德帕里佐机场",
+"德帕里佐"
+],
+"DEQ": [
+"德清莫干山通用机场",
+null
+],
+"DES": [
+"德罗什机场",
+null
+],
+"DET": [
+"底特律市政机场",
+null
+],
+"DEX": [
+"雅胡基摩机场",
+"雅胡基摩"
+],
+"DEZ": [
+"代尔祖尔",
+"代尔祖尔"
+],
+"DFI": [
+"迪法恩斯机场",
+"迪法恩斯"
+],
+"DFW": [
+"达拉斯沃斯堡机场",
+"达拉斯"
+],
+"DGA": [
+"丹格里加",
+"丹格里加"
+],
+"DGD": [
+"达尔加兰加机场",
+"达尔加兰加"
+],
+"DGE": [
+"马奇机场",
+"马奇"
+],
+"DGF": [
+"道格拉斯湖机场",
+null
+],
+"DGL": [
+"道格拉斯机场",
+"道格拉斯"
+],
+"DGN": [
+"达尔格伦机场",
+"达尔格伦"
+],
+"DGO": [
+"杜兰戈机场",
+"杜兰戈"
+],
+"DGP": [
+"陶格夫匹尔斯国际机场",
+null
+],
+"DGR": [
+"达加维尔机场",
+"达加维尔"
+],
+"DGT": [
+"杜马盖地/杜马格特机场",
+"杜马格特"
+],
+"DGU": [
+"代杜古机场",
+"代杜古"
+],
+"DGW": [
+"道格拉斯机场",
+"道格拉斯"
+],
+"DHA": [
+"达曼国际机场",
+null
+],
+"DHB": [
+"鹿港水上飞机基地",
+null
+],
+"DHD": [
+"达勒姆当斯机场",
+"达勒姆当斯"
+],
+"DHF": [
+"阿布扎比空运基地",
+"阿布扎比"
+],
+"DHG": [
+"达利涅戈尔斯克机场",
+null
+],
+"DHH": [
+"巴里坤大河机场",
+null
+],
+"DHI": [
+"当加希机场",
+"当加希"
+],
+"DHM": [
+"达拉姆萨拉机场",
+"达拉姆萨拉"
+],
+"DHN": [
+"多森机场",
+"多森"
+],
+"DHR": [
+"登海尔德机场",
+"登海尔德"
+],
+"DHT": [
+"达尔哈特机场",
+"达尔哈特"
+],
+"DHX": [
+"多霍国际机场",
+null
+],
+"DIA": [
+"多哈国际机场",
+null
+],
+"DIB": [
+"迪布鲁格尔机场",
+"迪布鲁格尔"
+],
+"DIE": [
+"安齐拉纳纳机场",
+"安齐拉纳纳"
+],
+"DIG": [
+"迪庆香格里拉机场",
+"香格里拉"
+],
+"DIJ": [
+"第戎机场",
+"第戎"
+],
+"DIK": [
+"迪金森机场",
+"迪金森"
+],
+"DIL": [
+"尼古劳·洛巴托总统国际机场",
+"帝力"
+],
+"DIM": [
+"丁博克罗机场",
+"丁博克罗"
+],
+"DIN": [
+"奠边府机场",
+"奠边府"
+],
+"DIP": [
+"贾帕加机场",
+"贾帕加"
+],
+"DIQ": [
+"迪维诺波利斯机场",
+"迪维诺波利斯"
+],
+"DIR": [
+"迪雷达瓦机场",
+"迪雷达瓦"
+],
+"DIS": [
+"多利西机场",
+null
+],
+"DIU": [
+"第乌机场",
+"第乌"
+],
+"DIV": [
+"迪沃机场",
+null
+],
+"DIY": [
+"迪亚巴克尔机场",
+"迪亚巴克尔"
+],
+"DJA": [
+"朱古机场",
+"朱古"
+],
+"DJB": [
+"占碑",
+"占碑"
+],
+"DJE": [
+"吉尔巴岛机场",
+"吉尔巴岛"
+],
+"DJG": [
+"贾奈特机场",
+"贾奈特"
+],
+"DJJ": [
+"查亚普拉机场",
+"查亚普拉机场"
+],
+"DJM": [
+"兼巴拉机场",
+"兼巴拉"
+],
+"DJN": [
+"德尔塔章克申机场",
+null
+],
+"DJO": [
+"达洛亚机场",
+"达洛亚"
+],
+"DJU": [
+"朱皮佛格尔机场",
+"朱皮佛格尔"
+],
+"DKA": [
+"卡齐纳",
+"卡齐纳"
+],
+"DKI": [
+"邓克岛机场",
+"邓克岛"
+],
+"DKK": [
+"敦刻尔克机场",
+"敦刻尔克"
+],
+"DKR": [
+"达喀尔－约夫－利奥波德·塞达尔·桑戈尔国际机场",
+"达喀尔"
+],
+"DKS": [
+"迪克森机场",
+"迪克森"
+],
+"DKV": [
+"多克里弗机场",
+"多克里弗"
+],
+"DLA": [
+"杜阿拉机场",
+"杜阿拉"
+],
+"DLC": [
+"大连周水子国际机场",
+"大连"
+],
+"DLE": [
+"多尔机场",
+"多尔"
+],
+"DLF": [
+"德尔里奥",
+"德尔里奥"
+],
+"DLG": [
+"迪灵汉机场",
+"迪灵汉"
+],
+"DLH": [
+"德卢斯机场",
+"德卢斯"
+],
+"DLI": [
+"大叻就机场",
+"达拉"
+],
+"DLK": [
+"杜尔卡尼纳机场",
+"杜尔卡尼纳"
+],
+"DLL": [
+"狄龙机场",
+"狄龙"
+],
+"DLM": [
+"达拉曼机场",
+"达拉曼"
+],
+"DLN": [
+"狄龙",
+"狄龙"
+],
+"DLS": [
+"达尔斯机场",
+"达尔斯"
+],
+"DLU": [
+"大理机场",
+"大理"
+],
+"DLV": [
+"德利萨维尔机场",
+"德利萨维尔"
+],
+"DLY": [
+"狄龙斯湾机场",
+"狄龙斯湾"
+],
+"DLZ": [
+"达兰扎达嗄德机场",
+"达兰扎达嗄德"
+],
+"DMA": [
+"图森机场",
+"图森"
+],
+"DMB": [
+"塔拉兹机场",
+"江布尔"
+],
+"DMD": [
+"杜马吉机场",
+"杜马吉"
+],
+"DME": [
+"多莫杰多沃国际机场",
+"莫斯科"
+],
+"DMK": [
+"廊曼国际机场",
+"曼谷"
+],
+"DMM": [
+"达曼国际机场",
+"达曼"
+],
+"DMN": [
+"德明机场",
+"德明"
+],
+"DMO": [
+"锡代利亚机场",
+"锡代利亚"
+],
+"DMT": [
+"迪亚曼蒂诺机场",
+"迪亚曼蒂诺"
+],
+"DMU": [
+"迪马布尔机场",
+"迪马布尔"
+],
+"DNA": [
+"冲绳岛",
+"冲绳岛"
+],
+"DNB": [
+"邓巴机场",
+"邓巴"
+],
+"DND": [
+"邓迪",
+"邓迪"
+],
+"DNH": [
+"敦煌机场",
+"敦煌"
+],
+"DNI": [
+"瓦德迈达尼机场",
+null
+],
+"DNK": [
+"罗夫斯克机场",
+"罗夫斯克市"
+],
+"DNL": [
+"丹尼尔领域机场",
+"奥古斯塔"
+],
+"DNN": [
+"多尔顿机场",
+"多尔顿"
+],
+"DNO": [
+"迪亚诺波利斯机场",
+"迪亚诺波利斯"
+],
+"DNP": [
+"达恩机场",
+"达恩"
+],
+"DNQ": [
+"德尼利昂机场",
+"德尼利昂"
+],
+"DNR": [
+"法国普勒尔蒂伊机场",
+"普勒尔蒂"
+],
+"DNS": [
+"丹尼森机场",
+"丹尼森"
+],
+"DNU": [
+"迪纳加特机场",
+"迪纳加特"
+],
+"DNV": [
+"丹维尔机场",
+"丹维尔"
+],
+"DNX": [
+"丁德尔机场",
+"丁德尔"
+],
+"DNZ": [
+"代尼兹利机场",
+"代尼兹利"
+],
+"DOB": [
+"多波机场",
+"多波"
+],
+"DOD": [
+"多多马",
+"多多马"
+],
+"DOE": [
+"朱穆机场",
+null
+],
+"DOG": [
+"栋古拉机场",
+"栋古拉"
+],
+"DOH": [
+"多哈哈马德国际机场",
+"多哈"
+],
+"DOI": [
+"多伊尼机场",
+"多伊尼"
+],
+"DOL": [
+"多维尔机场",
+"多维尔"
+],
+"DOM": [
+"道格拉斯查尔斯机场",
+"马里戈特"
+],
+"DOO": [
+"多洛比骚罗机场",
+"多洛比骚罗"
+],
+"DOP": [
+"多尔帕机场",
+"多尔帕"
+],
+"DOR": [
+"多里机场",
+null
+],
+"DOU": [
+"多拉杜斯机场",
+null
+],
+"DOV": [
+"多佛机场",
+"多佛"
+],
+"DOX": [
+"东加拉机场",
+"东加拉"
+],
+"DOY": [
+"东营胜利机场",
+"东营"
+],
+"DPA": [
+"杜佩奇机场",
+"芝加哥"
+],
+"DPE": [
+"迪耶普机场",
+"迪耶普"
+],
+"DPG": [
+"达格威机场",
+"达格威"
+],
+"DPL": [
+"第波罗机场",
+"第波罗"
+],
+"DPO": [
+"德文波特机场",
+"德文波特"
+],
+"DPS": [
+"伍拉·赖国际机场,登巴萨国际机场",
+"巴厘岛"
+],
+"DPT": [
+"杰普塔茨基",
+"杰普塔茨基"
+],
+"DQA": [
+"萨尔图机场",
+"大庆"
+],
+"DQM": [
+"达克姆国际机场",
+"达克姆"
+],
+"DRA": [
+"沙漠石机场",
+null
+],
+"DRB": [
+"德比机场",
+"德比"
+],
+"DRC": [
+"Dirico机场",
+null
+],
+"DRD": [
+"多隆达机场",
+"多隆达"
+],
+"DRE": [
+"德拉蒙德岛机场",
+"德拉蒙德岛"
+],
+"DRG": [
+"迪灵机场",
+"迪灵"
+],
+"DRH": [
+"代卜尔机场",
+"代卜尔"
+],
+"DRI": [
+"波尔格支线机场",
+null
+],
+"DRJ": [
+"德里塔博杰机场",
+"德里塔博杰"
+],
+"DRK": [
+"德雷克湾机场",
+"德雷克湾"
+],
+"DRN": [
+"迪兰班代机场",
+"迪兰班代"
+],
+"DRO": [
+"杜兰戈机场",
+"杜兰戈"
+],
+"DRP": [
+"比科尔国际机场",
+null
+],
+"DRR": [
+"达里机场",
+"达里"
+],
+"DRS": [
+"德雷斯顿机场",
+"德雷斯顿"
+],
+"DRT": [
+"德尔里奥机场",
+"德尔里奥"
+],
+"DRV": [
+"达拉万杜岛机场",
+"达拉万杜岛"
+],
+"DRW": [
+"达尔文国际机场",
+"达尔文"
+],
+"DRY": [
+"尔河机场",
+"尔河"
+],
+"DSA": [
+"唐卡斯特-谢菲尔德机场",
+null
+],
+"DSC": [
+"姜村机场",
+"姜村"
+],
+"DSD": [
+"格朗德昂斯机场",
+"格朗德昂斯"
+],
+"DSE": [
+"德希机场",
+"德希"
+],
+"DSI": [
+"德斯丁机场",
+"德斯丁"
+],
+"DSK": [
+"德拉伊斯梅尔汗机场",
+"德拉伊斯梅尔汗"
+],
+"DSM": [
+"得梅因机场",
+"得梅因"
+],
+"DSN": [
+"鄂尔多斯机场",
+"鄂尔多斯"
+],
+"DSO": [
+"善德机场",
+"善德"
+],
+"DSS": [
+"布莱兹·迪亚涅国际机场",
+"达喀尔"
+],
+"DSV": [
+"丹尼尔斯维尔机场",
+"丹尼尔斯维尔"
+],
+"DSX": [
+"东沙群岛",
+"东沙群岛"
+],
+"DSY": [
+"七星海国际机场",
+null
+],
+"DTA": [
+"德尔塔机场",
+"德尔塔"
+],
+"DTB": [
+"锡博龙博龙",
+"锡博龙博龙"
+],
+"DTD": [
+"达塔达瓦伊机场",
+"达塔达瓦伊"
+],
+"DTE": [
+"达特机场",
+"达特"
+],
+"DTH": [
+"熔炉溪机场",
+null
+],
+"DTI": [
+"迪亚曼蒂纳机场",
+"迪亚曼蒂纳"
+],
+"DTL": [
+"底特律湖机场",
+"底特律湖"
+],
+"DTM": [
+"多特蒙德机场",
+"多特蒙德"
+],
+"DTN": [
+"什里夫波特机场",
+"什里夫波特"
+],
+"DTR": [
+"迪凯特岛机场",
+"迪凯特岛"
+],
+"DTU": [
+"五大连池德都机场",
+null
+],
+"DTW": [
+"底特律都会韦恩县机场",
+"底特律"
+],
+"DTZ": [
+"多特蒙德火车总站",
+null
+],
+"DUA": [
+"杜兰特机场",
+"杜兰特"
+],
+"DUB": [
+"都柏林机场",
+"都柏林"
+],
+"DUC": [
+"邓肯机场",
+"邓肯"
+],
+"DUD": [
+"但尼丁机场",
+"达尼丁"
+],
+"DUE": [
+"邓杜机场",
+"邓杜"
+],
+"DUF": [
+"派恩岛机场",
+null
+],
+"DUG": [
+"道格拉斯比斯比机场",
+"道格拉斯"
+],
+"DUJ": [
+"杜波依斯机场",
+"杜波依斯"
+],
+"DUK": [
+"杜库库克机场",
+"杜库库克"
+],
+"DUM": [
+"杜迈机场",
+"杜迈"
+],
+"DUQ": [
+"邓肯机场",
+null
+],
+"DUR": [
+"德班国际机场",
+"德班"
+],
+"DUS": [
+"杜塞尔多夫机场",
+"杜塞尔多夫"
+],
+"DUT": [
+"乌纳拉斯卡机场",
+null
+],
+"DVD": [
+"安达瓦杜阿卡机场",
+null
+],
+"DVK": [
+"Diavik机场",
+null
+],
+"DVL": [
+"德弗尔斯莱克机场",
+"德弗尔斯莱克"
+],
+"DVN": [
+"达文波特机场",
+"达文波特"
+],
+"DVO": [
+"达沃国际机场",
+"达沃"
+],
+"DVP": [
+"达文波特当斯机场",
+"达文波特当斯"
+],
+"DVT": [
+"菲尼克斯机场",
+"菲尼克斯"
+],
+"DWA": [
+"杜瓦马瓦机场",
+"杜瓦马瓦"
+],
+"DWB": [
+"苏阿拉拉机场",
+"苏阿拉拉"
+],
+"DWC": [
+"阿勒马克图姆国际机场",
+"迪拜"
+],
+"DWD": [
+"杜瓦达米机场",
+"杜瓦达米"
+],
+"DWH": [
+"休斯敦机场",
+"休斯敦"
+],
+"DWR": [
+"德怀尔空军基地机场",
+"德怀尔"
+],
+"DXB": [
+"迪拜国际机场",
+"迪拜"
+],
+"DXD": [
+"迪克西机场",
+"迪克西"
+],
+"DXE": [
+"麦迪逊机场",
+"麦迪逊"
+],
+"DXJ": [
+"湘西边城机场",
+null
+],
+"DXN": [
+"诺伊达国际机场",
+null
+],
+"DXR": [
+"丹伯里机场",
+"丹伯里"
+],
+"DYA": [
+"迪萨特机场",
+"迪萨特"
+],
+"DYG": [
+"张家界荷花国际机场",
+"张家界"
+],
+"DYL": [
+"多伊尔斯顿机场",
+"多伊尔斯顿"
+],
+"DYM": [
+"钻石湖机场",
+null
+],
+"DYR": [
+"阿纳德尔机场",
+"阿纳德尔"
+],
+"DYS": [
+"阿比林",
+"阿比林"
+],
+"DYU": [
+"杜尚别机场",
+"杜尚别"
+],
+"DZA": [
+"扎乌兹机场",
+"扎乌兹"
+],
+"DZH": [
+"达州金垭机场",
+null
+],
+"DZN": [
+"杰兹卡兹甘机场",
+"杰兹卡兹甘"
+],
+"DZO": [
+"圣诞伯纳珍国际机场",
+"杜拉斯诺"
+],
+"DZU": [
+"重庆大足登云机场",
+"大足"
+],
+"EAA": [
+"伊格尔机场",
+"伊格尔"
+],
+"EAB": [
+"Abbs机场",
+null
+],
+"EAE": [
+"埃迈机场",
+"埃迈"
+],
+"EAL": [
+"Elenak机场",
+null
+],
+"EAM": [
+"内奇兰机场",
+"内奇兰"
+],
+"EAN": [
+"惠特兰机场",
+"惠特兰"
+],
+"EAP": [
+"巴塞尔－米卢斯－弗赖堡欧洲机场",
+null
+],
+"EAR": [
+"卡尼机场",
+"卡尼"
+],
+"EAS": [
+"圣塞瓦斯蒂安机场",
+"圣塞瓦斯蒂安"
+],
+"EAT": [
+"Pangborn纪念机场",
+null
+],
+"EAU": [
+"欧克莱尔",
+null
+],
+"EBA": [
+"Marina di Campo机场",
+null
+],
+"EBB": [
+"恩德培市国际机场",
+"恩德培市/坎帕拉"
+],
+"EBD": [
+"埃尔奥贝德机场",
+"埃尔奥贝德"
+],
+"EBG": [
+"埃尔巴格尔机场",
+"埃尔巴格尔"
+],
+"EBH": [
+"巴亚兹机场",
+"巴亚兹"
+],
+"EBJ": [
+"埃斯比约机场",
+"埃斯比约"
+],
+"EBL": [
+"埃尔比勒机场",
+"埃尔比勒"
+],
+"EBM": [
+"埃尔博马机场",
+"埃尔博马"
+],
+"EBO": [
+"埃崩机场",
+null
+],
+"EBS": [
+"韦伯斯特城机场",
+"韦伯斯特城"
+],
+"EBU": [
+"圣艾蒂安机场",
+"圣艾蒂安"
+],
+"EBW": [
+"埃博洛瓦机场",
+"埃博洛瓦"
+],
+"ECG": [
+"伊丽莎白城机场",
+"伊丽莎白城"
+],
+"ECH": [
+"伊丘卡机场",
+"伊丘卡"
+],
+"ECI": [
+"里瓦斯机场",
+"里瓦斯"
+],
+"ECN": [
+"塞浦路斯埃阿坎机场",
+"斯埃阿坎"
+],
+"ECP": [
+"西北佛罗里达海滩国际机场",
+"巴拿马城"
+],
+"ECR": [
+"埃尔查尔科机场",
+"埃尔查尔科"
+],
+"ECS": [
+"纽卡斯尔机场",
+"纽卡斯尔"
+],
+"EDB": [
+"埃尔德巴机场",
+"埃尔德巴"
+],
+"EDE": [
+"东北支线机场",
+null
+],
+"EDF": [
+"安克雷奇",
+"安克雷奇"
+],
+"EDI": [
+"爱丁堡机场",
+"爱丁堡"
+],
+"EDK": [
+"埃尔多拉多机场",
+"埃尔多拉多"
+],
+"EDL": [
+"埃尔多雷特机场",
+"埃尔多雷特"
+],
+"EDM": [
+"拉罗什机场",
+"拉罗什"
+],
+"EDO": [
+"巴勒克埃西尔Koca Seyit机场",
+null
+],
+"EDR": [
+"爱德华河机场",
+null
+],
+"EDW": [
+"爱德华空军基地",
+"爱德华"
+],
+"EED": [
+"尼德尔斯机场",
+"尼德尔斯"
+],
+"EEK": [
+"伊克机场",
+null
+],
+"EEN": [
+"Dillant–Hopkins机场",
+null
+],
+"EFD": [
+"休斯敦",
+"休斯敦"
+],
+"EFG": [
+"埃佛吉机场",
+"埃佛吉"
+],
+"EFK": [
+"纽波特机场",
+"纽波特"
+],
+"EFL": [
+"凯法劳尼亚机场",
+"凯法劳尼亚"
+],
+"EFW": [
+"杰斐逊",
+"杰斐逊"
+],
+"EGC": [
+"贝尔热拉克机场",
+"贝尔热拉克"
+],
+"EGE": [
+"韦尔机场",
+"韦尔"
+],
+"EGI": [
+"克雷斯特维尤机场",
+"克雷斯特维尤"
+],
+"EGL": [
+"内格赫里机场",
+"内格赫里"
+],
+"EGM": [
+"塞吉机场",
+"塞吉"
+],
+"EGN": [
+"朱奈纳机场",
+"朱奈纳"
+],
+"EGO": [
+"别尔哥罗德国际机场",
+"别尔哥罗德"
+],
+"EGP": [
+"马弗里克县纪念国际机场",
+null
+],
+"EGS": [
+"埃吉尔斯塔蒂尔机场",
+"埃吉尔斯塔蒂尔"
+],
+"EGV": [
+"伊格尔里弗机场",
+"伊格尔里弗"
+],
+"EGX": [
+"伊杰吉克机场",
+"伊杰吉克"
+],
+"EHL": [
+"埃尔博尔森机场",
+"埃尔博尔森"
+],
+"EHM": [
+"开普纽文汉姆",
+"开普纽文汉姆"
+],
+"EHU": [
+"鄂州花湖国际机场",
+"鄂州"
+],
+"EIB": [
+"金德尔机场",
+"爱森纳赫"
+],
+"EIE": [
+"叶尼塞斯克机场",
+"叶尼塞斯克"
+],
+"EIK": [
+"叶伊斯克机场",
+null
+],
+"EIL": [
+"费尔班克斯",
+"费尔班克斯"
+],
+"EIN": [
+"艾恩德霍芬机场",
+"艾恩德霍芬"
+],
+"EIS": [
+"托尔托拉机场",
+"托尔托拉岛"
+],
+"EIY": [
+"艾因业哈夫机场",
+"艾因业哈夫"
+],
+"EJA": [
+"巴兰卡韦美哈巴机场",
+"巴兰卡韦美哈"
+],
+"EJH": [
+"韦吉机场",
+"韦吉"
+],
+"EJN": [
+"额济纳旗机场",
+"额济纳旗"
+],
+"EJT": [
+"米利环礁机场",
+"米利环礁"
+],
+"EKA": [
+"默里飞行场",
+null
+],
+"EKB": [
+"埃基巴斯图兹机场",
+"埃基巴斯图兹"
+],
+"EKI": [
+"埃尔克哈特机场",
+"埃尔克哈特"
+],
+"EKN": [
+"埃尔金斯机场",
+"埃尔金斯"
+],
+"EKO": [
+"埃尔科机场",
+"埃尔科"
+],
+"EKS": [
+"沙赫乔尔斯克机场",
+"沙赫乔尔斯克"
+],
+"EKT": [
+"埃斯基尔斯图纳机场",
+"埃斯基尔斯图纳"
+],
+"EKX": [
+"伊丽莎白敦机场",
+"伊丽莎白敦"
+],
+"ELB": [
+"埃尔班科机场",
+"埃尔班科"
+],
+"ELC": [
+"埃尔科岛机场",
+"埃尔科岛"
+],
+"ELD": [
+"Goodwin飞行场的南阿肯色支线机场",
+null
+],
+"ELE": [
+"埃尔雷亚尔机场",
+null
+],
+"ELF": [
+"埃尔法舍尔机场",
+"埃尔法舍尔"
+],
+"ELG": [
+"埃尔果累阿机场",
+"埃尔果累阿"
+],
+"ELH": [
+"北伊柳塞拉机场",
+"北伊柳塞拉"
+],
+"ELI": [
+"以琳机场",
+null
+],
+"ELK": [
+"埃尔克城机场",
+"埃尔克城"
+],
+"ELM": [
+"埃尔迈拉机场",
+"埃尔迈拉"
+],
+"ELN": [
+"埃伦斯堡机场",
+"埃伦斯堡"
+],
+"ELP": [
+"埃尔帕索机场",
+"埃尔帕索"
+],
+"ELQ": [
+"卡西姆机场",
+"卡西姆"
+],
+"ELS": [
+"东伦敦机场",
+"东伦敦"
+],
+"ELT": [
+"图尔西奈城机场",
+"图尔西奈城"
+],
+"ELU": [
+"埃尔奎德机场",
+"埃尔奎德"
+],
+"ELV": [
+"埃尔芬湾水上飞机基地",
+null
+],
+"ELX": [
+"埃尔蒂格雷机场",
+null
+],
+"ELY": [
+"伊利机场",
+"伊利"
+],
+"ELZ": [
+"韦尔斯维尔机场",
+"韦尔斯维尔"
+],
+"EMA": [
+"东密德兰机场",
+"德比"
+],
+"EMD": [
+"埃默拉尔德机场",
+"埃默拉尔德"
+],
+"EME": [
+"埃姆登机场",
+null
+],
+"EMG": [
+"恩潘盖尼机场",
+"恩潘盖尼"
+],
+"EMI": [
+"埃米劳机场",
+"埃米劳"
+],
+"EMK": [
+"埃蒙纳克机场",
+"埃蒙纳克"
+],
+"EML": [
+"埃曼机场",
+"埃曼"
+],
+"EMM": [
+"凯默勒机场",
+"凯默勒"
+],
+"EMN": [
+"内马机场",
+"内马"
+],
+"EMP": [
+"恩波里亚机场",
+"恩波里亚"
+],
+"EMS": [
+"恩贝萨机场",
+"恩贝萨"
+],
+"EMT": [
+"埃尔蒙特机场",
+"埃尔蒙特"
+],
+"EMX": [
+"埃尔迈顿机场",
+"埃尔迈顿"
+],
+"ENA": [
+"基奈市立机场",
+null
+],
+"ENB": [
+"埃尼巴机场",
+"埃尼巴"
+],
+"ENC": [
+"南锡-埃塞机场",
+null
+],
+"END": [
+"万斯空军基地",
+null
+],
+"ENE": [
+"赫·哈桑·阿罗波斯曼机场",
+null
+],
+"ENF": [
+"埃农泰基厄机场",
+"埃农泰基厄"
+],
+"ENH": [
+"恩施机场",
+"恩施"
+],
+"ENI": [
+"爱妮岛机场",
+null
+],
+"ENK": [
+"恩尼斯基林机场",
+"恩尼斯基林"
+],
+"ENL": [
+"森特勒里亚机场",
+"森特勒里亚"
+],
+"ENN": [
+"尼纳纳机场",
+"尼纳纳"
+],
+"ENO": [
+"Teniente Amin Ayub Gonzalez机场",
+null
+],
+"ENS": [
+"特温特机场",
+"恩斯赫德"
+],
+"ENT": [
+"埃内韦塔克辅助飞行场",
+null
+],
+"ENU": [
+"埃努古机场",
+"埃努古"
+],
+"ENV": [
+"文多弗机场",
+null
+],
+"ENW": [
+"基诺沙机场",
+"基诺沙"
+],
+"ENY": [
+"延安机场",
+"延安"
+],
+"EOH": [
+"恩里克·奥拉亚埃雷拉机场",
+"麦德林"
+],
+"EOI": [
+"伊戴机场",
+"伊戴"
+],
+"EOK": [
+"基奥卡克机场",
+"基奥卡克"
+],
+"EOS": [
+"尼欧肖机场",
+"尼欧肖"
+],
+"EOZ": [
+"埃罗扎机场",
+"埃罗扎"
+],
+"EPA": [
+"埃尔帕洛马尔机场",
+"埃尔帕洛马尔"
+],
+"EPH": [
+"埃夫拉塔机场",
+"埃夫拉塔"
+],
+"EPL": [
+"埃皮纳勒机场",
+"埃皮纳勒"
+],
+"EPR": [
+"埃斯佩兰斯机场",
+"埃斯佩兰斯"
+],
+"EPS": [
+"Arroyo Barril机场",
+null
+],
+"EPT": [
+"埃利普塔明机场",
+"埃利普塔明"
+],
+"EPU": [
+"帕尔努机场",
+"帕尔努"
+],
+"EQS": [
+"埃斯克尔机场",
+"埃斯克尔"
+],
+"ERA": [
+"埃里加博机场",
+null
+],
+"ERB": [
+"厄纳贝拉机场",
+"厄纳贝拉"
+],
+"ERC": [
+"埃尔津詹机场",
+"埃尔津詹"
+],
+"ERD": [
+"别尔江斯克机场",
+"别尔江斯克"
+],
+"ERF": [
+"爱尔福特机场",
+"爱尔福特"
+],
+"ERG": [
+"叶尔博加琼机场",
+null
+],
+"ERH": [
+"拉希迪耶机场",
+"拉希迪耶"
+],
+"ERI": [
+"伊利机场",
+"伊利"
+],
+"ERL": [
+"二连浩特赛乌苏国际机场",
+null
+],
+"ERM": [
+"埃雷欣机场",
+null
+],
+"ERN": [
+"埃鲁内佩机场",
+null
+],
+"ERQ": [
+"艾尔罗斯矿机场",
+"艾尔罗斯矿"
+],
+"ERS": [
+"爱神机场",
+"温得和克"
+],
+"ERV": [
+"克尔维尔市立机场",
+null
+],
+"ERZ": [
+"埃尔祖鲁姆机场",
+"埃尔祖鲁姆"
+],
+"ESB": [
+"埃森博阿国际机场",
+"安卡拉"
+],
+"ESC": [
+"埃斯卡纳巴机场",
+"埃斯卡纳巴"
+],
+"ESD": [
+"伊斯特海湾机场",
+"伊斯特海湾"
+],
+"ESE": [
+"恩塞纳达机场",
+"恩塞纳达"
+],
+"ESF": [
+"亚历山德里亚机场",
+"亚历山大"
+],
+"ESG": [
+"马里斯克尔-埃斯蒂加里机场",
+"马里斯克尔-埃斯蒂加里"
+],
+"ESH": [
+"肖勒姆机场",
+"布莱顿"
+],
+"ESK": [
+"埃斯基谢希尔机场",
+"埃斯基谢希尔"
+],
+"ESL": [
+"埃利斯塔机场",
+"埃利斯塔"
+],
+"ESM": [
+"埃斯梅拉尔达斯机场",
+"埃斯梅拉尔达斯"
+],
+"ESN": [
+"伊斯顿机场",
+"伊斯顿"
+],
+"ESO": [
+"圣胡安机场",
+null
+],
+"ESR": [
+"萨尔瓦多机场",
+"萨尔瓦多"
+],
+"ESU": [
+"埃索拉机场",
+"埃索拉"
+],
+"ESW": [
+"伊斯顿伊斯顿",
+"伊斯顿"
+],
+"ESZ": [
+"埃森火车总站",
+null
+],
+"ETB": [
+"西本德机场",
+"西本德"
+],
+"ETD": [
+"伊特丹纳机场",
+"伊特丹纳"
+],
+"ETH": [
+"埃拉特机场",
+null
+],
+"ETM": [
+"拉蒙机场",
+null
+],
+"ETN": [
+"伊斯特兰机场",
+"伊斯特兰"
+],
+"ETR": [
+"圣罗莎国际机场",
+null
+],
+"ETS": [
+"恩特普赖斯机场",
+"恩特普赖斯"
+],
+"ETZ": [
+"梅茲南希罗伦机场",
+"梅茲南希洛林"
+],
+"EUA": [
+"尤阿机场",
+"尤阿"
+],
+"EUC": [
+"欧克拉机场",
+"欧克拉"
+],
+"EUE": [
+"尤里卡机场 (内华达州)",
+null
+],
+"EUF": [
+"尤法拉机场",
+"尤法拉"
+],
+"EUG": [
+"尤金机场",
+"尤金"
+],
+"EUM": [
+"新明斯特机场",
+"新明斯特"
+],
+"EUN": [
+"阿尤恩哈桑机场",
+"阿尤恩"
+],
+"EUQ": [
+"安蒂克机场",
+"圣何塞"
+],
+"EUX": [
+"罗斯福机场",
+"奥拉涅斯塔德"
+],
+"EVE": [
+"哈尔斯塔纳尔维克机场",
+"埃沃内斯"
+],
+"EVG": [
+"斯韦格机场",
+"斯韦格"
+],
+"EVH": [
+"埃文斯海德机场",
+"埃文斯海德"
+],
+"EVM": [
+"埃弗莱斯机场",
+"埃弗莱斯"
+],
+"EVN": [
+"兹瓦尔特诺茨国际机场",
+"埃里温"
+],
+"EVV": [
+"埃文斯维尔机场",
+"埃文斯维尔"
+],
+"EVW": [
+"埃文斯顿机场",
+"埃文斯顿"
+],
+"EVX": [
+"埃夫勒机场",
+"埃夫勒"
+],
+"EWB": [
+"新贝德福德机场",
+"新贝德福德"
+],
+"EWE": [
+"Ewer机场",
+null
+],
+"EWI": [
+"恩纳罗塔利机场",
+"恩纳罗塔利"
+],
+"EWK": [
+"牛顿机场",
+"牛顿"
+],
+"EWN": [
+"新伯尔尼机场",
+"新伯尔尼"
+],
+"EWO": [
+"尤沃机场",
+"尤沃"
+],
+"EWR": [
+"纽瓦克自由国际机场",
+"纽瓦克"
+],
+"EXI": [
+"Excursion Inlet水上飞机基地",
+null
+],
+"EXM": [
+"埃克斯茅斯湾机场",
+"埃克斯茅斯湾"
+],
+"EXT": [
+"埃克塞特国际机场",
+"埃克塞特"
+],
+"EYK": [
+"别洛亚尔斯克机场",
+"别洛亚尔斯克"
+],
+"EYL": [
+"耶利马内机场",
+"耶利马内"
+],
+"EYP": [
+"埃尔约帕机场",
+"埃尔约帕"
+],
+"EYR": [
+"耶灵顿市立机场",
+null
+],
+"EYS": [
+"埃利弗斯普林斯机场",
+"埃利弗斯普林斯"
+],
+"EYW": [
+"基韦斯特国际机场",
+"基韦斯特"
+],
+"EZE": [
+"埃塞萨皮斯塔里尼部长国际机场",
+"布宜诺斯艾利斯"
+],
+"EZS": [
+"埃拉泽机场",
+"埃拉泽"
+],
+"FAA": [
+"法拉纳机场",
+"法拉纳"
+],
+"FAB": [
+"法恩伯勒机场",
+"法恩伯勒"
+],
+"FAC": [
+"法埃特机场",
+"法埃特"
+],
+"FAE": [
+"维格尔机场",
+"沃格岛"
+],
+"FAF": [
+"尤斯蒂斯堡机场",
+"尤斯蒂斯堡"
+],
+"FAG": [
+"法古罗尔斯米里机场",
+"法古罗尔斯米里"
+],
+"FAH": [
+"法拉机场",
+"法拉"
+],
+"FAI": [
+"费尔班克斯机场",
+"费尔班克斯"
+],
+"FAJ": [
+"Diego Jiménez Torres机场",
+null
+],
+"FAM": [
+"法明顿希尔斯机场",
+"法明顿希尔斯"
+],
+"FAO": [
+"法罗机场",
+"法罗"
+],
+"FAQ": [
+"弗雷达里弗机场",
+"弗雷达里弗"
+],
+"FAR": [
+"法戈机场",
+"法戈"
+],
+"FAS": [
+"福斯克鲁斯菲厄泽机场",
+null
+],
+"FAT": [
+"夫勒斯诺机场",
+"弗雷斯诺"
+],
+"FAU": [
+"费胡德机场",
+"费胡德"
+],
+"FAV": [
+"法卡拉瓦机场",
+"法卡拉瓦"
+],
+"FAY": [
+"费耶特维尔机场",
+"费耶特维尔"
+],
+"FAZ": [
+"法萨机场",
+"法萨"
+],
+"FBA": [
+"方特堡机场",
+"方特堡"
+],
+"FBD": [
+"法扎巴德机场",
+"法扎巴德"
+],
+"FBE": [
+"弗朗西思科贝尔特劳机场",
+"弗朗西思科贝尔特劳"
+],
+"FBG": [
+"西蒙斯陆军空军基地机场",
+null
+],
+"FBK": [
+"费尔班克斯机场",
+"费尔班克斯"
+],
+"FBL": [
+"法里博机场",
+"法里博"
+],
+"FBM": [
+"卢本巴希国际机场",
+"卢本马希"
+],
+"FBR": [
+"布里杰堡机场",
+"布里杰堡"
+],
+"FBS": [
+"星期五港水上飞机基地",
+null
+],
+"FBU": [
+"奥斯陆福讷比机场",
+null
+],
+"FBY": [
+"费尔伯里机场",
+"费尔伯里"
+],
+"FCA": [
+"卡利斯佩尔机场",
+"卡利斯配尔"
+],
+"FCB": [
+"菲克斯堡机场",
+"菲克斯堡"
+],
+"FCH": [
+"弗雷斯诺机场",
+"弗雷斯诺"
+],
+"FCM": [
+"明尼阿波利斯机场",
+"明尼阿波利斯"
+],
+"FCN": [
+"诺德霍尔茨机场",
+"库克斯港"
+],
+"FCO": [
+"菲乌米奇诺机场",
+"罗马"
+],
+"FCS": [
+"卡森堡机场",
+"科罗拉多斯普林斯"
+],
+"FCY": [
+"福雷斯特城机场",
+"福雷斯特城"
+],
+"FDE": [
+"弗勒机场",
+"弗勒"
+],
+"FDF": [
+"马丁尼克-亚米-凯萨国际机场",
+"法兰西堡"
+],
+"FDH": [
+"腓德列斯哈芬机场",
+"腓特烈哈芬"
+],
+"FDK": [
+"弗雷德里克机场",
+"弗雷德里克"
+],
+"FDR": [
+"弗雷德里克机场",
+"弗雷德里克"
+],
+"FDU": [
+"班顿杜",
+"班顿杜"
+],
+"FDY": [
+"芬德利机场",
+"芬德利"
+],
+"FEB": [
+"桑菲巴加尔机场",
+"桑菲巴加尔"
+],
+"FEC": [
+"费拉迪圣安娜",
+"费拉迪圣安娜"
+],
+"FEG": [
+"费尔干纳机场",
+"费尔干纳"
+],
+"FEJ": [
+"费若机场",
+"费若"
+],
+"FEK": [
+"费尔凯塞杜古机场",
+null
+],
+"FEL": [
+"菲尔斯滕费尔德布鲁克空军基地",
+null
+],
+"FEN": [
+"费尔南多迪诺罗尼亚机场",
+"费尔南多·迪诺罗尼亚群岛"
+],
+"FEP": [
+"弗里波特机场",
+"弗里波特"
+],
+"FET": [
+"弗里蒙特机场",
+"弗里蒙特"
+],
+"FEW": [
+"弗朗西斯.E.沃伦空军基地",
+null
+],
+"FEZ": [
+"福兹非斯机场",
+"福兹"
+],
+"FFA": [
+"基蒂霍克机场",
+"基蒂霍克"
+],
+"FFD": [
+"费尔福德机场",
+"费尔福德"
+],
+"FFL": [
+"费尔菲尔德机场",
+"费尔菲尔德"
+],
+"FFM": [
+"弗格斯福尔斯机场",
+"弗格斯福尔斯"
+],
+"FFO": [
+"代顿机场",
+"代顿"
+],
+"FFT": [
+"法兰克福机场",
+"法兰克福"
+],
+"FFU": [
+"富塔娄弗机场",
+"富塔娄弗"
+],
+"FGD": [
+"弗德里克机场",
+"弗德里克"
+],
+"FGI": [
+"法加利机场",
+"阿皮亚"
+],
+"FGU": [
+"方阿陶机场",
+"方阿陶"
+],
+"FHU": [
+"谢拉维斯塔机场",
+"谢拉维斯塔"
+],
+"FHZ": [
+"法卡希纳机场",
+"法卡希纳"
+],
+"FID": [
+"伊利莎伯飞行场",
+null
+],
+"FIE": [
+"费尔岛机场",
+null
+],
+"FIG": [
+"弗里亚机场",
+"弗里亚"
+],
+"FIH": [
+"恩吉利国际机场",
+"金沙萨"
+],
+"FIK": [
+"芬克机场",
+"芬克"
+],
+"FIL": [
+"菲尔莫尔机场",
+"菲尔莫尔"
+],
+"FIN": [
+"芬什港机场",
+"芬什港"
+],
+"FIZ": [
+"菲茨罗伊克罗辛机场",
+"菲茨罗伊克罗辛"
+],
+"FJR": [
+"富查伊拉国际机场",
+"富查伊拉"
+],
+"FKB": [
+"巴登巴登机场",
+"巴登巴登"
+],
+"FKI": [
+"基桑加尼国际机场",
+"基桑加尼"
+],
+"FKJ": [
+"福井机场",
+"福井"
+],
+"FKL": [
+"富兰克林机场",
+"富兰克林"
+],
+"FKN": [
+"富兰克林机场",
+"富兰克林"
+],
+"FKQ": [
+"法克法克机场",
+"法克法克"
+],
+"FKS": [
+"福岛机场",
+"福岛"
+],
+"FLA": [
+"弗洛伦西亚机场",
+"弗洛伦西亚"
+],
+"FLB": [
+"弗洛里亚努机场",
+"弗洛里亚努"
+],
+"FLD": [
+"丰迪拉克机场",
+"丰迪拉克"
+],
+"FLF": [
+"弗伦斯堡机场",
+"弗伦斯堡"
+],
+"FLG": [
+"弗拉格斯塔夫机场",
+"弗拉格斯塔夫"
+],
+"FLL": [
+"劳德代尔堡机场",
+"劳德代尔堡"
+],
+"FLM": [
+"菲拉德尔菲亚机场",
+"菲拉德尔菲亚"
+],
+"FLN": [
+"佛洛莉亚诺波里斯机场",
+"佛洛莉亚诺波里斯"
+],
+"FLO": [
+"佛罗伦萨机场",
+"佛罗伦萨"
+],
+"FLP": [
+"弗利平机场",
+"弗利平"
+],
+"FLR": [
+"佩雷托拉机场",
+"佛罗伦萨"
+],
+"FLS": [
+"弗林德斯岛机场",
+"弗林德斯岛"
+],
+"FLT": [
+"弗拉特机场",
+"弗拉特"
+],
+"FLV": [
+"利文渥斯堡机场",
+"利文渥斯堡"
+],
+"FLW": [
+"圣科鲁兹机场",
+"弗洛雷斯岛"
+],
+"FLX": [
+"法伦机场",
+"法伦"
+],
+"FLY": [
+"芬利机场",
+"芬利"
+],
+"FLZ": [
+"实武牙机场",
+"实武牙"
+],
+"FMA": [
+"福莫萨机场",
+"福莫萨"
+],
+"FME": [
+"菲乌迈尔机场",
+"菲乌迈尔"
+],
+"FMH": [
+"法尔茅斯机场",
+"法尔茅斯"
+],
+"FMI": [
+"卡勒米机场",
+"卡勒米"
+],
+"FMM": [
+"阿尔高机场",
+"梅明根"
+],
+"FMN": [
+"法明顿机场",
+"法明顿"
+],
+"FMO": [
+"明斯特奥斯纳布吕克国际机场",
+"格雷文"
+],
+"FMS": [
+"迈迪逊堡机场",
+"迈迪逊堡"
+],
+"FMU": [
+"佛罗伦斯市立机场",
+null
+],
+"FMY": [
+"迈尔斯堡",
+"迈尔斯堡"
+],
+"FNA": [
+"弗里敦隆吉国际机场",
+"弗里敦(自由城)"
+],
+"FNB": [
+"新勃兰登堡机场",
+"新勃兰登堡"
+],
+"FNC": [
+"马德拉机场",
+"丰沙尔"
+],
+"FNE": [
+"费恩机场",
+"费恩"
+],
+"FNG": [
+"法达恩古尔马机场",
+"法达恩古尔马"
+],
+"FNH": [
+"芬恰机场",
+"芬恰"
+],
+"FNI": [
+"加隆斯机场",
+"尼姆"
+],
+"FNJ": [
+"平壤机场",
+"平壤"
+],
+"FNL": [
+"柯林斯堡/拉夫兰机场",
+"柯林斯堡/拉夫兰"
+],
+"FNR": [
+"Funter湾水上飞机基地",
+null
+],
+"FNT": [
+"毕夏普国际机场",
+"弗林特"
+],
+"FNU": [
+"奥里斯塔诺",
+"奥里斯塔诺"
+],
+"FOA": [
+"富拉岛机场",
+"富拉岛"
+],
+"FOC": [
+"福州长乐国际机场",
+"福州"
+],
+"FOD": [
+"道奇堡机场",
+"道奇堡"
+],
+"FOE": [
+"托皮卡机场",
+"托皮卡"
+],
+"FOG": [
+"福贾机场",
+"福贾"
+],
+"FOK": [
+"西安普敦机场",
+"西安普敦"
+],
+"FOM": [
+"丰班机场",
+"丰班"
+],
+"FON": [
+"阿雷纳尔机场",
+"福图纳"
+],
+"FOO": [
+"Kornasoren机场",
+null
+],
+"FOR": [
+"福塔莱萨机场",
+"福特莱萨"
+],
+"FOS": [
+"福雷斯特机场",
+"福雷斯特"
+],
+"FOT": [
+"福雷斯特",
+"福雷斯特"
+],
+"FOU": [
+"富加穆机场",
+"富加穆"
+],
+"FOY": [
+"Foya机场",
+null
+],
+"FPO": [
+"弗里波特国际机场",
+"弗里波特"
+],
+"FPR": [
+"皮尔斯堡机场",
+"皮尔斯堡"
+],
+"FPY": [
+"佩里-弗利机场",
+null
+],
+"FQJ": [
+"凤庆中和机场",
+null
+],
+"FRA": [
+"法兰克福国际机场",
+"法兰克福"
+],
+"FRB": [
+"福布斯机场",
+"福布斯"
+],
+"FRC": [
+"福朗卡机场",
+"福朗卡"
+],
+"FRD": [
+"星期五港机场",
+"星期五港"
+],
+"FRE": [
+"费拉机场",
+null
+],
+"FRF": [
+"莱茵-美因空军基地",
+null
+],
+"FRG": [
+"法明代尔机场",
+"法明代尔"
+],
+"FRH": [
+"弗伦奇利克机场",
+"弗伦奇利克"
+],
+"FRI": [
+"赖利堡机场",
+"赖利堡"
+],
+"FRK": [
+"弗雷盖特岛机场",
+"弗雷盖特岛"
+],
+"FRL": [
+"弗利机场",
+"弗利"
+],
+"FRM": [
+"费尔蒙特机场",
+"费尔蒙特"
+],
+"FRN": [
+"福特理查森机场",
+"福特理查森"
+],
+"FRO": [
+"弗卢勒",
+"弗卢勒"
+],
+"FRR": [
+"弗兰特罗亚尔机场",
+"弗兰特罗亚尔"
+],
+"FRS": [
+"弗洛勒斯岛机场",
+"弗洛勒斯岛"
+],
+"FRT": [
+"弗鲁提拉机场",
+"弗鲁提拉"
+],
+"FRU": [
+"玛纳斯国际机场",
+"比什凯克"
+],
+"FRW": [
+"弗朗西斯敦机场",
+"弗朗西斯敦"
+],
+"FRY": [
+"弗赖堡机场",
+"弗赖堡"
+],
+"FRZ": [
+"弗里茨拉尔机场",
+"弗里茨拉尔"
+],
+"FSC": [
+"菲加里机场",
+"菲加里"
+],
+"FSD": [
+"苏福尔斯机场",
+"苏福尔斯"
+],
+"FSH": [
+"扎拉夫尚机场",
+"扎拉夫尚"
+],
+"FSI": [
+"锡尔堡机场",
+"锡尔堡"
+],
+"FSK": [
+"斯科特堡城市机场",
+"斯科特堡"
+],
+"FSM": [
+"史密斯堡机场",
+"史密斯堡"
+],
+"FSP": [
+"圣彼得岛机场",
+"圣皮埃尔"
+],
+"FSS": [
+"金洛斯皇家空军基地",
+null
+],
+"FST": [
+"斯托克顿堡机场",
+"斯托克顿堡"
+],
+"FSU": [
+"萨姆纳堡机场",
+"萨姆纳堡"
+],
+"FSZ": [
+"静冈机场",
+"静冈"
+],
+"FTA": [
+"富图纳岛机场",
+"富图纳岛"
+],
+"FTE": [
+"埃尔卡拉法特机场",
+"埃尔卡拉法特"
+],
+"FTI": [
+"尤塔机场",
+"尤塔"
+],
+"FTK": [
+"诺克斯堡机场",
+"诺克斯堡"
+],
+"FTU": [
+"多凡堡机场",
+"多凡堡"
+],
+"FTW": [
+"沃斯堡机场",
+"沃斯堡"
+],
+"FTX": [
+"奥旺多机场",
+"奥旺多"
+],
+"FTY": [
+"亚特兰大机场",
+"亚特兰大"
+],
+"FUE": [
+"富埃特文图拉机场",
+"富埃特文图拉"
+],
+"FUG": [
+"阜阳机场",
+"阜阳"
+],
+"FUJ": [
+"福江机场",
+"福江"
+],
+"FUK": [
+"福冈机场",
+"福冈"
+],
+"FUL": [
+"富勒顿机场",
+"富勒顿"
+],
+"FUM": [
+"福马机场",
+"福马"
+],
+"FUN": [
+"富那富提国际机场",
+"富那富提"
+],
+"FUO": [
+"佛山沙堤机场",
+"佛山"
+],
+"FUT": [
+"富图纳岛机场",
+"富图纳岛"
+],
+"FVL": [
+"植物谷机场",
+"植物谷"
+],
+"FVM": [
+"Fuvahmulah机场",
+null
+],
+"FVR": [
+"福雷斯特河机场",
+"福雷斯特河"
+],
+"FWA": [
+"韦恩堡机场",
+"韦恩堡"
+],
+"FWH": [
+"沃思堡机场",
+"沃思堡"
+],
+"FXE": [
+"劳德代尔堡机场",
+"劳德代尔堡"
+],
+"FXO": [
+"库阿姆巴机场",
+"库阿姆巴"
+],
+"FXY": [
+"福里斯特城机场",
+"福里斯特城"
+],
+"FYJ": [
+"抚远东极机场",
+"抚远"
+],
+"FYM": [
+"费耶特维尔机场",
+"费耶特维尔"
+],
+"FYN": [
+"富蕴机场",
+"富蕴"
+],
+"FYT": [
+"法亚机场",
+"法亚"
+],
+"FYU": [
+"育空堡机场",
+"育空堡"
+],
+"FYV": [
+"费耶特维尔机场",
+"费耶特维尔"
+],
+"FZL": [
+"菲祖利国际机场",
+null
+],
+"FZO": [
+"布里斯托菲尔顿机场",
+null
+],
+"GAB": [
+"加布斯机场",
+"加布斯"
+],
+"GAD": [
+"东北阿拉巴马支线机场",
+null
+],
+"GAE": [
+"加贝斯机场",
+"加贝斯"
+],
+"GAF": [
+"加夫萨机场",
+"加夫萨"
+],
+"GAG": [
+"盖奇机场",
+"盖奇"
+],
+"GAH": [
+"盖恩达机场",
+"盖恩达"
+],
+"GAI": [
+"盖瑟斯堡机场",
+"盖瑟斯堡"
+],
+"GAJ": [
+"山县太郎机场",
+"山县太郎"
+],
+"GAL": [
+"Edward G. Pitka Sr.机场",
+null
+],
+"GAM": [
+"甘伯尔机场",
+"甘伯尔"
+],
+"GAN": [
+"甘岛国际机场",
+null
+],
+"GAO": [
+"关塔那摩机场",
+"关塔那摩"
+],
+"GAQ": [
+"加奥机场",
+"加奥"
+],
+"GAS": [
+"加里萨机场",
+null
+],
+"GAT": [
+"加普机场",
+"加普"
+],
+"GAU": [
+"古瓦哈蒂机场",
+"古瓦哈蒂"
+],
+"GAW": [
+"甘高机场",
+"甘高"
+],
+"GAX": [
+"甘巴机场",
+"甘巴"
+],
+"GAY": [
+"格雅机场",
+"格雅"
+],
+"GAZ": [
+"瓜索帕机场",
+"瓜索帕"
+],
+"GBA": [
+"比格贝机场",
+"比格贝"
+],
+"GBB": [
+"戈拉吉特机场",
+"戈拉吉特"
+],
+"GBC": [
+"加苏凯机场",
+"加苏凯"
+],
+"GBD": [
+"大本德机场",
+"大本德"
+],
+"GBE": [
+"塞雷茨·哈马爵士国际机场",
+"哈博罗内"
+],
+"GBF": [
+"内加波机场",
+"内加波"
+],
+"GBG": [
+"盖尔斯堡机场",
+"盖尔斯堡"
+],
+"GBH": [
+"加尔布雷斯莱克机场",
+"加尔布雷斯莱克"
+],
+"GBJ": [
+"玛丽-加朗特岛机场",
+"玛丽-加朗特岛"
+],
+"GBK": [
+"邦巴托克机场",
+"邦巴托克"
+],
+"GBL": [
+"古尔本岛机场",
+"古尔本岛"
+],
+"GBP": [
+"甘布拉机场",
+"甘布拉"
+],
+"GBR": [
+"大巴灵顿机场",
+"大巴灵顿"
+],
+"GBT": [
+"戈尔甘机场",
+"戈尔甘"
+],
+"GBU": [
+"海什姆吉尔拜机场",
+"海什姆吉尔拜"
+],
+"GBV": [
+"吉布里弗机场",
+"吉布里弗"
+],
+"GBW": [
+"吉布里弗机场",
+"吉布里弗"
+],
+"GBZ": [
+"大屏障岛机场",
+"大屏障岛"
+],
+"GCC": [
+"吉莱特机场",
+"吉莱特"
+],
+"GCH": [
+"加吉沙朗",
+"加吉沙朗"
+],
+"GCI": [
+"格恩西机场",
+"格恩西"
+],
+"GCJ": [
+"约翰内斯堡机场",
+"约翰内斯堡"
+],
+"GCK": [
+"加登城机场",
+"加登城"
+],
+"GCM": [
+"乔治城国际机场",
+"大开曼岛"
+],
+"GCN": [
+"大峡谷机场",
+"大峡谷"
+],
+"GCW": [
+"大峡谷西机场",
+null
+],
+"GCY": [
+"格林维尔机场",
+"格林维尔"
+],
+"GDA": [
+"Gounda机场",
+null
+],
+"GDC": [
+"格林维尔机场",
+"格林维尔"
+],
+"GDD": [
+"戈登当斯机场",
+"戈登当斯"
+],
+"GDE": [
+"戈德机场",
+"戈德"
+],
+"GDG": [
+"马格达加奇机场",
+null
+],
+"GDI": [
+"戈尔迪勒机场",
+"梅勒"
+],
+"GDJ": [
+"甘达吉卡机场",
+null
+],
+"GDL": [
+"瓜达拉哈拉机场",
+"瓜达拉哈拉"
+],
+"GDM": [
+"加德纳机场",
+"加德纳"
+],
+"GDN": [
+"格但斯克机场",
+"格但斯克"
+],
+"GDO": [
+"瓜斯杜阿里托机场",
+"瓜斯杜阿里托"
+],
+"GDP": [
+"瓜达卢普机场",
+"瓜达卢普"
+],
+"GDQ": [
+"贡达尔机场",
+"贡达尔"
+],
+"GDT": [
+"大特克岛机场",
+"大特克岛"
+],
+"GDV": [
+"格伦代夫机场",
+"格伦代夫"
+],
+"GDW": [
+"格拉德温机场",
+"格拉德温"
+],
+"GDX": [
+"马加丹机场",
+"马加丹"
+],
+"GDZ": [
+"基联恩金克机场",
+"基联恩金克"
+],
+"GEA": [
+"努美阿",
+"努美阿"
+],
+"GEB": [
+"格贝机场",
+"格贝"
+],
+"GEC": [
+"格西特卡勒机场",
+"格西特卡勒"
+],
+"GED": [
+"乔治敦机场",
+"乔治敦"
+],
+"GEE": [
+"乔治镇机场",
+"乔治镇"
+],
+"GEF": [
+"盖瓦机场",
+"盖瓦"
+],
+"GEG": [
+"斯波坎国际机场",
+"斯波坎"
+],
+"GEL": [
+"圣安格罗机场",
+"圣安格罗"
+],
+"GEM": [
+"蒙戈梅因机场",
+"蒙戈莫"
+],
+"GEO": [
+"乔治敦国际机场",
+"乔治敦"
+],
+"GEP": [
+"热那亚布利吉奥莱车站",
+null
+],
+"GEQ": [
+"赫塔菲空军基地",
+null
+],
+"GER": [
+"Rafael Cabrera Mustelier机场",
+null
+],
+"GES": [
+"桑托斯将军机场",
+"桑托斯将军"
+],
+"GET": [
+"杰拉尔顿机场",
+"杰拉尔顿"
+],
+"GEV": [
+"耶利瓦勒机场",
+"耶利瓦勒"
+],
+"GEW": [
+"热瓦亚机场",
+"热瓦亚"
+],
+"GEX": [
+"吉朗机场",
+null
+],
+"GEY": [
+"格雷伯尔机场",
+"格雷伯尔"
+],
+"GFA": [
+"马姆斯特罗姆空军基地",
+null
+],
+"GFD": [
+"格林菲尔德机场",
+"格林菲尔德"
+],
+"GFF": [
+"格里菲斯机场",
+"格里菲斯"
+],
+"GFK": [
+"大福克斯机场",
+"大福克斯"
+],
+"GFL": [
+"格伦斯福尔斯机场",
+"格伦斯福尔斯"
+],
+"GFN": [
+"格拉夫顿机场",
+"格拉夫顿"
+],
+"GFO": [
+"巴蒂卡机场",
+"巴蒂卡"
+],
+"GFR": [
+"格兰维尔机场",
+"格兰维尔"
+],
+"GFY": [
+"赫鲁特方丹机场",
+"赫鲁特方丹"
+],
+"GGC": [
+"隆巴拉机场",
+"隆巴拉"
+],
+"GGD": [
+"格雷戈里当斯机场",
+"格雷戈里当斯"
+],
+"GGE": [
+"乔治敦机场",
+"乔治敦"
+],
+"GGF": [
+"阿尔梅林机场",
+null
+],
+"GGG": [
+"朗维尤机场",
+"朗维尤"
+],
+"GGM": [
+"卡卡梅加机场",
+"卡卡梅加"
+],
+"GGN": [
+"加尼奥阿机场",
+"加尼奥阿"
+],
+"GGO": [
+"圭罗机场",
+"圭罗"
+],
+"GGR": [
+"加洛威机场",
+"加洛威"
+],
+"GGS": [
+"格雷戈雷斯省长镇机场",
+"格雷戈雷斯省长镇"
+],
+"GGT": [
+"伊苏马国际机场",
+"乔治镇"
+],
+"GGW": [
+"格拉斯哥机场",
+"格拉斯哥"
+],
+"GHA": [
+"加达亚机场",
+"加达亚"
+],
+"GHB": [
+"戈韦诺港机场",
+"总督港"
+],
+"GHC": [
+"大港岛机场",
+"大港岛"
+],
+"GHE": [
+"加拉奇内机场",
+null
+],
+"GHF": [
+"吉贝尔斯塔特机场",
+"吉贝尔斯塔特"
+],
+"GHM": [
+"森特维尔机场",
+"森特维尔"
+],
+"GHN": [
+"广汉机场",
+"广汉"
+],
+"GHS": [
+"梅拉朗机场",
+null
+],
+"GHT": [
+"厄特机场",
+"厄特"
+],
+"GHU": [
+"瓜莱瓜伊丘机场",
+"瓜莱瓜伊丘"
+],
+"GHV": [
+"布拉索夫-金巴夫国际机场",
+null
+],
+"GIB": [
+"直布罗陀机场",
+"直布罗陀"
+],
+"GIC": [
+"博伊古岛机场",
+"博伊古岛"
+],
+"GID": [
+"基特加机场",
+"基特加"
+],
+"GIF": [
+"温特黑文机场",
+"温特黑文"
+],
+"GIG": [
+"里约热内卢机场",
+"里约热内卢"
+],
+"GII": [
+"锡吉里机场",
+"锡吉里"
+],
+"GIL": [
+"吉尔吉特机场",
+"吉尔吉特"
+],
+"GIR": [
+"吉拉多特机场",
+"吉拉多特"
+],
+"GIS": [
+"吉斯伯恩机场",
+"吉斯伯恩"
+],
+"GIU": [
+"锡吉里耶机场",
+"锡吉里耶"
+],
+"GIY": [
+"吉亚尼机场",
+"吉亚尼"
+],
+"GIZ": [
+"吉赞机场",
+"吉赞"
+],
+"GJA": [
+"瓜纳拉机场",
+"瓜纳拉"
+],
+"GJL": [
+"吉杰勒机场",
+"吉杰勒"
+],
+"GJM": [
+"瓜雅拉米林机场",
+"瓜雅拉米林"
+],
+"GJR": [
+"杰格尔杰格尔机场",
+"杰格尔"
+],
+"GJT": [
+"大章克申机场",
+"大章克申"
+],
+"GKA": [
+"戈洛卡机场",
+"戈洛卡"
+],
+"GKD": [
+"格克切岛机场",
+"格克切岛"
+],
+"GKE": [
+"盖伦基兴机场",
+"盖伦基兴"
+],
+"GKH": [
+"廓尔喀机场",
+"廓尔喀"
+],
+"GKK": [
+"库兜岛",
+"库兜岛"
+],
+"GKL": [
+"大凯珀尔岛机场",
+"大凯珀尔岛"
+],
+"GKN": [
+"格尔卡纳机场",
+"格尔卡纳"
+],
+"GKT": [
+"加特林堡机场",
+"加特林堡"
+],
+"GLA": [
+"格拉斯哥机场",
+"格拉斯哥"
+],
+"GLB": [
+"圣卡洛斯Apache机场",
+null
+],
+"GLD": [
+"格林岛机场",
+"格林岛"
+],
+"GLE": [
+"盖恩斯维尔市立机场",
+null
+],
+"GLF": [
+"戈尔菲托机场",
+"戈尔菲托"
+],
+"GLG": [
+"格伦盖尔机场",
+"格伦盖尔"
+],
+"GLH": [
+"格林维尔机场",
+"格林维尔"
+],
+"GLI": [
+"格伦因尼斯机场",
+"格伦因尼斯"
+],
+"GLK": [
+"加尔卡尤机场",
+"加尔卡尤"
+],
+"GLL": [
+"戈尔机场",
+"戈尔"
+],
+"GLM": [
+"格莱诺米斯顿机场",
+"格莱诺米斯顿"
+],
+"GLN": [
+"古利明机场",
+"古利明"
+],
+"GLO": [
+"格洛斯特机场",
+"格洛斯特"
+],
+"GLP": [
+"加尔古比普机场",
+"加尔古比普"
+],
+"GLR": [
+"盖洛德机场",
+"盖洛德"
+],
+"GLS": [
+"斯科尔斯机场",
+"加尔维斯顿"
+],
+"GLT": [
+"格拉德斯通机场",
+"格拉德斯通"
+],
+"GLU": [
+"格勒铺机场",
+"格勒铺"
+],
+"GLV": [
+"戈洛文机场",
+"戈洛文"
+],
+"GLW": [
+"格拉斯哥机场",
+"格拉斯哥"
+],
+"GLX": [
+"加莱拉机场",
+"加莱拉"
+],
+"GLZ": [
+"布雷达机场",
+"布雷达"
+],
+"GMA": [
+"盖梅纳机场",
+"盖梅纳"
+],
+"GMB": [
+"甘贝拉机场",
+"甘贝拉"
+],
+"GMD": [
+"本苏莱曼机场",
+"本苏莱曼"
+],
+"GME": [
+"戈梅尔",
+"戈梅尔"
+],
+"GMI": [
+"加斯马塔岛机场",
+"加斯马塔岛"
+],
+"GML": [
+"安东诺夫机场",
+null
+],
+"GMM": [
+"甘博马机场",
+"甘博马"
+],
+"GMN": [
+"格雷茅斯机场",
+"格雷茅斯"
+],
+"GMO": [
+"贡贝机场",
+"贡贝"
+],
+"GMP": [
+"金浦国际机场",
+"首尔"
+],
+"GMQ": [
+"果洛机场",
+"果洛"
+],
+"GMR": [
+"甘比尔岛机场",
+"甘比尔群岛"
+],
+"GMT": [
+"格拉尼特山机场",
+"格拉尼特山"
+],
+"GMU": [
+"格林维尔机场",
+"格林维尔"
+],
+"GMZ": [
+"戈梅拉岛圣塞瓦斯蒂安机场",
+"戈梅拉岛圣塞瓦斯蒂安"
+],
+"GNA": [
+"格罗德诺机场",
+"格罗德诺"
+],
+"GNB": [
+"格勒诺布尔机场",
+"格勒诺布尔"
+],
+"GND": [
+"波因特萨林机场",
+"圣乔治"
+],
+"GNF": [
+"Gansner飞行场",
+null
+],
+"GNG": [
+"古丁机场",
+"古丁"
+],
+"GNI": [
+"绿岛机场",
+"绿岛"
+],
+"GNJ": [
+"占贾国际机场",
+null
+],
+"GNM": [
+"瓜南比瓜南比",
+"瓜南比"
+],
+"GNN": [
+"吉恩尼亚机场",
+"吉恩尼亚"
+],
+"GNR": [
+"罗卡将军城机场",
+"罗卡将军城"
+],
+"GNS": [
+"古农西托利机场",
+"古农西托利"
+],
+"GNT": [
+"格兰茨机场",
+"格兰茨"
+],
+"GNU": [
+"古德纽斯湾机场",
+"古德纽斯湾"
+],
+"GNV": [
+"盖恩斯维尔机场",
+"盖恩斯维尔"
+],
+"GNY": [
+"桑利乌法机场",
+"桑利乌法"
+],
+"GNZ": [
+"杭济",
+"杭济"
+],
+"GOA": [
+"热那亚克里斯托弗·哥伦布机场",
+"热那亚"
+],
+"GOB": [
+"戈巴机场",
+"戈巴"
+],
+"GOC": [
+"古拉机场",
+"古拉"
+],
+"GOE": [
+"戈纳里亚机场",
+"戈纳里亚"
+],
+"GOG": [
+"戈巴比斯机场",
+"戈巴比斯"
+],
+"GOH": [
+"努克机场",
+"努克"
+],
+"GOI": [
+"达博里姆机场",
+"果阿"
+],
+"GOJ": [
+"下诺夫哥罗德机场",
+"下诺夫哥罗德"
+],
+"GOK": [
+"加斯里机场",
+"加斯里"
+],
+"GOL": [
+"黄金海滩市立机场",
+null
+],
+"GOM": [
+"戈马机场",
+"戈马"
+],
+"GON": [
+"格罗顿机场",
+"格罗顿"
+],
+"GOO": [
+"古恩迪文迪机场",
+"古恩迪文迪"
+],
+"GOP": [
+"戈勒克布尔机场",
+"戈勒克布尔"
+],
+"GOQ": [
+"格尔木机场",
+"格尔木"
+],
+"GOR": [
+"戈雷机场",
+null
+],
+"GOS": [
+"戈斯福德机场",
+"戈斯福德"
+],
+"GOT": [
+"哥德堡机场",
+"哥德堡"
+],
+"GOU": [
+"加鲁阿机场",
+"加鲁阿"
+],
+"GOV": [
+"戈夫机场",
+"戈夫"
+],
+"GOX": [
+"莫帕机场",
+null
+],
+"GOY": [
+"加尔河机场",
+"阿姆帕拉"
+],
+"GOZ": [
+"上奥里亚霍维察机场",
+"上奥里亚霍维察"
+],
+"GPA": [
+"阿拉索斯机场",
+"帕特拉斯"
+],
+"GPB": [
+"瓜拉普阿瓦机场",
+"瓜拉普阿瓦"
+],
+"GPD": [
+"高登山机场",
+"高登山"
+],
+"GPI": [
+"瓜比机场",
+"瓜比"
+],
+"GPL": [
+"瓜皮尔斯机场",
+"瓜皮尔斯"
+],
+"GPN": [
+"加登波因特机场",
+"加登波因特"
+],
+"GPO": [
+"皮克将军城机场",
+"皮克将军城"
+],
+"GPS": [
+"西摩机场",
+"西摩"
+],
+"GPT": [
+"格尔夫波特国际机场",
+"格尔夫波特"
+],
+"GPZ": [
+"大急流城机场",
+"大急流城"
+],
+"GQQ": [
+"加利恩机场",
+"加利恩"
+],
+"GRB": [
+"格林湾国际机场",
+"格林湾"
+],
+"GRD": [
+"格林伍德机场",
+"格林伍德"
+],
+"GRF": [
+"刘易斯堡",
+"塔科马"
+],
+"GRG": [
+"加德兹机场",
+"加德兹"
+],
+"GRI": [
+"格兰德岛机场",
+"格兰德岛"
+],
+"GRJ": [
+"乔治机场",
+"乔治"
+],
+"GRK": [
+"胡德堡机场",
+"胡德堡"
+],
+"GRL": [
+"加拉萨机场",
+"加拉萨"
+],
+"GRM": [
+"大马雷机场",
+"大马雷"
+],
+"GRN": [
+"戈登机场",
+"戈登"
+],
+"GRO": [
+"布拉瓦海岸机场",
+"希罗纳"
+],
+"GRP": [
+"古鲁皮机场",
+"古鲁皮"
+],
+"GRQ": [
+"格罗宁根机场",
+"格罗宁根"
+],
+"GRR": [
+"福特国际机场",
+"大急流城"
+],
+"GRS": [
+"格罗塞托机场",
+"格罗塞托"
+],
+"GRU": [
+"圣保罗瓜鲁柳斯国际机场",
+"圣保罗"
+],
+"GRV": [
+"格罗兹尼机场",
+"格罗兹尼"
+],
+"GRW": [
+"格拉西奥萨机场",
+"格拉西奥萨岛"
+],
+"GRX": [
+"格拉纳达机场",
+"格拉纳达"
+],
+"GRY": [
+"格利姆塞岛机场",
+"格利姆塞岛"
+],
+"GRZ": [
+"格拉茨机场",
+"格拉茨"
+],
+"GSA": [
+"伦巴西亚机场",
+"伦巴西亚"
+],
+"GSB": [
+"戈尔兹伯勒机场",
+"戈尔兹伯勒"
+],
+"GSC": [
+"加斯科因章克申机场",
+"加斯科因章克申"
+],
+"GSE": [
+"哥德堡",
+"哥德堡"
+],
+"GSH": [
+"戈申机场",
+"戈申"
+],
+"GSI": [
+"瓜达尔卡纳尔岛机场",
+"瓜达尔卡纳尔岛"
+],
+"GSJ": [
+"圣何塞港机场",
+"圣何塞港"
+],
+"GSM": [
+"格什姆岛机场",
+"格什姆岛"
+],
+"GSN": [
+"芒特昆森机场",
+"芒特昆森"
+],
+"GSO": [
+"格林斯伯罗国际机场",
+"格林斯博罗"
+],
+"GSP": [
+"斯帕坦堡国际机场",
+"格林维尔"
+],
+"GSQ": [
+"夏克埃罗维纳特机场",
+"夏克埃罗维纳特"
+],
+"GSR": [
+"加尔多机场",
+"加尔多"
+],
+"GSS": [
+"萨比萨比机场",
+"萨比"
+],
+"GST": [
+"古斯塔夫斯机场",
+"古斯塔夫斯"
+],
+"GSV": [
+"加加林国际机场",
+null
+],
+"GTA": [
+"加图凯机场",
+"加图凯"
+],
+"GTC": [
+"绿龟岛机场",
+"绿龟岛"
+],
+"GTE": [
+"格鲁特岛机场",
+"格鲁特岛"
+],
+"GTF": [
+"大瀑布国际机场",
+"大瀑布城"
+],
+"GTG": [
+"格兰茨堡机场",
+"格兰茨堡"
+],
+"GTI": [
+"古廷顿机场",
+"古廷顿"
+],
+"GTN": [
+"格林坦纳机场",
+"库克山"
+],
+"GTO": [
+"哥伦打洛机场",
+"哥伦打洛"
+],
+"GTR": [
+"哥伦布机场",
+"哥伦布"
+],
+"GTS": [
+"格兰特维尔机场",
+"格兰特维尔"
+],
+"GTT": [
+"乔治敦机场",
+"乔治敦"
+],
+"GTZ": [
+"格鲁美地机场",
+"格鲁美地"
+],
+"GUA": [
+"拉奥罗拉国际机场",
+"危地马拉城"
+],
+"GUB": [
+"格雷罗内洛罗机场",
+"格雷罗内洛罗"
+],
+"GUC": [
+"甘尼森机场",
+"甘尼森"
+],
+"GUD": [
+"贡达姆机场",
+"贡达姆"
+],
+"GUF": [
+"格尔夫绍尔斯机场",
+"格尔夫绍尔斯"
+],
+"GUG": [
+"瓜里机场",
+"瓜里"
+],
+"GUH": [
+"冈尼达机场",
+"冈尼达"
+],
+"GUI": [
+"圭里亚机场",
+"圭里亚"
+],
+"GUJ": [
+"瓜拉廷格塔机场",
+"瓜拉廷格塔"
+],
+"GUL": [
+"古尔本机场",
+"古尔本"
+],
+"GUM": [
+"关岛国际机场",
+"阿加尼亚"
+],
+"GUO": [
+"居里埃尔",
+null
+],
+"GUP": [
+"盖洛普机场",
+"盖洛普"
+],
+"GUQ": [
+"瓜纳雷机场",
+"瓜纳雷"
+],
+"GUR": [
+"格尼机场",
+"阿洛陶"
+],
+"GUS": [
+"秘鲁机场",
+"秘鲁"
+],
+"GUT": [
+"英国皇家空军居特斯洛基地",
+null
+],
+"GUU": [
+"格伦达菲厄泽机场",
+"格伦达菲厄泽"
+],
+"GUV": [
+"穆古鲁机场",
+"穆古鲁"
+],
+"GUW": [
+"阿特劳机场",
+"阿特劳"
+],
+"GUX": [
+"古纳机场",
+"古纳"
+],
+"GUY": [
+"盖蒙机场",
+"盖蒙"
+],
+"GUZ": [
+"瓜拉派瑞机场",
+"瓜拉派瑞"
+],
+"GVA": [
+"日内瓦国际机场",
+"日内瓦"
+],
+"GVE": [
+"戈登斯维尔机场",
+"戈登斯维尔"
+],
+"GVI": [
+"格林里弗机场",
+"格林里弗"
+],
+"GVL": [
+"盖恩斯维尔机场",
+"盖恩斯维尔"
+],
+"GVN": [
+"索维斯卡亚格万机场",
+"索维斯卡亚格万"
+],
+"GVP": [
+"格林韦尔机场",
+"格林韦尔"
+],
+"GVR": [
+"瓦拉达里斯州长市机场",
+"瓦拉达里斯州长市"
+],
+"GVT": [
+"格林维尔机场",
+"格林维尔"
+],
+"GVW": [
+"理查兹-格鲍尔空军基地",
+null
+],
+"GWA": [
+"古亚机场",
+"古亚"
+],
+"GWD": [
+"瓜德尔机场",
+"瓜德尔"
+],
+"GWE": [
+"格威鲁机场",
+"格威鲁"
+],
+"GWL": [
+"瓜廖尔机场",
+"瓜廖尔"
+],
+"GWO": [
+"格林伍德机场",
+"格林伍德"
+],
+"GWS": [
+"格伦伍德斯普林斯机场",
+"格伦伍德斯普林斯"
+],
+"GWT": [
+"叙尔特岛机场",
+"韦斯特兰"
+],
+"GWW": [
+"加图空军基地",
+null
+],
+"GXF": [
+"塞云机场",
+"塞云"
+],
+"GXG": [
+"内加热机场",
+"内加热"
+],
+"GXH": [
+"甘南夏河机场",
+null
+],
+"GXQ": [
+"巴尔马塞达机场",
+"科伊艾克"
+],
+"GXX": [
+"亚果阿机场",
+"亚果阿"
+],
+"GXY": [
+"格里列机场",
+"格里列"
+],
+"GYA": [
+"瓜亚拉梅林",
+"瓜亚拉梅林"
+],
+"GYD": [
+"达尔·阿利耶夫国际机场",
+"巴库"
+],
+"GYE": [
+"瓜亚基尔机场",
+"瓜亚基尔"
+],
+"GYG": [
+"梅根机场",
+"梅根"
+],
+"GYI": [
+"吉塞尼机场",
+"吉塞尼"
+],
+"GYL": [
+"阿尔吉勒机场",
+"阿尔吉勒"
+],
+"GYM": [
+"瓜伊马斯机场",
+"瓜伊马斯"
+],
+"GYN": [
+"戈亚尼亚机场",
+"戈亚尼亚"
+],
+"GYO": [
+"塞努邦机场",
+null
+],
+"GYP": [
+"金皮机场",
+"金皮"
+],
+"GYR": [
+"古德耶尔机场",
+"古德耶尔"
+],
+"GYS": [
+"盘龙机场",
+"广元"
+],
+"GYU": [
+"六盘山机场",
+"固原"
+],
+"GYY": [
+"盖理机场",
+"加里"
+],
+"GZA": [
+"亚西尔·阿拉法特国际机场",
+null
+],
+"GZG": [
+"甘孜格萨尔机场",
+null
+],
+"GZI": [
+"加兹尼机场",
+"加兹尼"
+],
+"GZO": [
+"吉佐机场",
+"吉佐"
+],
+"GZP": [
+"加济帕夏机场",
+"加济帕夏"
+],
+"GZT": [
+"加齐安泰普国际机场",
+"加齐安泰普"
+],
+"GZW": [
+"加兹文机场",
+"加兹文"
+],
+"HAA": [
+"哈斯维克机场",
+"哈斯维克"
+],
+"HAB": [
+"哈密尔顿机场",
+"汉密尔顿"
+],
+"HAC": [
+"八丈岛机场",
+"八丈岛"
+],
+"HAD": [
+"哈尔姆斯塔德机场",
+"哈尔姆斯塔德"
+],
+"HAE": [
+"海州机场",
+null
+],
+"HAF": [
+"哈尔夫姆恩机场",
+"哈尔夫姆恩"
+],
+"HAH": [
+"莫罗尼国际机场",
+"莫罗尼"
+],
+"HAJ": [
+"汉诺威机场",
+"汉诺威"
+],
+"HAK": [
+"海口美兰国际机场",
+"海口"
+],
+"HAL": [
+"哈拉立机场",
+null
+],
+"HAM": [
+"汉堡国际机场",
+"汉堡"
+],
+"HAN": [
+"河内内排国际机场",
+"河内"
+],
+"HAO": [
+"汉密尔顿机场",
+"汉密尔顿"
+],
+"HAQ": [
+"哈霓玛阿都机场",
+"哈霓玛阿都"
+],
+"HAR": [
+"哈里斯堡城市",
+"哈里斯堡"
+],
+"HAS": [
+"哈伊勒市机场",
+"哈伊勒"
+],
+"HAU": [
+"海于格松机场",
+"海于格松"
+],
+"HAV": [
+"何塞马蒂国际机场",
+"哈瓦那"
+],
+"HAY": [
+"海考克机场",
+"海考克"
+],
+"HBA": [
+"霍巴特机场",
+"霍巴特"
+],
+"HBD": [
+"哈比机场",
+"哈比"
+],
+"HBE": [
+"阿尔阿比机场",
+"亚历山大"
+],
+"HBG": [
+"哈蒂斯堡机场",
+"哈蒂斯堡"
+],
+"HBQ": [
+"祁连机场",
+null
+],
+"HBR": [
+"霍巴特机场",
+"霍巴特"
+],
+"HBU": [
+"布尔干机场",
+"布尔干"
+],
+"HBX": [
+"胡布利机场",
+"胡布利"
+],
+"HCA": [
+"大斯普林斯机场",
+"大斯普林斯"
+],
+"HCJ": [
+"河池金城江机场",
+"河池"
+],
+"HCM": [
+"埃勒机场",
+"埃勒"
+],
+"HCN": [
+"恒春机场",
+"恒春"
+],
+"HCQ": [
+"霍尔斯克里克机场",
+"霍尔斯克里克"
+],
+"HCR": [
+"霍利克劳斯机场",
+"霍利克劳斯"
+],
+"HCW": [
+"奇罗机场",
+"奇罗"
+],
+"HCZ": [
+"郴州北湖机场",
+null
+],
+"HDD": [
+"海德拉巴机场",
+"海德拉巴"
+],
+"HDE": [
+"霍尔德里奇机场",
+"霍尔德里奇"
+],
+"HDF": [
+"黑林斯多夫机场",
+"黑林斯多夫"
+],
+"HDG": [
+"邯郸机场",
+"邯郸"
+],
+"HDH": [
+"瓦胡岛机场",
+"瓦胡岛"
+],
+"HDM": [
+"哈马丹机场",
+"哈马丹"
+],
+"HDN": [
+"海登机场",
+"海登"
+],
+"HDR": [
+"哈瓦达亚机场",
+"哈瓦达亚"
+],
+"HDS": [
+"胡德斯普瑞特机场",
+"胡德斯普瑞特"
+],
+"HDY": [
+"合艾机场",
+"合艾"
+],
+"HEA": [
+"赫拉特机场",
+"赫拉特"
+],
+"HEB": [
+"兴实达机场",
+"兴实达"
+],
+"HEE": [
+"海伦娜机场",
+"海伦娜"
+],
+"HEG": [
+"谢格南机场",
+"谢格南"
+],
+"HEH": [
+"海霍海霍",
+"海霍"
+],
+"HEK": [
+"黑河机场",
+"黑河"
+],
+"HEL": [
+"万塔机场",
+"赫尔辛基"
+],
+"HEM": [
+"赫尔辛基－马尔米机场",
+null
+],
+"HER": [
+"伊拉克里翁国际机场",
+"伊拉克里翁"
+],
+"HET": [
+"呼和浩特白塔国际机场",
+"呼和浩特"
+],
+"HEW": [
+"雅典Ellinikon国际机场",
+null
+],
+"HEX": [
+"赫雷拉国际机场",
+null
+],
+"HEZ": [
+"纳齐兹机场",
+"纳齐兹"
+],
+"HFA": [
+"海法机场",
+"海法"
+],
+"HFD": [
+"哈特福德机场",
+"哈特福德"
+],
+"HFE": [
+"合肥新桥国际机场",
+"合肥"
+],
+"HFF": [
+"霍夫曼机场",
+"霍夫曼"
+],
+"HFN": [
+"赫本机场",
+"赫本"
+],
+"HFS": [
+"哈格福什机场",
+"哈格福什"
+],
+"HFT": [
+"哈默菲斯特机场",
+"哈墨弗斯特"
+],
+"HGA": [
+"埃加勒国际机场",
+"哈尔格萨"
+],
+"HGD": [
+"休恩登机场",
+"休恩登"
+],
+"HGE": [
+"伊格罗特机场",
+"伊格罗特"
+],
+"HGH": [
+"杭州萧山国际机场",
+"杭州"
+],
+"HGI": [
+"黑格里机场",
+"黑格里"
+],
+"HGL": [
+"黑尔戈兰岛机场",
+"黑尔戈兰岛"
+],
+"HGN": [
+"夜丰颂机场",
+"夜丰颂"
+],
+"HGO": [
+"科霍戈机场",
+"科霍戈"
+],
+"HGR": [
+"黑格斯敦机场",
+"黑格斯敦"
+],
+"HGS": [
+"黑斯廷斯机场",
+"弗里敦"
+],
+"HGU": [
+"芒特哈根机场",
+"芒特哈根"
+],
+"HHE": [
+"八户机场",
+"八户"
+],
+"HHH": [
+"希尔顿黑德机场",
+"希尔顿黑德"
+],
+"HHI": [
+"瓦希阿瓦机场",
+"瓦希阿瓦"
+],
+"HHN": [
+"法兰克福哈恩机场",
+"哈恩"
+],
+"HHP": [
+"港澳客轮码头",
+null
+],
+"HHQ": [
+"华欣机场",
+"华欣"
+],
+"HHR": [
+"霍索恩机场",
+"霍索恩"
+],
+"HHZ": [
+"海库鲁机场",
+"海库鲁"
+],
+"HIA": [
+"淮安涟水机场",
+null
+],
+"HIB": [
+"希宾机场",
+"希宾"
+],
+"HID": [
+"霍恩岛机场",
+"霍恩岛"
+],
+"HIE": [
+"怀特菲尔德机场",
+"怀特菲尔德"
+],
+"HIF": [
+"奥格登机场",
+"奥格登"
+],
+"HIG": [
+"海布里机场",
+"海布里"
+],
+"HII": [
+"莱克哈瓦苏城机场",
+"莱克哈瓦苏城"
+],
+"HIJ": [
+"广岛机场",
+"广岛"
+],
+"HIK": [
+"珍珠港-希卡姆联合基地",
+null
+],
+"HIL": [
+"西拉夫机场",
+null
+],
+"HIN": [
+"晋州机场",
+"晋州"
+],
+"HIO": [
+"波特兰机场",
+"波特兰"
+],
+"HIP": [
+"黑丁里机场",
+"黑丁里"
+],
+"HIR": [
+"亨德森机场",
+"霍尼亚拉"
+],
+"HIW": [
+"广岛西机场",
+null
+],
+"HJB": [
+"和静巴音布鲁克机场",
+null
+],
+"HJJ": [
+"芷江机场",
+"怀化"
+],
+"HJR": [
+"克久拉霍机场",
+"克久拉霍"
+],
+"HJT": [
+"库热特机场",
+"库热特"
+],
+"HKA": [
+"布莱斯维尔机场",
+"布莱斯维尔"
+],
+"HKD": [
+"函馆机场",
+"函馆"
+],
+"HKG": [
+"香港国际机场",
+"香港"
+],
+"HKK": [
+"霍基蒂卡机场",
+"霍基蒂卡"
+],
+"HKN": [
+"霍斯金斯机场",
+"霍斯金斯"
+],
+"HKS": [
+"杰克逊机场",
+"杰克逊"
+],
+"HKT": [
+"普吉岛国际机场",
+"普吉岛"
+],
+"HKY": [
+"希科里机场",
+"希科里"
+],
+"HLA": [
+"兰塞利亚机场",
+"兰塞利亚"
+],
+"HLB": [
+"贝茨维尔机场",
+"贝茨维尔"
+],
+"HLC": [
+"希尔城机场",
+"希尔城"
+],
+"HLD": [
+"呼伦贝尔海拉尔机场",
+"海拉尔"
+],
+"HLE": [
+"詹姆斯敦机场",
+"詹姆斯敦"
+],
+"HLF": [
+"胡尔茨弗雷德机场",
+"胡尔茨弗雷德"
+],
+"HLG": [
+"惠灵机场",
+"惠灵"
+],
+"HLH": [
+"乌兰浩特机场",
+"乌兰浩特"
+],
+"HLI": [
+"霍利斯特机场",
+"霍利斯特"
+],
+"HLL": [
+"希尔塞德机场",
+"希尔塞德"
+],
+"HLN": [
+"海伦娜机场",
+"海伦娜"
+],
+"HLP": [
+"哈利姆·珀达纳库苏马国际机场",
+"雅加达"
+],
+"HLS": [
+"圣海伦斯机场",
+"圣海伦斯"
+],
+"HLT": [
+"哈密尔顿机场",
+"汉密尔顿"
+],
+"HLW": [
+"赫卢赫卢韦机场",
+"赫卢赫卢韦"
+],
+"HLZ": [
+"汉密尔顿机场",
+"汉密尔顿"
+],
+"HMA": [
+"汉特曼西斯克机场",
+"汉特曼西斯克"
+],
+"HMB": [
+"索哈杰省国际机场",
+"索哈杰省"
+],
+"HME": [
+"哈西迈萨乌德机场",
+"哈西迈萨乌德"
+],
+"HMG": [
+"赫曼斯堡机场",
+"赫曼斯堡"
+],
+"HMI": [
+"哈密机场",
+"哈密"
+],
+"HMJ": [
+"尼珥尼特斯基机场",
+"尼珥尼特斯基"
+],
+"HMN": [
+"阿拉莫戈多机场",
+"阿拉莫戈多"
+],
+"HMO": [
+"埃莫西约机场",
+"埃莫西约"
+],
+"HMR": [
+"哈马尔机场",
+"哈马尔"
+],
+"HMT": [
+"赫米特机场",
+"赫米特"
+],
+"HMV": [
+"赫马凡机场",
+"赫马凡"
+],
+"HMY": [
+"瑞山市机场",
+"瑞山市"
+],
+"HNA": [
+"花卷机场",
+"花卷"
+],
+"HNB": [
+"亨廷堡机场",
+"亨廷堡"
+],
+"HNC": [
+"哈特勒斯机场",
+"哈特勒斯"
+],
+"HND": [
+"东京羽田国际机场",
+"东京"
+],
+"HNG": [
+"延根机场",
+"延根"
+],
+"HNH": [
+"胡纳机场",
+"胡纳"
+],
+"HNI": [
+"黑文尼机场",
+"黑文尼"
+],
+"HNL": [
+"檀香山机场",
+"檀香山(火奴鲁鲁)"
+],
+"HNM": [
+"哈纳机场",
+"哈纳"
+],
+"HNN": [
+"霍尼纳比机场",
+"霍尼纳比"
+],
+"HNS": [
+"海恩斯机场",
+"海恩斯"
+],
+"HNY": [
+"衡阳机场",
+"衡阳"
+],
+"HOA": [
+"霍拉机场",
+"霍拉"
+],
+"HOB": [
+"霍布斯机场",
+"霍布斯"
+],
+"HOC": [
+"科马克机场",
+"科马克"
+],
+"HOD": [
+"荷台达国际机场",
+null
+],
+"HOE": [
+"会晒机场",
+null
+],
+"HOF": [
+"胡富夫",
+"胡富夫"
+],
+"HOG": [
+"奥尔金机场",
+"奥尔金"
+],
+"HOH": [
+"霍恩埃姆斯机场",
+"霍恩埃姆斯"
+],
+"HOI": [
+"豪岛机场",
+"豪岛"
+],
+"HOK": [
+"胡克克里克机场",
+"胡克克里克"
+],
+"HOM": [
+"荷马机场",
+"荷马"
+],
+"HOP": [
+"霍普金斯维尔机场",
+"霍普金斯维尔"
+],
+"HOQ": [
+"霍夫机场",
+"霍夫"
+],
+"HOR": [
+"奥尔塔机场",
+"奥尔塔"
+],
+"HOS": [
+"乔斯马拉尔机场",
+"乔斯马拉尔"
+],
+"HOT": [
+"温泉城",
+"温泉城"
+],
+"HOU": [
+"休斯敦城市",
+"休斯敦"
+],
+"HOV": [
+"奥尔斯塔-沃尔达霍夫登机场",
+"奥尔斯塔-沃尔达霍夫登"
+],
+"HOX": [
+"霍马林机场",
+"霍马林"
+],
+"HPA": [
+"哈派机场",
+"哈派"
+],
+"HPB": [
+"胡珀贝机场",
+"胡珀贝"
+],
+"HPG": [
+"神农架机场",
+"神农架"
+],
+"HPH": [
+"海防吉碑国际机场",
+"海防"
+],
+"HPN": [
+"韦斯特切斯特机场",
+"韦斯特切斯特"
+],
+"HPT": [
+"汉普顿机场",
+"汉普顿"
+],
+"HPY": [
+"贝敦机场",
+"贝敦"
+],
+"HQL": [
+"塔什库尔干红其拉甫机场",
+null
+],
+"HQM": [
+"鲍尔曼机场",
+"霍奎厄姆"
+],
+"HQQ": [
+"安阳红旗渠机场",
+null
+],
+"HRA": [
+"曼塞赫拉机场",
+"曼塞赫拉"
+],
+"HRB": [
+"哈尔滨太平国际机场",
+"哈尔滨"
+],
+"HRE": [
+"哈拉雷国际机场",
+"哈拉雷"
+],
+"HRG": [
+"古尔代盖国际机场",
+"赫嘎达"
+],
+"HRI": [
+"汉班托塔国际机场",
+"汉班托塔"
+],
+"HRK": [
+"哈尔科夫国际机场",
+"哈尔科夫"
+],
+"HRL": [
+"哈灵根机场",
+"哈灵根"
+],
+"HRM": [
+"哈西梅尔机场",
+"哈西梅尔"
+],
+"HRO": [
+"哈里森机场",
+"哈里森"
+],
+"HRT": [
+"乌兹河畔林顿皇家空军基地",
+null
+],
+"HRY": [
+"亨伯里机场",
+"亨伯里"
+],
+"HRZ": [
+"奥里宗蒂纳机场",
+"奥里宗蒂纳"
+],
+"HSA": [
+"哈兹拉特苏丹国际机场",
+null
+],
+"HSB": [
+"哈里斯堡机场",
+"哈里斯堡"
+],
+"HSC": [
+"韶关机场",
+"韶关"
+],
+"HSF": [
+"绥芬河东宁机场",
+null
+],
+"HSG": [
+"佐贺机场",
+"佐贺"
+],
+"HSH": [
+"拉斯韦加斯机场",
+"拉斯韦加斯"
+],
+"HSI": [
+"黑斯廷斯机场",
+"黑斯廷斯"
+],
+"HSJ": [
+"郑州上街机场",
+null
+],
+"HSK": [
+"韦斯卡",
+"韦斯卡"
+],
+"HSL": [
+"胡斯利亚机场",
+"胡斯利亚"
+],
+"HSM": [
+"霍舍姆机场",
+"霍舍姆"
+],
+"HSN": [
+"舟山机场",
+"舟山"
+],
+"HSP": [
+"温泉城机场",
+"温泉城"
+],
+"HSS": [
+"希萨尔机场",
+"希萨尔"
+],
+"HST": [
+"霍姆斯特德机场",
+"霍姆斯特德"
+],
+"HSV": [
+"亨茨维尔国际机场",
+"亨茨维尔"
+],
+"HSZ": [
+"新竹机场",
+"新竹"
+],
+"HTA": [
+"赤塔机场",
+"赤塔"
+],
+"HTG": [
+"哈坦加机场",
+"哈坦加"
+],
+"HTH": [
+"霍索恩机场",
+"霍索恩"
+],
+"HTI": [
+"大堡礁机场/哈密尔顿岛机场",
+"哈密尔顿岛"
+],
+"HTL": [
+"霍顿莱克机场",
+"霍顿莱克"
+],
+"HTM": [
+"哈特高机场",
+"哈特高"
+],
+"HTN": [
+"和田机场",
+"和田"
+],
+"HTO": [
+"东汉普顿机场",
+"东汉普顿"
+],
+"HTR": [
+"波照间机场",
+"波照间"
+],
+"HTS": [
+"亨廷顿机场",
+"亨廷顿"
+],
+"HTT": [
+"花土沟机场",
+"花土沟镇"
+],
+"HTU": [
+"霍普镇机场",
+"霍普镇"
+],
+"HTV": [
+"亨茨维尔机场",
+"亨茨维尔"
+],
+"HTW": [
+"切萨皮克机场",
+"切萨皮克"
+],
+"HTY": [
+"哈塔伊机场",
+"哈塔伊"
+],
+"HTZ": [
+"哈托考罗扎尔机场",
+"哈托考罗扎尔"
+],
+"HUB": [
+"亨伯特里弗机场",
+"亨伯特里弗"
+],
+"HUE": [
+"胡梅拉机场",
+"胡梅拉"
+],
+"HUF": [
+"特雷霍特地区机场",
+null
+],
+"HUG": [
+"韦韦特南戈机场",
+"韦韦特南戈"
+],
+"HUH": [
+"胡阿希内岛机场",
+"胡阿希内岛"
+],
+"HUI": [
+"顺化机场",
+"顺化"
+],
+"HUJ": [
+"雨果机场",
+"雨果"
+],
+"HUL": [
+"霍尔顿国际机场",
+"霍尔顿"
+],
+"HUM": [
+"霍马机场",
+"霍马"
+],
+"HUN": [
+"花莲机场",
+"花莲"
+],
+"HUO": [
+"霍林郭勒机场",
+"霍林郭勒"
+],
+"HUQ": [
+"洪恩机场",
+"洪恩"
+],
+"HUS": [
+"休斯机场",
+"休斯"
+],
+"HUT": [
+"哈钦森机场",
+"哈钦森"
+],
+"HUU": [
+"瓦努科机场",
+"瓦努科"
+],
+"HUV": [
+"胡迪克维瓦尔机场",
+"胡迪克维瓦尔"
+],
+"HUW": [
+"乌迈塔机场",
+"乌迈塔"
+],
+"HUX": [
+"瓦图尔科机场",
+"瓦图尔科"
+],
+"HUY": [
+"亨伯赛德郡机场",
+"亨伯赛德"
+],
+"HUZ": [
+"惠州机场",
+"惠州"
+],
+"HVA": [
+"阿纳拉拉瓦机场",
+"阿纳拉拉瓦"
+],
+"HVB": [
+"赫维贝机场",
+"赫维贝"
+],
+"HVD": [
+"科布多机场",
+"科布多"
+],
+"HVE": [
+"汉克斯维尔机场",
+"汉克斯维尔"
+],
+"HVG": [
+"霍宁斯沃格机场",
+"霍宁斯沃格"
+],
+"HVK": [
+"霍尔马维克机场",
+"霍尔马维克"
+],
+"HVN": [
+"纽黑文机场",
+"纽黑文"
+],
+"HVR": [
+"哈佛机场",
+"哈佛"
+],
+"HVS": [
+"哈茨维尔机场",
+"哈茨维尔"
+],
+"HWA": [
+"哈瓦班戈机场",
+"哈瓦班戈"
+],
+"HWD": [
+"海沃德机场",
+"海沃德"
+],
+"HWK": [
+"霍克机场",
+"霍克"
+],
+"HWN": [
+"万盖国家公园机场",
+"万盖国家公园"
+],
+"HWO": [
+"好莱坞机场",
+"好莱坞"
+],
+"HXD": [
+"德令哈机场",
+"德令哈机场"
+],
+"HXX": [
+"海伊机场",
+"海伊"
+],
+"HYA": [
+"西亚尼斯机场",
+"西亚尼斯"
+],
+"HYC": [
+"海威科姆机场",
+"海威科姆"
+],
+"HYD": [
+"拉吉夫·甘地国际机场",
+"海德拉巴"
+],
+"HYF": [
+"海菲尔兹机场",
+"海菲尔兹"
+],
+"HYG": [
+"海达堡水用机场",
+null
+],
+"HYN": [
+"台州路桥机场",
+"台州"
+],
+"HYR": [
+"海沃德机场",
+"海沃德"
+],
+"HYS": [
+"海斯机场",
+"海斯"
+],
+"HYV": [
+"许温凯机场",
+"许温凯"
+],
+"HZA": [
+"菏泽牡丹机场",
+null
+],
+"HZB": [
+"阿兹布鲁克机场",
+"阿兹布鲁克"
+],
+"HZG": [
+"汉中机场",
+"汉中"
+],
+"HZH": [
+"黎平机场",
+"黎平"
+],
+"HZK": [
+"胡萨维克机场",
+"胡萨维克"
+],
+"HZL": [
+"黑泽尔顿机场",
+"黑泽尔顿"
+],
+"HZP": [
+"地平线机场",
+null
+],
+"HZU": [
+"成都淮州机场",
+null
+],
+"IAA": [
+"伊加尔卡机场",
+"伊加尔卡"
+],
+"IAB": [
+"威奇托机场",
+"威奇托"
+],
+"IAD": [
+"华盛顿杜勒斯国际机场",
+"华盛顿"
+],
+"IAG": [
+"尼亚加拉瀑布机场",
+"尼加拉瀑布"
+],
+"IAH": [
+"休斯顿国际机场",
+"休斯敦"
+],
+"IAO": [
+"萨亚克机场",
+"锡亚高"
+],
+"IAQ": [
+"巴里根角机场",
+"巴里根角"
+],
+"IAR": [
+"雅罗斯拉夫尔机场",
+"雅罗斯拉夫尔"
+],
+"IAS": [
+"雅西国际机场",
+"雅西"
+],
+"IAX": [
+"米昂阿斯机场",
+null
+],
+"IBA": [
+"伊巴丹机场",
+null
+],
+"IBB": [
+"伊莎贝拉岛机场",
+"伊莎贝拉岛"
+],
+"IBE": [
+"伊瓦格机场",
+"伊瓦格"
+],
+"IBP": [
+"伊比利半岛机场",
+"伊比利半岛"
+],
+"IBR": [
+"茨城机场",
+"百里"
+],
+"IBZ": [
+"伊比沙岛机场",
+"伊比沙"
+],
+"ICC": [
+"科切岛机场",
+"科切岛"
+],
+"ICI": [
+"西西亚机场",
+"西西亚"
+],
+"ICK": [
+"新尼克里机场",
+"新尼克里"
+],
+"ICL": [
+"克拉林达机场",
+"克拉林达"
+],
+"ICN": [
+"仁川国际机场",
+"仁川"
+],
+"ICT": [
+"威奇托中陆机场",
+"威奇托"
+],
+"IDA": [
+"爱达荷福尔斯机场",
+"爱达荷福尔斯"
+],
+"IDB": [
+"伊德勒机场",
+"伊德勒"
+],
+"IDF": [
+"伊迪奥法机场",
+"伊迪奥法"
+],
+"IDG": [
+"艾达格罗夫机场",
+"艾达格罗夫"
+],
+"IDH": [
+"爱达荷县机场",
+"格兰吉维"
+],
+"IDI": [
+"印第安纳机场",
+"印第安纳"
+],
+"IDK": [
+"因杜尔卡纳机场",
+"因杜尔卡纳"
+],
+"IDN": [
+"因达根机场",
+"因达根"
+],
+"IDO": [
+"圣伊莎贝尔多莫罗机场",
+"圣伊莎贝尔多莫罗"
+],
+"IDP": [
+"独立城独立城",
+"独立城"
+],
+"IDR": [
+"印多尔机场",
+"印多尔"
+],
+"IDY": [
+"约岛机场",
+"约岛"
+],
+"IEG": [
+"绿山城机场",
+"绿山城"
+],
+"IEJ": [
+"伊江岛机场",
+"伊江岛"
+],
+"IEV": [
+"伊戈尔·西科尔斯基基辅国际机场",
+"基辅"
+],
+"IFA": [
+"艾奥瓦福尔斯机场",
+"艾奥瓦福尔斯"
+],
+"IFF": [
+"伊弗雷机场",
+"伊弗雷"
+],
+"IFH": [
+"赫萨机场",
+"赫萨"
+],
+"IFJ": [
+"伊萨菲尔德机场",
+"伊萨菲尔德"
+],
+"IFL": [
+"因尼斯费尔机场",
+"因尼斯费尔"
+],
+"IFN": [
+"伊斯法罕机场",
+"伊斯法罕"
+],
+"IFO": [
+"伊万诺-弗兰科夫斯克机场",
+"伊万诺-弗兰科夫斯克"
+],
+"IFP": [
+"布尔黑德城机场",
+"布尔黑德城"
+],
+"IFU": [
+"伊瑚鲁机场",
+"伊瑚鲁"
+],
+"IGA": [
+"伊纳瓜群岛机场",
+"马特维城"
+],
+"IGB": [
+"雅克巴西工程师镇机场",
+"雅克巴西工程师镇"
+],
+"IGD": [
+"伊迪尔机场",
+"伊迪尔"
+],
+"IGE": [
+"伊盖拉机场",
+"伊盖拉"
+],
+"IGG": [
+"伊久吉格机场",
+"伊久吉格"
+],
+"IGH": [
+"英厄姆机场",
+"英厄姆"
+],
+"IGM": [
+"金曼机场",
+"金曼"
+],
+"IGN": [
+"伊利甘机场",
+"伊利甘"
+],
+"IGO": [
+"奇格罗多机场",
+"奇格罗多"
+],
+"IGR": [
+"伊瓜苏机场",
+"伊瓜苏"
+],
+"IGS": [
+"曼欣格机场",
+null
+],
+"IGT": [
+"纳兹兰机场",
+"纳兹兰"
+],
+"IGU": [
+"福斯杜伊瓜苏机场",
+"福斯杜伊瓜苏"
+],
+"IHC": [
+"伊尼亚卡机场",
+"伊尼亚卡"
+],
+"IHO": [
+"伊胡西机场",
+"伊胡西"
+],
+"IHR": [
+"伊朗沙赫尔机场",
+"伊朗沙赫尔"
+],
+"IIA": [
+"伊尼什曼岛机场",
+"伊尼什曼岛"
+],
+"IIL": [
+"伊拉姆机场",
+"伊拉姆"
+],
+"IIS": [
+"尼桑岛机场",
+"尼桑岛"
+],
+"IJK": [
+"伊热夫斯克机场",
+"伊热夫斯克"
+],
+"IJU": [
+"伊茹伊机场",
+"伊茹伊"
+],
+"IJX": [
+"杰克逊维尔机场",
+"杰克逊维尔"
+],
+"IKA": [
+"德黑兰伊玛目·霍梅尼国际机场",
+"德黑兰"
+],
+"IKB": [
+"威尔克斯伯勒机场",
+"威尔克斯伯勒"
+],
+"IKI": [
+"艾凯机场",
+"艾凯"
+],
+"IKK": [
+"坎卡基机场",
+"坎卡基"
+],
+"IKL": [
+"伊凯拉机场",
+"伊凯拉"
+],
+"IKO": [
+"尼古尔斯基机场",
+"尼古尔斯基"
+],
+"IKP": [
+"英克曼机场",
+"英克曼"
+],
+"IKS": [
+"提克西机场",
+"提克西"
+],
+"IKT": [
+"伊尔库茨克国际机场",
+"伊尔库茨克"
+],
+"IKU": [
+"伊塞克湖国际机场",
+null
+],
+"ILD": [
+"阿尔瓜伊雷",
+"列伊达"
+],
+"ILF": [
+"伊尔福德机场",
+"伊尔福德"
+],
+"ILG": [
+"新堡机场",
+"威明顿市"
+],
+"ILK": [
+"伊拉卡机场",
+"伊拉卡"
+],
+"ILM": [
+"威尔明顿国际机场",
+"威明顿市"
+],
+"ILN": [
+"威明顿市机场",
+"威明顿市"
+],
+"ILO": [
+"伊洛伊洛国际机场",
+"伊洛伊洛"
+],
+"ILP": [
+"松树岛机场",
+"松树岛"
+],
+"ILQ": [
+"伊洛机场",
+"伊洛"
+],
+"ILR": [
+"劳埃德明斯特机场",
+"劳埃德明斯特"
+],
+"ILS": [
+"圣萨尔瓦多-伊洛潘戈",
+null
+],
+"ILU": [
+"基拉古尼机场",
+"基拉古尼"
+],
+"ILY": [
+"艾莱机场",
+"艾莱"
+],
+"ILZ": [
+"日利纳机场",
+"日利纳"
+],
+"IMD": [
+"伊蒙达机场",
+"伊蒙达"
+],
+"IMF": [
+"英帕尔机场",
+"因帕尔"
+],
+"IMI": [
+"伊奈机场",
+null
+],
+"IMK": [
+"希米科特机场",
+"希米科特"
+],
+"IML": [
+"因佩里亚机场",
+"因佩里亚"
+],
+"IMM": [
+"伊莫卡利机场",
+"伊莫卡利"
+],
+"IMN": [
+"伊曼内机场",
+"伊曼内"
+],
+"IMP": [
+"因佩拉特里斯机场",
+"因佩拉特里斯"
+],
+"IMT": [
+"艾恩芒廷机场",
+"艾恩芒廷"
+],
+"INB": [
+"印地潘登斯机场",
+"印地潘登斯"
+],
+"INC": [
+"银川河东国际机场",
+"银川"
+],
+"IND": [
+"印第安纳波利斯国际机场",
+"印第安纳波利斯"
+],
+"INF": [
+"因盖扎姆机场",
+"因盖扎姆"
+],
+"ING": [
+"阿根廷湖机场",
+null
+],
+"INI": [
+"康斯坦丁大机场",
+"尼什"
+],
+"INJ": [
+"英居内机场",
+"英居内"
+],
+"INK": [
+"温克机场",
+"温克"
+],
+"INL": [
+"瀑布国际机场",
+"国际瀑布城"
+],
+"INM": [
+"因纳明卡机场",
+"因纳明卡"
+],
+"INN": [
+"因斯布鲁克机场",
+"因斯布鲁克"
+],
+"INQ": [
+"伊尼希尔岛",
+"伊尼希尔岛"
+],
+"INS": [
+"克里奇空军基地",
+null
+],
+"INU": [
+"瑙鲁国际机场",
+"瑙鲁"
+],
+"INV": [
+"因弗尼斯机场",
+"因弗尼斯"
+],
+"INW": [
+"威斯洛机场",
+"威斯洛"
+],
+"INX": [
+"伊南瓦坦机场",
+"伊南瓦坦"
+],
+"INZ": [
+"艾因萨拉赫机场",
+"艾因萨拉赫"
+],
+"IOA": [
+"约阿尼纳机场",
+"约阿尼纳"
+],
+"IOB": [
+"因斯布鲁克火车总站",
+null
+],
+"IOM": [
+"英国属地曼岛机场",
+"英国属地曼岛"
+],
+"IOR": [
+"伊尼什莫尔岛机场",
+"伊尼什莫尔岛"
+],
+"IOS": [
+"伊列乌斯机场",
+"伊列乌斯"
+],
+"IOW": [
+"衣阿华城机场",
+"衣阿华城"
+],
+"IPA": [
+"伊坡塔机场",
+"伊坡塔"
+],
+"IPC": [
+"马塔维利机场",
+"复活节岛"
+],
+"IPE": [
+"伊皮尔机场",
+"伊皮尔"
+],
+"IPG": [
+"伊皮兰加机场",
+"圣安东尼奥-杜伊萨"
+],
+"IPH": [
+"怡保机场",
+"怡保"
+],
+"IPI": [
+"伊皮亚莱斯机场",
+"伊皮亚莱斯"
+],
+"IPL": [
+"因皮里尔县机场",
+"因皮里尔县"
+],
+"IPN": [
+"伊帕廷加机场",
+"伊帕廷加"
+],
+"IPT": [
+"威廉斯波特机场",
+"威廉斯波特"
+],
+"IPU": [
+"伊皮亚乌机场",
+"伊皮亚乌"
+],
+"IPZ": [
+"莱比锡哈雷机场",
+"莱比锡"
+],
+"IQA": [
+"艾尔阿萨德空军基地机场",
+"艾尔阿萨德"
+],
+"IQM": [
+"且末机场",
+"且末"
+],
+"IQN": [
+"庆阳机场",
+"庆阳"
+],
+"IQQ": [
+"伊基克国际机场",
+"伊基克"
+],
+"IQT": [
+"伊基托斯机场",
+"伊基托斯"
+],
+"IRC": [
+"瑟寇机场",
+"瑟寇"
+],
+"IRD": [
+"伊舒尔蒂机场",
+"伊舒尔蒂"
+],
+"IRG": [
+"洛克哈特河机场",
+"洛克哈特河"
+],
+"IRJ": [
+"拉里奥哈机场",
+"拉里奥哈"
+],
+"IRK": [
+"柯克斯维尔机场",
+"柯克斯维尔"
+],
+"IRM": [
+"伊格里姆机场",
+"伊格里姆"
+],
+"IRN": [
+"伊里奥纳机场",
+"伊里奥纳"
+],
+"IRP": [
+"伊西罗机场",
+"伊西罗"
+],
+"IRS": [
+"斯特吉斯机场",
+"斯特吉斯"
+],
+"IRZ": [
+"内格罗河畔圣伊沙贝尔机场",
+"内格罗河畔圣伊沙贝尔"
+],
+"ISA": [
+"芒特艾达机场",
+"芒特艾达"
+],
+"ISB": [
+"贝娜齐尔·布托国际机场",
+"伊斯兰堡"
+],
+"ISE": [
+"伊斯帕尔塔机场",
+"伊斯帕尔塔"
+],
+"ISG": [
+"石垣机场",
+"石垣"
+],
+"ISI": [
+"伊西斯福德机场",
+"伊西斯福德"
+],
+"ISJ": [
+"处女岛机场",
+"处女岛"
+],
+"ISK": [
+"纳西克机场",
+"纳西克"
+],
+"ISL": [
+"阿塔图尔克国际机场",
+null
+],
+"ISM": [
+"基西米机场",
+"奥兰多"
+],
+"ISO": [
+"金斯顿机场",
+null
+],
+"ISP": [
+"艾斯利普机场",
+"艾斯利普"
+],
+"ISQ": [
+"马尼斯蒂克机场",
+"马尼斯蒂克"
+],
+"ISR": [
+"萨莱诺站",
+null
+],
+"IST": [
+"伊斯坦布尔新国际机场",
+"伊斯坦布尔"
+],
+"ISU": [
+"苏莱曼尼亚机场",
+"苏莱曼尼亚"
+],
+"ISW": [
+"威斯康星拉皮兹机场",
+"威斯康星拉皮兹"
+],
+"ITB": [
+"伊泰图巴机场",
+"伊泰图巴"
+],
+"ITH": [
+"伊萨卡机场",
+"伊萨卡"
+],
+"ITM": [
+"大阪国际机场",
+"大阪"
+],
+"ITO": [
+"希洛国际机场",
+"希洛"
+],
+"ITP": [
+"伊塔佩鲁纳机场",
+"伊塔佩鲁纳"
+],
+"ITQ": [
+"伊塔奎尔机场",
+"伊塔奎尔"
+],
+"ITU": [
+"伊图鲁普机场",
+null
+],
+"IUE": [
+"纽埃国际机场",
+"阿洛菲"
+],
+"IVC": [
+"因弗卡吉尔机场",
+"因弗卡吉尔"
+],
+"IVD": [
+"努山塔拉国际机场",
+null
+],
+"IVG": [
+"伊万格勒机场",
+"伊万格勒"
+],
+"IVL": [
+"伊瓦罗机场",
+"伊瓦罗"
+],
+"IVR": [
+"因弗雷尔机场",
+"因弗雷尔"
+],
+"IVW": [
+"因弗尔威机场",
+"因弗尔威"
+],
+"IWA": [
+"伊万诺沃机场",
+"伊万诺沃"
+],
+"IWD": [
+"艾恩伍德机场",
+"艾恩伍德"
+],
+"IWJ": [
+"岩见机场",
+"岩见"
+],
+"IWK": [
+"岩国市机场",
+"岩国市"
+],
+"IWO": [
+"硫黄岛机场",
+"硫黄岛"
+],
+"IWS": [
+"休斯敦机场",
+"休斯敦"
+],
+"IXA": [
+"阿加尔塔拉机场",
+"阿加尔塔拉"
+],
+"IXB": [
+"巴格多格拉机场",
+"巴格多格拉"
+],
+"IXC": [
+"昌迪加尔机场",
+"昌迪加尔"
+],
+"IXD": [
+"安拉阿巴德机场",
+"阿拉哈巴德"
+],
+"IXE": [
+"芒格洛尔机场",
+"芒格洛尔"
+],
+"IXG": [
+"贝尔高姆机场",
+"贝尔高姆"
+],
+"IXH": [
+"凯拉沙哈尔机场",
+"凯拉沙哈尔"
+],
+"IXI": [
+"利拉巴里机场",
+"利拉巴里"
+],
+"IXJ": [
+"查谟机场",
+"查谟"
+],
+"IXK": [
+"克肖德机场",
+"克肖德"
+],
+"IXL": [
+"列城机场",
+"列城"
+],
+"IXM": [
+"马杜赖机场",
+"马杜赖"
+],
+"IXN": [
+"科瓦伊科瓦伊",
+"科瓦伊"
+],
+"IXP": [
+"伯坦果德机场",
+"伯坦果德"
+],
+"IXQ": [
+"卡马尔普尔机场",
+"卡马尔普尔"
+],
+"IXR": [
+"兰契机场",
+"兰契"
+],
+"IXS": [
+"锡尔杰尔机场",
+"锡尔杰尔"
+],
+"IXT": [
+"帕西加特机场",
+"帕西加特"
+],
+"IXU": [
+"奥兰加巴德机场",
+"奥兰加巴德"
+],
+"IXV": [
+"阿隆机场",
+"阿隆"
+],
+"IXW": [
+"贾姆谢德布尔机场",
+"贾姆谢德布尔"
+],
+"IXY": [
+"坎德拉机场",
+"坎德拉"
+],
+"IXZ": [
+"布莱尔港机场",
+"布莱尔港"
+],
+"IYK": [
+"因约肯机场",
+"因约肯"
+],
+"IZA": [
+"左纳马塔地方机场",
+null
+],
+"IZM": [
+"伊兹密尔（阿德南·曼德列斯）机场",
+"伊兹密尔"
+],
+"IZO": [
+"出云机场",
+"出云"
+],
+"IZT": [
+"伊斯特佩克机场",
+"伊斯特佩克"
+],
+"JAA": [
+"贾拉拉巴德机场",
+"贾拉拉巴德"
+],
+"JAB": [
+"贾比鲁机场",
+"贾比鲁"
+],
+"JAC": [
+"杰克逊霍尔",
+null
+],
+"JAD": [
+"江达科机场",
+"江达科"
+],
+"JAE": [
+"亚特兰大",
+"亚特兰大"
+],
+"JAF": [
+"贾夫纳机场",
+"贾夫纳"
+],
+"JAG": [
+"雅各布阿巴德机场",
+"雅各布阿巴德"
+],
+"JAH": [
+"欧巴涅-阿戈拉直升机机场",
+null
+],
+"JAI": [
+"斋浦尔机场",
+"斋浦尔"
+],
+"JAK": [
+"雅克梅勒机场",
+"雅克梅勒"
+],
+"JAL": [
+"贾拉帕机场",
+"贾拉帕"
+],
+"JAM": [
+"贝兹梅尔空军基地",
+null
+],
+"JAN": [
+"杰克逊-埃弗斯国际机场",
+"杰克逊"
+],
+"JAP": [
+"查卡里塔机场",
+"蓬塔雷纳斯"
+],
+"JAR": [
+"贾赫罗姆",
+"贾赫罗姆"
+],
+"JAS": [
+"贾斯珀机场",
+"贾斯珀"
+],
+"JAU": [
+"豪哈机场",
+"豪哈"
+],
+"JAV": [
+"伊卢利萨特机场",
+"伊卢利萨特"
+],
+"JAX": [
+"杰克逊维尔国际机场",
+"杰克逊维尔"
+],
+"JBB": [
+"任抹机场",
+"任抹"
+],
+"JBK": [
+"奇台江布拉克机场",
+null
+],
+"JBQ": [
+"圣多明各",
+"圣多明各"
+],
+"JBR": [
+"琼斯伯勒机场",
+"琼斯伯勒"
+],
+"JCB": [
+"若阿萨巴机场",
+"若阿萨巴"
+],
+"JCH": [
+"卡西江吉特直升机场",
+null
+],
+"JCI": [
+"奥拉西机场",
+"奥拉西"
+],
+"JCK": [
+"朱利亚河机场",
+"朱利亚河"
+],
+"JCM": [
+"雅格比纳机场",
+"雅格比纳"
+],
+"JCR": [
+"雅卡雷坎加机场",
+"雅卡雷坎加"
+],
+"JCT": [
+"章克申机场",
+"章克申"
+],
+"JCU": [
+"休达直升机场",
+null
+],
+"JDA": [
+"约翰迪机场",
+"约翰迪"
+],
+"JDE": [
+"建德千岛湖通用机场",
+null
+],
+"JDF": [
+"茹伊斯迪福拉机场",
+"茹伊斯迪福拉"
+],
+"JDG": [
+"静石飞行场",
+"静石"
+],
+"JDH": [
+"焦特布尔机场",
+"焦特布尔"
+],
+"JDN": [
+"约旦机场",
+"约旦"
+],
+"JDO": [
+"北茹阿泽鲁机场",
+"北茹阿泽鲁"
+],
+"JDP": [
+"巴黎-伊西莱穆利诺直升机场",
+null
+],
+"JDR": [
+"圣若昂德尔雷伊机场",
+"德尔雷伊"
+],
+"JDZ": [
+"景德镇机场",
+"景德镇"
+],
+"JED": [
+"阿卜杜勒-阿齐兹国王国际机场",
+"吉达"
+],
+"JEE": [
+"热雷米机场",
+"热雷米"
+],
+"JEF": [
+"杰弗逊城机场",
+"杰斐逊城"
+],
+"JEG": [
+"亚西亚特机场",
+"亚西亚特"
+],
+"JEJ": [
+"杰机场",
+"杰"
+],
+"JEQ": [
+"热基耶机场",
+"热基耶"
+],
+"JER": [
+"泽西机场",
+"泽西"
+],
+"JFK": [
+"纽约国际机场",
+"纽约"
+],
+"JFN": [
+"阿什塔比拉机场",
+"阿什塔比拉"
+],
+"JFR": [
+"帕缪特机场",
+"帕缪特"
+],
+"JGA": [
+"贾姆讷格尔机场",
+"贾姆讷格尔"
+],
+"JGB": [
+"杰格德尔布尔机场",
+"杰格德尔布尔"
+],
+"JGD": [
+"加格达奇机场",
+"加格达奇"
+],
+"JGN": [
+"嘉峪关机场",
+"嘉峪关"
+],
+"JGO": [
+"凯凯塔苏瓦克直升机场",
+null
+],
+"JGS": [
+"井冈山机场",
+"井冈山"
+],
+"JHB": [
+"士乃国际机场.",
+"新山"
+],
+"JHG": [
+"西双版纳嘎洒国际机场",
+"西双版纳"
+],
+"JHM": [
+"卡帕鲁阿机场",
+"卡帕鲁阿"
+],
+"JHS": [
+"西西缪特机场",
+"西西缪特"
+],
+"JHW": [
+"詹姆斯敦机场",
+"詹姆斯敦"
+],
+"JIA": [
+"朱伊纳机场",
+"朱伊纳"
+],
+"JIB": [
+"安布利国际机场",
+"吉布提"
+],
+"JIC": [
+"金川机场",
+"金川"
+],
+"JIJ": [
+"吉吉加机场",
+"吉吉加"
+],
+"JIK": [
+"伊卡里亚岛机场",
+"伊卡里亚岛"
+],
+"JIL": [
+"双吉机场",
+"吉林"
+],
+"JIM": [
+"吉马机场",
+null
+],
+"JIO": [
+"安大略直升机场",
+"安大略"
+],
+"JIP": [
+"希皮哈帕机场",
+"希皮哈帕"
+],
+"JIQ": [
+"武陵山机场",
+"黔江"
+],
+"JIR": [
+"吉里机场",
+"吉里"
+],
+"JIU": [
+"九江机场",
+"九江"
+],
+"JJG": [
+"雅瓜鲁纳机场",
+"雅瓜鲁纳"
+],
+"JJI": [
+"胡安惠机场",
+"胡安惠"
+],
+"JJM": [
+"梅鲁机场",
+"金纳"
+],
+"JJN": [
+"泉州晋江国际机场",
+"泉州"
+],
+"JJU": [
+"尤利安娜霍布机场",
+"尤利安娜霍布"
+],
+"JKG": [
+"延雪平机场",
+"延雪平"
+],
+"JKH": [
+"希俄斯机场",
+"希俄斯岛"
+],
+"JKL": [
+"卡利诺岛机场",
+"卡利诺岛"
+],
+"JKR": [
+"贾纳克布尔机场",
+"贾纳克布尔"
+],
+"JKV": [
+"杰克逊维尔机场",
+"杰克逊维尔"
+],
+"JLN": [
+"乔普林机场",
+"乔普林"
+],
+"JLR": [
+"贾巴尔普尔机场",
+"贾巴尔普尔"
+],
+"JLS": [
+"雅利斯机场",
+"雅利斯"
+],
+"JMB": [
+"贾姆巴机场",
+"贾姆巴"
+],
+"JMJ": [
+"澜沧机场",
+null
+],
+"JMK": [
+"米科诺斯机场",
+"米科诺斯"
+],
+"JMO": [
+"乔姆森机场",
+"乔姆森"
+],
+"JMS": [
+"詹姆斯敦机场",
+"詹姆斯敦"
+],
+"JMU": [
+"佳木斯东郊机场",
+"佳木斯"
+],
+"JNA": [
+"亚努阿里亚机场",
+"亚努阿里亚"
+],
+"JNB": [
+"奥利弗·雷金纳德·坦博国际机场",
+"约翰内斯堡"
+],
+"JNG": [
+"济宁曲阜机场",
+"济宁"
+],
+"JNH": [
+"嘉兴南湖机场",
+null
+],
+"JNI": [
+"胡宁机场",
+null
+],
+"JNN": [
+"纳诺塔利克直升机场",
+null
+],
+"JNS": [
+"纳萨克直升机场",
+null
+],
+"JNU": [
+"朱诺国际机场",
+"朱诺"
+],
+"JNX": [
+"纳克索斯机场",
+"纳克索斯"
+],
+"JNZ": [
+"锦州小岭子机场",
+"锦州"
+],
+"JOE": [
+"约恩苏机场",
+"约恩苏"
+],
+"JOG": [
+"日惹机场",
+"日惹"
+],
+"JOH": [
+"圣约翰港机场",
+"圣约翰港"
+],
+"JOI": [
+"若因维利机场",
+"若因维利"
+],
+"JOK": [
+"约舒卡奥拉机场",
+"约舒卡奥拉"
+],
+"JOL": [
+"霍洛机场",
+"霍洛"
+],
+"JOM": [
+"恩琼贝机场",
+"恩琼贝"
+],
+"JOP": [
+"约瑟夫斯塔尔机场",
+"约瑟夫斯塔尔"
+],
+"JOS": [
+"乔斯",
+null
+],
+"JOT": [
+"乔利埃特机场",
+"乔利埃特"
+],
+"JPA": [
+"若昂佩索阿机场",
+"若昂佩索阿"
+],
+"JPR": [
+"吉帕拉纳机场",
+"吉帕拉纳"
+],
+"JQA": [
+"夸苏特机场",
+"夸苏特"
+],
+"JQE": [
+"哈克机场",
+"哈克"
+],
+"JRB": [
+"曼哈顿下城直升机场",
+null
+],
+"JRF": [
+"卡波莱机场",
+"卡波莱"
+],
+"JRH": [
+"焦尔哈德机场",
+"焦尔哈德"
+],
+"JRJ": [
+"赣州瑞金机场",
+null
+],
+"JRO": [
+"乞力马扎罗机场",
+"乞力马扎罗山"
+],
+"JRS": [
+"阿塔洛特机场",
+null
+],
+"JSA": [
+"杰伊瑟尔梅尔机场",
+"杰伊瑟尔梅尔"
+],
+"JSH": [
+"锡蒂亚机场",
+"锡蒂亚"
+],
+"JSI": [
+"斯基亚索斯机场",
+"斯基亚索斯岛"
+],
+"JSJ": [
+"建三江机场",
+null
+],
+"JSK": [
+"圣克劳德机场",
+"圣克劳德"
+],
+"JSM": [
+"圣马丁约瑟机场",
+"圣马丁约瑟"
+],
+"JSR": [
+"杰索尔机场",
+"杰索尔"
+],
+"JST": [
+"约翰斯敦机场",
+"约翰斯敦"
+],
+"JSU": [
+"马你伊特索克机场",
+"马你伊特索克"
+],
+"JSY": [
+"锡罗斯机场",
+"锡罗斯"
+],
+"JTC": [
+"包鲁机场",
+"包鲁"
+],
+"JTI": [
+"雅塔伊机场",
+"雅塔伊"
+],
+"JTR": [
+"圣托里尼机场",
+"圣托里尼岛"
+],
+"JTY": [
+"阿斯提帕拉亚岛机场",
+"阿斯提帕拉亚岛"
+],
+"JUB": [
+"朱巴机场",
+"朱巴"
+],
+"JUH": [
+"九华山机场",
+"池州"
+],
+"JUI": [
+"于斯特机场",
+"于斯特"
+],
+"JUJ": [
+"胡胡伊机场",
+"胡胡伊"
+],
+"JUL": [
+"胡利亚卡机场",
+"胡利亚卡"
+],
+"JUM": [
+"久姆拉机场",
+"久姆拉"
+],
+"JUN": [
+"琼达机场",
+"琼达"
+],
+"JUO": [
+"胡拉多机场",
+"胡拉多"
+],
+"JUR": [
+"尤里恩贝机场",
+"尤里恩贝"
+],
+"JUT": [
+"胡蒂卡尔帕机场",
+"胡蒂卡尔帕"
+],
+"JUV": [
+"乌佩纳维克机场",
+"乌佩纳维克"
+],
+"JUZ": [
+"衢州机场",
+"衢州"
+],
+"JVA": [
+"安卡凡德拉机场",
+"安卡凡德拉"
+],
+"JVL": [
+"间斯维尔机场",
+"间斯维尔"
+],
+"JWA": [
+"吉瓦宁",
+"吉瓦宁"
+],
+"JWN": [
+"赞詹机场",
+"赞詹"
+],
+"JWO": [
+"中原飞行场",
+null
+],
+"JXA": [
+"鸡西兴凯湖机场.",
+"鸡西"
+],
+"JXN": [
+"杰克逊机场",
+"杰克逊"
+],
+"JYR": [
+"吉罗夫特机场",
+"吉罗夫特"
+],
+"JYV": [
+"于伐斯居拉机场",
+"于韦斯曲莱"
+],
+"JZH": [
+"九寨黄龙机场",
+"九寨沟"
+],
+"KAA": [
+"卡萨马机场",
+"卡萨马"
+],
+"KAB": [
+"卡里巴机场",
+"卡里巴"
+],
+"KAC": [
+"卡米什利机场",
+"卡米什利"
+],
+"KAD": [
+"卡杜纳机场",
+"卡杜纳"
+],
+"KAE": [
+"卡克水上航空基地",
+null
+],
+"KAG": [
+"江陵机场",
+"江陵"
+],
+"KAJ": [
+"卡亚尼机场",
+"卡亚尼"
+],
+"KAN": [
+"阿米努卡诺国际机场",
+"卡诺"
+],
+"KAO": [
+"库萨莫机场",
+"库萨莫"
+],
+"KAP": [
+"卡潘加机场",
+"卡潘加"
+],
+"KAQ": [
+"卡穆莱机场",
+"卡穆莱"
+],
+"KAU": [
+"考哈瓦机场",
+"考哈瓦"
+],
+"KAV": [
+"卡瓦那因机场",
+"卡瓦那因"
+],
+"KAW": [
+"高当机场",
+"高当"
+],
+"KAX": [
+"卡尔巴里机场",
+"卡尔巴里"
+],
+"KAY": [
+"瓦卡亚岛机场",
+"瓦卡亚岛"
+],
+"KAZ": [
+"卡乌机场",
+"卡乌"
+],
+"KBA": [
+"卡巴拉机场",
+"卡巴拉"
+],
+"KBC": [
+"伯奇克里克机场",
+"伯奇克里克"
+],
+"KBD": [
+"金波利当斯机场",
+"金波利当斯"
+],
+"KBI": [
+"克里比机场",
+"克里比"
+],
+"KBJ": [
+"金斯坎宁机场",
+"金斯坎宁"
+],
+"KBL": [
+"喀布尔国际机场",
+"喀布尔"
+],
+"KBM": [
+"卡布武姆机场",
+"卡布武姆"
+],
+"KBN": [
+"卡宾达机场",
+"卡宾达"
+],
+"KBO": [
+"卡巴洛机场",
+"卡巴洛"
+],
+"KBP": [
+"鲍里斯波尔国际机场",
+"基辅"
+],
+"KBQ": [
+"卡松古机场",
+"卡松古"
+],
+"KBR": [
+"哥打巴鲁机场",
+"哥打巴鲁"
+],
+"KBS": [
+"博城机场",
+"博城"
+],
+"KBU": [
+"哥打巴卢机场",
+"哥打巴卢"
+],
+"KBV": [
+"甲米机场",
+"甲米"
+],
+"KBX": [
+"坎巴亚机场",
+"坎巴亚"
+],
+"KBY": [
+"斯特里基湾机场",
+"斯特里基湾"
+],
+"KBZ": [
+"凯库拉机场",
+"凯库拉"
+],
+"KCA": [
+"库车机场",
+"库车"
+],
+"KCB": [
+"卡西卡西马机场",
+"卡西卡西马"
+],
+"KCD": [
+"卡穆尔机场",
+"卡穆尔"
+],
+"KCE": [
+"科林斯维尔机场",
+"科林斯维尔"
+],
+"KCF": [
+"塔尔机场",
+"卡丹瓦里"
+],
+"KCH": [
+"古晋机场",
+"古晋"
+],
+"KCJ": [
+"科马伊奥机场",
+"科马伊奥"
+],
+"KCK": [
+"基廉斯克机场",
+"基廉斯克"
+],
+"KCM": [
+"卡拉曼马士邦机场",
+"卡拉曼马士邦"
+],
+"KCO": [
+"科贾埃利机场",
+"科贾埃利"
+],
+"KCQ": [
+"奇格尼克",
+"奇格尼克"
+],
+"KCS": [
+"金斯克里克站机场",
+"金斯克里克站"
+],
+"KCT": [
+"肯克拉机场",
+"肯克拉"
+],
+"KCU": [
+"马辛迪机场",
+"马辛迪"
+],
+"KCZ": [
+"高知机场",
+"高知"
+],
+"KDA": [
+"科尔达机场",
+"科尔达"
+],
+"KDB": [
+"坎博尔达机场",
+"坎博尔达"
+],
+"KDC": [
+"康迪机场",
+"康迪"
+],
+"KDD": [
+"胡兹达尔机场",
+"胡兹达尔"
+],
+"KDE": [
+"科罗巴机场",
+"科罗巴"
+],
+"KDH": [
+"坎大哈机场",
+"坎大哈"
+],
+"KDI": [
+"沃尔特挽蒙金西迪机场",
+"肯达里"
+],
+"KDJ": [
+"恩乔莱机场",
+"恩乔莱"
+],
+"KDK": [
+"科迪亚克机场",
+"科迪亚克"
+],
+"KDL": [
+"凯尔德拉机场",
+"凯尔德拉"
+],
+"KDM": [
+"加特土机场",
+"加特土"
+],
+"KDN": [
+"恩代恩代机场",
+"恩代恩代"
+],
+"KDO": [
+"加途机场",
+"加途"
+],
+"KDP": [
+"坎代普机场",
+"坎代普"
+],
+"KDQ": [
+"坎贝拉托罗机场",
+"坎贝拉托罗"
+],
+"KDR": [
+"卡尔扎里机场",
+"卡尔扎里"
+],
+"KDT": [
+"甘烹盛县机场",
+"甘烹盛县"
+],
+"KDU": [
+"斯卡都机场",
+"斯卡都"
+],
+"KDV": [
+"坎达武机场",
+"坎达武"
+],
+"KDX": [
+"卡杜格利机场",
+"卡杜格利"
+],
+"KDY": [
+"汉德加机场",
+"汉德加"
+],
+"KEA": [
+"凯撒机场",
+"凯撒"
+],
+"KEB": [
+"英吉利湾村机场",
+"英吉利湾村"
+],
+"KEC": [
+"卡森加机场",
+"卡森加"
+],
+"KED": [
+"卡埃迪机场",
+"卡埃迪"
+],
+"KEF": [
+"凯夫拉维克国际机场",
+"雷克雅未克"
+],
+"KEG": [
+"克苏兰机场",
+"克苏兰"
+],
+"KEI": [
+"克皮机场",
+"克皮"
+],
+"KEJ": [
+"克麦罗沃机场",
+"克麦罗沃"
+],
+"KEM": [
+"托尔尼奥机场",
+"凯米托尼奥"
+],
+"KEO": [
+"奥迪内机场",
+"奥迪内"
+],
+"KEP": [
+"尼泊尔根杰机场",
+"尼泊尔根杰"
+],
+"KER": [
+"克尔曼机场",
+"克尔曼"
+],
+"KET": [
+"景东机场",
+"景东"
+],
+"KEV": [
+"库奥雷韦西机场",
+"库奥雷韦西"
+],
+"KEW": [
+"基瓦伊温机场",
+"基瓦伊温"
+],
+"KEX": [
+"卡拉贝阿机场",
+"卡拉贝阿"
+],
+"KEY": [
+"凯里乔机场",
+"凯里乔"
+],
+"KEZ": [
+"阿里·萨利姆空军基地",
+null
+],
+"KFA": [
+"基法机场",
+"基法"
+],
+"KFE": [
+"断云机场",
+"断云"
+],
+"KFG": [
+"卡尔库龙机场",
+"卡尔库龙"
+],
+"KFP": [
+"福尔斯帕斯机场",
+"福尔斯帕斯"
+],
+"KFS": [
+"卡斯塔莫努机场",
+"卡斯塔莫努"
+],
+"KFZ": [
+"库克斯国际机场",
+null
+],
+"KGA": [
+"卡南加机场",
+"卡南加"
+],
+"KGB": [
+"孔盖机场",
+"孔盖"
+],
+"KGC": [
+"金斯科特机场",
+"金斯科特"
+],
+"KGD": [
+"加里宁格勒机场",
+"柯尼斯堡"
+],
+"KGE": [
+"卡古机场",
+"卡古"
+],
+"KGF": [
+"卡拉干达机场",
+"卡拉干达州"
+],
+"KGG": [
+"凯杜古机场",
+"凯杜古"
+],
+"KGH": [
+"约恩盖机场",
+"约恩盖"
+],
+"KGI": [
+"卡尔古利机场",
+"卡尔古利"
+],
+"KGJ": [
+"卡龙加机场",
+"卡龙加"
+],
+"KGK": [
+"科利加内克机场",
+"科利加内克"
+],
+"KGL": [
+"基加利国际机场",
+"基加利"
+],
+"KGO": [
+"基洛沃格勒机场",
+"基洛沃格勒"
+],
+"KGP": [
+"科加雷姆机场",
+"科加雷姆"
+],
+"KGS": [
+"科斯机场",
+"科斯岛"
+],
+"KGT": [
+"甘孜康定机场",
+null
+],
+"KGU": [
+"建宁欧机场",
+"建宁欧"
+],
+"KGW": [
+"卡基机场",
+"卡基"
+],
+"KGX": [
+"格雷灵机场",
+"格雷灵"
+],
+"KGY": [
+"金格罗伊机场",
+"金格罗伊"
+],
+"KHC": [
+"刻赤机场",
+"刻赤"
+],
+"KHD": [
+"霍拉马巴德机场",
+"霍拉马巴德"
+],
+"KHE": [
+"赫尔松机场",
+"赫尔松"
+],
+"KHG": [
+"喀什机场",
+"喀什"
+],
+"KHH": [
+"高雄国际机场",
+"高雄"
+],
+"KHI": [
+"真纳国际机场",
+"卡拉奇"
+],
+"KHJ": [
+"卡哈约基机场",
+"卡哈约基"
+],
+"KHK": [
+"哈尔克机场",
+"哈尔克岛"
+],
+"KHM": [
+"海姆提斯机场",
+"海姆提斯"
+],
+"KHN": [
+"南昌昌北国际机场",
+"南昌"
+],
+"KHR": [
+"哈拉和林机场",
+"哈拉和林"
+],
+"KHS": [
+"海塞卜机场",
+"海塞卜"
+],
+"KHT": [
+"霍斯特机场",
+"霍斯特"
+],
+"KHV": [
+"哈巴罗夫斯克机场",
+"哈巴罗夫斯克(伯力)"
+],
+"KHW": [
+"哈瓦伊里弗莱基",
+"哈瓦伊里弗莱基"
+],
+"KHX": [
+"奇集集机场",
+"奇集集"
+],
+"KHY": [
+"霍伊机场",
+"霍伊"
+],
+"KHZ": [
+"卡耶西机场",
+"卡耶西"
+],
+"KIC": [
+"金城机场",
+"金城"
+],
+"KID": [
+"克里斯蒂安斯塔德机场",
+"克里斯蒂安斯塔德"
+],
+"KIE": [
+"基耶塔机场",
+"基耶塔"
+],
+"KIF": [
+"金菲舍湖机场",
+"金菲舍湖"
+],
+"KIH": [
+"基什机场",
+"基什岛"
+],
+"KIJ": [
+"新泻机场",
+"新泻"
+],
+"KIK": [
+"基尔库克机场",
+"基尔库克"
+],
+"KIM": [
+"金伯利机场",
+"金伯利"
+],
+"KIN": [
+"诺曼曼利机场",
+"金斯敦"
+],
+"KIO": [
+"基利岛机场",
+"基利岛"
+],
+"KIP": [
+"威奇托福尔斯机场",
+"威奇托福尔斯"
+],
+"KIQ": [
+"基拉机场",
+"基拉"
+],
+"KIR": [
+"凯里机场",
+null
+],
+"KIS": [
+"基苏木机场",
+"基苏木"
+],
+"KIT": [
+"基西拉机场",
+"基西拉"
+],
+"KIU": [
+"基温加机场",
+"基温加"
+],
+"KIW": [
+"基特韦机场",
+"基特韦"
+],
+"KIX": [
+"关西国际机场",
+"大阪"
+],
+"KIY": [
+"基卢瓦机场",
+"基卢瓦"
+],
+"KJA": [
+"克拉斯诺亚尔斯克机场",
+"克拉斯诺亚尔斯克"
+],
+"KJH": [
+"凯里黄平机场",
+"黄平"
+],
+"KJI": [
+"喀纳斯机场",
+"布尔津"
+],
+"KJK": [
+"韦弗尔海姆机场",
+"克特雷特"
+],
+"KJP": [
+"克拉马机场",
+"克拉马"
+],
+"KJR": [
+"卡尔斯鲁厄火车总站",
+null
+],
+"KJT": [
+"戈达查帝国际机场",
+null
+],
+"KJX": [
+"布朗皮迪机场",
+null
+],
+"KKA": [
+"科尤克机场",
+"科尤克"
+],
+"KKC": [
+"孔敬机场",
+"孔敬"
+],
+"KKD": [
+"科科达机场",
+"科科达"
+],
+"KKE": [
+"克里克里机场",
+"克里克里"
+],
+"KKG": [
+"科纳瓦鲁克机场",
+"科纳瓦鲁克"
+],
+"KKH": [
+"孔基加纳克机场",
+"孔基加纳克"
+],
+"KKI": [
+"阿基亚查克机场",
+"阿基亚查克"
+],
+"KKJ": [
+"北九州机场",
+"北九州"
+],
+"KKM": [
+"华富里机场",
+"华富里"
+],
+"KKN": [
+"希尔克内斯机场",
+"希尔克内斯"
+],
+"KKO": [
+"凯库赫机场",
+"凯库赫"
+],
+"KKP": [
+"库尔巴拉机场",
+"库尔巴拉"
+],
+"KKQ": [
+"克拉斯诺谢利库普",
+"克拉斯诺谢利库普"
+],
+"KKR": [
+"考库拉机场",
+"考库拉"
+],
+"KKW": [
+"基奎特机场",
+"基奎特"
+],
+"KKX": [
+"喜界岛机场",
+"喜界岛"
+],
+"KKY": [
+"基尔肯尼机场",
+"基尔肯尼"
+],
+"KKZ": [
+"戈公机场",
+"戈公"
+],
+"KLB": [
+"卡拉博机场",
+"卡拉博"
+],
+"KLC": [
+"考拉克机场",
+"考拉克"
+],
+"KLD": [
+"特维尔机场",
+"特维尔"
+],
+"KLE": [
+"卡埃莱机场",
+"卡埃莱"
+],
+"KLF": [
+"卡卢加机场",
+"卡卢加"
+],
+"KLG": [
+"卡尔斯卡格机场",
+"卡尔斯卡格"
+],
+"KLH": [
+"戈尔哈布尔机场",
+"戈尔哈布尔"
+],
+"KLI": [
+"哥打哥里机场",
+"哥打哥里"
+],
+"KLK": [
+"卡洛克尔机场",
+"卡洛克尔"
+],
+"KLM": [
+"卡拉莱赫机场",
+"卡拉莱赫"
+],
+"KLN": [
+"拉森贝机场",
+"拉森贝"
+],
+"KLO": [
+"卡利博国际机场",
+"卡利博"
+],
+"KLR": [
+"卡尔马机场",
+"卡尔马"
+],
+"KLS": [
+"凯尔索机场",
+"凯尔索"
+],
+"KLU": [
+"克拉根福机场",
+"克拉根福"
+],
+"KLV": [
+"卡罗维发利机场",
+"卡罗维发利"
+],
+"KLW": [
+"克拉沃克机场",
+"克拉沃克"
+],
+"KLX": [
+"卡拉马塔机场",
+"卡拉马塔"
+],
+"KLY": [
+"卡利马机场",
+"卡利马"
+],
+"KLZ": [
+"克莱因泽机场",
+"克莱因泽"
+],
+"KMA": [
+"凯里马机场",
+"凯里马"
+],
+"KMC": [
+"哈立德国王军事城机场",
+"哈立德国王军事城"
+],
+"KME": [
+"卡门贝机场",
+"卡门贝"
+],
+"KMF": [
+"卡米纳机场",
+"卡米那"
+],
+"KMG": [
+"昆明长水国际机场",
+"昆明"
+],
+"KMH": [
+"库鲁曼机场",
+"库鲁曼"
+],
+"KMI": [
+"宫崎机场",
+"宫崎"
+],
+"KMJ": [
+"熊本机场",
+"熊本"
+],
+"KMK": [
+"马卡巴纳机场",
+"马卡巴纳"
+],
+"KML": [
+"卡米勒罗伊机场",
+"卡米勒罗伊"
+],
+"KMN": [
+"卡米那机场",
+"卡米那"
+],
+"KMO": [
+"马诺科塔克机场",
+"马诺科塔克"
+],
+"KMP": [
+"基特曼斯胡普机场",
+"基特曼斯胡普"
+],
+"KMQ": [
+"小松机场",
+"小松"
+],
+"KMR": [
+"卡里穆伊机场",
+"卡里穆伊"
+],
+"KMS": [
+"库马西机场",
+"库马西"
+],
+"KMU": [
+"基斯马尤机场",
+"基斯马尤"
+],
+"KMV": [
+"吉灵庙机场",
+"吉灵庙"
+],
+"KMW": [
+"科斯特罗马机场",
+"科斯特罗马"
+],
+"KMX": [
+"海米斯穆谢特机场",
+"海米斯穆谢特"
+],
+"KMZ": [
+"卡奥马机场",
+"卡奥马"
+],
+"KNA": [
+"比尼亚德尔马机场",
+"比尼亚德尔马"
+],
+"KNB": [
+"卡纳布机场",
+"卡纳布"
+],
+"KND": [
+"金杜机场",
+"金杜"
+],
+"KNE": [
+"金井机场",
+"金井"
+],
+"KNF": [
+"金斯林机场",
+"金斯林"
+],
+"KNG": [
+"凯马纳机场",
+"凯马纳"
+],
+"KNH": [
+"金门机场",
+"金门"
+],
+"KNI": [
+"卡坦宁机场",
+"卡坦宁"
+],
+"KNJ": [
+"金丹巴机场",
+"金丹巴"
+],
+"KNK": [
+"卡克霍纳克机场",
+"卡克霍纳克"
+],
+"KNM": [
+"卡尼亚马机场",
+"卡尼亚马"
+],
+"KNN": [
+"康康机场",
+"康康"
+],
+"KNO": [
+"韦斯特佩勒",
+"克诺克海斯特"
+],
+"KNP": [
+"卡潘达机场",
+"卡潘达"
+],
+"KNQ": [
+"科内机场",
+"科内"
+],
+"KNR": [
+"坎甘机场",
+"坎甘"
+],
+"KNS": [
+"金岛机场",
+"金岛"
+],
+"KNT": [
+"肯尼特机场",
+"肯尼特"
+],
+"KNU": [
+"坎普尔机场",
+"坎浦尔"
+],
+"KNW": [
+"新斯图亚胡克机场",
+"新斯图亚胡克"
+],
+"KNX": [
+"库奴纳拉机场",
+"库奴纳拉"
+],
+"KNZ": [
+"凯涅巴机场",
+"凯涅巴"
+],
+"KOA": [
+"科纳国际机场",
+null
+],
+"KOC": [
+"库马克机场",
+"库马克"
+],
+"KOE": [
+"埃尔塔里机场",
+"古邦"
+],
+"KOG": [
+"孔埠机场",
+null
+],
+"KOH": [
+"库勒塔机场",
+"库勒塔"
+],
+"KOI": [
+"柯克沃尔机场",
+"柯克沃尔"
+],
+"KOJ": [
+"鹿儿岛机场",
+"鹿儿岛"
+],
+"KOK": [
+"科科拉机场",
+"科科拉"
+],
+"KOM": [
+"克莫机场",
+"克莫"
+],
+"KOO": [
+"孔戈洛机场",
+"孔戈洛"
+],
+"KOP": [
+"那空帕侬机场",
+"那空帕侬"
+],
+"KOQ": [
+"科腾机场",
+"科腾"
+],
+"KOR": [
+"科科拉机场",
+"科科拉"
+],
+"KOS": [
+"西哈努克城机场",
+"西哈努克"
+],
+"KOU": [
+"库拉穆图机场",
+"库拉穆图"
+],
+"KOV": [
+"科克舍套机场",
+"科克舍套"
+],
+"KOW": [
+"赣州黄金国际机场",
+"赣州"
+],
+"KOZ": [
+"奥兹恩基机场",
+"奥兹恩基"
+],
+"KPA": [
+"科皮阿格机场",
+"科皮阿格"
+],
+"KPC": [
+"克拉伦斯港机场",
+"克拉伦斯港"
+],
+"KPE": [
+"雅普塞机场",
+"雅普塞"
+],
+"KPF": [
+"孔杜波尔机场",
+"孔杜波尔"
+],
+"KPI": [
+"加帛机场",
+"加帛"
+],
+"KPM": [
+"克姆皮安机场",
+"克姆皮安"
+],
+"KPN": [
+"基普努克机场",
+"基普努克"
+],
+"KPO": [
+"普项机场",
+"普项"
+],
+"KPP": [
+"卡尔波沃机场",
+"卡尔波沃"
+],
+"KPS": [
+"肯普西机场",
+"肯普西"
+],
+"KPV": [
+"佩里维尔机场",
+"佩里维尔"
+],
+"KPW": [
+"凯佩尔韦耶姆",
+"凯佩尔韦耶姆"
+],
+"KQA": [
+"阿库坦机场",
+"阿库坦"
+],
+"KQL": [
+"科尔机场",
+"科尔"
+],
+"KQR": [
+"卡拉拉机场",
+"昆士兰"
+],
+"KQT": [
+"库尔干邱别机场",
+"库尔干邱别"
+],
+"KRA": [
+"克兰机场",
+"克兰"
+],
+"KRB": [
+"卡拉姆巴机场",
+"卡拉姆巴"
+],
+"KRC": [
+"葛林芝机场",
+"葛林芝"
+],
+"KRE": [
+"基隆多机场",
+"基隆多"
+],
+"KRF": [
+"克拉姆福什机场",
+"克拉姆福什"
+],
+"KRG": [
+"卡拉萨拜机场",
+"卡拉萨拜"
+],
+"KRI": [
+"基科里机场",
+"基科里"
+],
+"KRJ": [
+"卡拉瓦伊机场",
+"卡拉瓦伊"
+],
+"KRK": [
+"克拉科夫机场",
+"克拉科夫"
+],
+"KRL": [
+"库尔勒机场",
+"库尔勒"
+],
+"KRM": [
+"卡拉纳姆波机场",
+"卡拉纳姆波"
+],
+"KRN": [
+"基律纳机场",
+"基律纳"
+],
+"KRO": [
+"库尔干机场",
+"库尔干"
+],
+"KRP": [
+"卡鲁普机场",
+"卡鲁普"
+],
+"KRQ": [
+"斯拉夫扬斯克机场",
+"斯拉夫扬斯克"
+],
+"KRR": [
+"克拉斯诺达尔机场",
+"克拉斯诺达尔"
+],
+"KRS": [
+"克里斯蒂安桑机场",
+"克里斯蒂安桑"
+],
+"KRT": [
+"喀土穆机场",
+"喀土穆"
+],
+"KRU": [
+"克拉姆机场",
+"克拉姆"
+],
+"KRW": [
+"土库曼巴希机场",
+"土库曼巴希"
+],
+"KRX": [
+"卡尔卡尔机场",
+"卡尔卡尔"
+],
+"KRY": [
+"克拉玛依机场",
+"克拉玛依"
+],
+"KRZ": [
+"基里机场",
+"基里"
+],
+"KSA": [
+"科斯雷机场",
+"科斯雷"
+],
+"KSB": [
+"卡萨诺姆贝机场",
+"卡萨诺姆贝"
+],
+"KSC": [
+"科希策国际机场",
+"科希策"
+],
+"KSD": [
+"卡尔斯塔德机场",
+"卡尔斯塔德"
+],
+"KSE": [
+"卡塞塞机场",
+"卡塞塞"
+],
+"KSF": [
+"卡塞尔机场",
+"卡塞尔"
+],
+"KSH": [
+"科曼莎机场",
+"科曼莎"
+],
+"KSI": [
+"基西杜古机场",
+"基西杜古"
+],
+"KSJ": [
+"卡索斯岛机场",
+"卡索斯岛"
+],
+"KSK": [
+"卡尔斯库加机场",
+"卡尔斯库加"
+],
+"KSL": [
+"卡萨拉机场",
+"卡萨拉"
+],
+"KSM": [
+"圣玛丽斯机场",
+"圣玛丽斯"
+],
+"KSN": [
+"库斯塔奈机场",
+"库斯塔奈"
+],
+"KSO": [
+"卡斯托里亚机场",
+"卡斯托里亚"
+],
+"KSP": [
+"科希佩机场",
+"科希佩"
+],
+"KSQ": [
+"卡尔希机场",
+"卡尔希"
+],
+"KSR": [
+"桑迪里弗机场",
+"桑迪里弗"
+],
+"KSS": [
+"锡卡索机场",
+"锡卡索"
+],
+"KST": [
+"拉巴克机场",
+null
+],
+"KSU": [
+"科维恩伯格特机场",
+"科维恩伯格特"
+],
+"KSV": [
+"斯普林韦尔机场",
+"斯普林韦尔"
+],
+"KSW": [
+"基亚特希姆纳机场",
+"基亚特希姆纳"
+],
+"KSX": [
+"雅苏鲁机场",
+"雅苏鲁"
+],
+"KSY": [
+"卡尔斯机场",
+"卡尔斯"
+],
+"KSZ": [
+"科特拉斯机场",
+"科特拉斯"
+],
+"KTA": [
+"卡拉萨机场",
+"卡拉萨"
+],
+"KTD": [
+"北大东机场",
+"北大东"
+],
+"KTE": [
+"居茶机场",
+"居茶"
+],
+"KTF": [
+"塔卡卡机场",
+"塔卡卡"
+],
+"KTG": [
+"吉打邦机场",
+"吉打邦"
+],
+"KTI": [
+"桔井机场",
+"桔井"
+],
+"KTL": [
+"基塔莱机场",
+"基塔莱"
+],
+"KTM": [
+"特里布凡国际机场",
+"加德满都"
+],
+"KTN": [
+"凯奇坎国际机场",
+"凯奇坎"
+],
+"KTP": [
+"金斯敦",
+"金斯敦"
+],
+"KTQ": [
+"基泰机场",
+"基泰"
+],
+"KTR": [
+"凯瑟琳机场",
+"凯瑟琳"
+],
+"KTS": [
+"布瑞维格米申机场",
+"布瑞维格米申"
+],
+"KTT": [
+"基蒂拉机场",
+"基蒂拉"
+],
+"KTU": [
+"科塔机场",
+"科塔"
+],
+"KTV": [
+"卡马拉塔机场",
+"卡马拉塔"
+],
+"KTW": [
+"卡托维兹机场",
+"卡托维兹"
+],
+"KTY": [
+"卡图库伦德机场",
+"卡图库伦德"
+],
+"KUA": [
+"关丹县机场",
+"关丹县"
+],
+"KUB": [
+"安杜京起降场",
+null
+],
+"KUC": [
+"库里亚机场",
+"库里亚"
+],
+"KUD": [
+"古达机场",
+"古达"
+],
+"KUE": [
+"卡昆都机场",
+"卡昆都"
+],
+"KUF": [
+"萨马拉国际机场",
+"萨马拉"
+],
+"KUG": [
+"库宾岛机场",
+"库宾岛"
+],
+"KUH": [
+"钏路机场",
+"钏路"
+],
+"KUL": [
+"吉隆坡国际机场",
+"吉隆坡"
+],
+"KUM": [
+"屋久岛机场",
+"屋久岛"
+],
+"KUN": [
+"考纳斯机场",
+"考纳斯"
+],
+"KUO": [
+"库奥皮奥机场",
+"库奥皮奥"
+],
+"KUQ": [
+"库里机场",
+"库里"
+],
+"KUS": [
+"库鹿苏科机场",
+"库鹿苏科"
+],
+"KUT": [
+"库塔伊西机场",
+"库塔伊西"
+],
+"KUU": [
+"库卢机场",
+"库卢"
+],
+"KUV": [
+"群山机场",
+"群山"
+],
+"KUX": [
+"库约尔机场",
+"库约尔"
+],
+"KVA": [
+"卡瓦拉机场",
+"卡瓦拉"
+],
+"KVB": [
+"舍伍德机场",
+"舍伍德"
+],
+"KVC": [
+"金科夫机场",
+"金科夫"
+],
+"KVG": [
+"卡维恩机场",
+"卡维恩"
+],
+"KVK": [
+"基洛夫斯克机场",
+"基洛夫斯克"
+],
+"KVL": [
+"基瓦利纳机场",
+"基瓦利纳"
+],
+"KVM": [
+"马科伏机场",
+"马科伏"
+],
+"KVX": [
+"基洛夫机场",
+"基洛夫"
+],
+"KWA": [
+"夸贾林机场",
+"夸贾林环礁"
+],
+"KWB": [
+"卡里摩爪哇机场",
+"卡里摩爪哇"
+],
+"KWE": [
+"贵阳龙洞堡国际机场",
+"贵阳"
+],
+"KWG": [
+"克里沃罗格机场",
+"克里沃罗格"
+],
+"KWH": [
+"哈汉机场",
+"哈汉"
+],
+"KWI": [
+"科威特国际机场",
+"科威特"
+],
+"KWJ": [
+"光州机场",
+"光州"
+],
+"KWK": [
+"奎吉林戈克机场",
+"奎吉林戈克"
+],
+"KWL": [
+"桂林两江国际机场",
+"桂林"
+],
+"KWM": [
+"科瓦尼阿马机场",
+"科瓦尼阿马"
+],
+"KWN": [
+"昆哈加克机场",
+"昆哈加克"
+],
+"KWO": [
+"卡维奥岛",
+"卡维奥岛"
+],
+"KWS": [
+"孔望山机场",
+"孔望山"
+],
+"KWT": [
+"奎斯卢克机场",
+"奎斯卢克"
+],
+"KWY": [
+"基瓦律机场",
+"基瓦律"
+],
+"KWZ": [
+"科尔韦齐机场",
+"科尔韦齐市"
+],
+"KXD": [
+"孔金斯科耶机场",
+"孔金斯科耶"
+],
+"KXE": [
+"克莱克斯多普机场",
+"克莱克斯多普"
+],
+"KXF": [
+"科罗岛机场",
+"科罗岛"
+],
+"KXK": [
+"阿穆尔河畔共青城机场",
+"阿穆尔河畔共青城"
+],
+"KXU": [
+"卡提雷机场",
+"卡提雷"
+],
+"KYA": [
+"科尼亚机场",
+"科尼亚"
+],
+"KYD": [
+"奥奇德岛机场",
+"奥奇德岛"
+],
+"KYE": [
+"的黎波里机场",
+"的黎波里"
+],
+"KYF": [
+"耶利里机场",
+"耶利里"
+],
+"KYI": [
+"亚拉塔米西翁机场",
+"亚拉塔米西翁"
+],
+"KYK": [
+"卡尔鲁克机场",
+"卡尔鲁克"
+],
+"KYP": [
+"皎漂机场",
+"皎漂"
+],
+"KYS": [
+"凯斯机场",
+"凯斯"
+],
+"KYT": [
+"皎道机场",
+"皎道"
+],
+"KYU": [
+"科尤库克机场",
+"科尤库克"
+],
+"KYX": [
+"雅鲁梅特机场",
+"雅鲁梅特"
+],
+"KYZ": [
+"克孜勒机场",
+"克孜勒"
+],
+"KZF": [
+"凯因蒂巴机场",
+"凯因蒂巴"
+],
+"KZI": [
+"科扎尼机场",
+"科扎尼"
+],
+"KZN": [
+"喀山机场",
+"喀山"
+],
+"KZO": [
+"克孜勒奥尔达机场",
+"克孜勒奥尔达"
+],
+"KZR": [
+"屈塔希亚",
+null
+],
+"KZS": [
+"卡斯特劳利松机场",
+"卡斯特劳利松"
+],
+"LAA": [
+"拉马尔机场",
+"拉马尔"
+],
+"LAD": [
+"夸德罗安达国际机场",
+"罗安达"
+],
+"LAE": [
+"莱城机场",
+"莱城"
+],
+"LAF": [
+"拉斐特机场",
+"拉斐特"
+],
+"LAH": [
+"奥斯曼·萨迪克机场",
+null
+],
+"LAI": [
+"拉尼永-花岗岩海岸机场",
+null
+],
+"LAJ": [
+"拉格斯机场",
+"拉格斯"
+],
+"LAL": [
+"莱克兰林德国际机场",
+null
+],
+"LAN": [
+"兰辛首都地区国际机场",
+null
+],
+"LAO": [
+"拉瓦格机场",
+"拉瓦格"
+],
+"LAP": [
+"拉巴斯机场",
+"拉巴斯"
+],
+"LAQ": [
+"贝达国际机场",
+"贝达"
+],
+"LAS": [
+"麦卡伦国际机场",
+"拉斯韦加斯"
+],
+"LAX": [
+"洛杉矶国际机场",
+"洛杉矶"
+],
+"LAZ": [
+"邦热苏斯达拉帕机场",
+"邦热苏斯达拉帕"
+],
+"LBA": [
+"利兹机场",
+"利兹"
+],
+"LBB": [
+"卢博克国际机场",
+"拉伯克"
+],
+"LBC": [
+"布兰肯塞机场",
+"吕贝克"
+],
+"LBD": [
+"苦盏机场",
+"苦盏"
+],
+"LBE": [
+"拉特罗布机场",
+"拉特罗布"
+],
+"LBF": [
+"北普拉特机场",
+"北普拉特河"
+],
+"LBG": [
+"勒布尔热机场",
+"巴黎"
+],
+"LBI": [
+"阿尔比机场",
+"阿尔比"
+],
+"LBJ": [
+"拉布汉巴焦机场",
+"拉布汉巴焦"
+],
+"LBL": [
+"利伯勒尔机场",
+"利伯勒尔"
+],
+"LBO": [
+"卢桑博机场",
+"卢桑博"
+],
+"LBP": [
+"隆八加机场",
+"隆八加"
+],
+"LBQ": [
+"兰巴雷内机场",
+"兰巴雷内"
+],
+"LBR": [
+"拉布里亚机场",
+"拉布里亚"
+],
+"LBS": [
+"兰巴萨机场",
+"兰巴萨"
+],
+"LBT": [
+"兰伯顿机场",
+"兰伯顿"
+],
+"LBU": [
+"纳闽岛机场",
+"纳闽岛"
+],
+"LBV": [
+"利伯维尔莱昂姆巴机场",
+"利伯维尔"
+],
+"LBW": [
+"伦巴万机场",
+"伦巴万"
+],
+"LBX": [
+"卢邦机场",
+"卢邦"
+],
+"LBY": [
+"拉巴勒机场",
+"拉巴勒"
+],
+"LBZ": [
+"卢卡帕机场",
+"卢卡帕"
+],
+"LCA": [
+"拉纳卡国际机场",
+"拉纳卡"
+],
+"LCB": [
+"蓬特斯拉克尔达机场",
+"蓬特斯拉克尔达"
+],
+"LCC": [
+"莱切机场",
+"莱切"
+],
+"LCD": [
+"路易特里哈特机场",
+"路易特里哈特"
+],
+"LCE": [
+"拉塞瓦机场",
+"拉塞瓦"
+],
+"LCG": [
+"拉科鲁尼亚机场",
+"拉科鲁尼亚"
+],
+"LCH": [
+"查尔斯湖机场",
+"查尔斯湖"
+],
+"LCI": [
+"拉科尼亚机场",
+"拉科尼亚"
+],
+"LCJ": [
+"罗兹机场",
+"罗兹市"
+],
+"LCK": [
+"哥伦布机场",
+"哥伦布"
+],
+"LCM": [
+"拉昆布雷机场",
+"拉昆布雷"
+],
+"LCN": [
+"巴尔卡努纳机场",
+"巴尔卡努纳"
+],
+"LCO": [
+"莱格机场",
+"莱格"
+],
+"LCQ": [
+"湖城网关机场",
+"湖城"
+],
+"LCR": [
+"拉乔雷拉机场",
+"拉乔雷拉"
+],
+"LCS": [
+"陇川广宋机场",
+null
+],
+"LCX": [
+"龙眼连城冠豸山机场",
+"龙岩"
+],
+"LCY": [
+"伦敦城市代码",
+"伦敦"
+],
+"LDA": [
+"马尔达机场",
+"马尔达"
+],
+"LDB": [
+"隆德里纳机场",
+"隆德里纳"
+],
+"LDC": [
+"林德曼岛机场",
+"林德曼岛"
+],
+"LDE": [
+"塔布机场",
+"塔布"
+],
+"LDG": [
+"伊尔库茨克",
+"伊尔库茨克"
+],
+"LDH": [
+"豪勋爵岛机场",
+"豪勋爵岛"
+],
+"LDI": [
+"林迪机场",
+"林迪"
+],
+"LDJ": [
+"林登机场",
+"林登"
+],
+"LDK": [
+"利德雪平机场",
+"利德雪平"
+],
+"LDM": [
+"拉丁顿机场",
+"拉丁顿"
+],
+"LDN": [
+"拉米丹达机场",
+"拉米丹达"
+],
+"LDO": [
+"拉杜阿尼机场",
+"拉杜阿尼"
+],
+"LDS": [
+"林都机场",
+"伊春"
+],
+"LDU": [
+"拿笃机场",
+"拿笃"
+],
+"LDV": [
+"朗迪维肖机场",
+"朗迪维肖"
+],
+"LDX": [
+"圣劳伦杜马罗尼机场",
+"圣劳伦杜马罗尼"
+],
+"LDY": [
+"伦敦德里机场",
+"伦敦德里"
+],
+"LDZ": [
+"伦德尔洛兹机场",
+"伦德尔洛兹"
+],
+"LEA": [
+"里尔芒斯机场",
+"里尔芒斯"
+],
+"LEB": [
+"黎巴嫩机场",
+"黎巴嫩"
+],
+"LEC": [
+"伦索伊斯机场",
+"伦索伊斯"
+],
+"LED": [
+"圣彼得堡普尔科夫机场",
+"圣彼得堡"
+],
+"LEE": [
+"利斯堡机场",
+"利斯堡"
+],
+"LEF": [
+"莱巴肯机场",
+"莱巴肯"
+],
+"LEH": [
+"奥克特维尔机场",
+"勒阿弗尔"
+],
+"LEI": [
+"阿尔梅里亚机场",
+"阿尔梅里亚"
+],
+"LEJ": [
+"莱比锡哈雷机场",
+"莱比锡"
+],
+"LEK": [
+"拉贝机场",
+"拉贝"
+],
+"LEL": [
+"莱克埃委拉机场",
+"莱克埃委拉"
+],
+"LEN": [
+"莱昂机场",
+null
+],
+"LEQ": [
+"圣贾斯特机场",
+"圣贾斯特"
+],
+"LER": [
+"伦斯特机场",
+"伦斯特"
+],
+"LET": [
+"莱蒂西亚机场",
+"莱蒂西亚"
+],
+"LEU": [
+"塞奥德乌赫尔机场",
+"塞奥德乌赫尔"
+],
+"LEV": [
+"莱武卡机场",
+"莱武卡"
+],
+"LEW": [
+"奥本机场",
+"奥本"
+],
+"LEX": [
+"蓝草机场",
+"列克星敦市"
+],
+"LEY": [
+"莱利斯塔德机场",
+null
+],
+"LEZ": [
+"拉埃斯佩兰萨机场",
+"拉埃斯佩兰萨"
+],
+"LFH": [
+"兰坪丰华机场",
+null
+],
+"LFI": [
+"汉普顿机场",
+"汉普顿"
+],
+"LFK": [
+"安杰利纳县机场",
+"拉夫金"
+],
+"LFN": [
+"路易斯堡机场",
+"路易斯堡"
+],
+"LFO": [
+"克拉福机场",
+"克拉福"
+],
+"LFP": [
+"莱克菲尔德机场",
+"莱克菲尔德"
+],
+"LFQ": [
+"临汾乔李机场",
+"临汾"
+],
+"LFR": [
+"拉弗里亚机场",
+"拉弗里亚"
+],
+"LFT": [
+"拉法叶机场",
+"拉法叶"
+],
+"LFW": [
+"托科安机场",
+"洛美"
+],
+"LGA": [
+"拉瓜迪亚机场",
+"纽约"
+],
+"LGB": [
+"长滩机场",
+"长滩"
+],
+"LGC": [
+"拉格兰奇机场",
+"拉格兰奇"
+],
+"LGD": [
+"拉格兰德机场",
+"拉格兰德"
+],
+"LGF": [
+"尤马机场",
+"尤马"
+],
+"LGG": [
+"列日机场",
+"列日"
+],
+"LGH": [
+"利克里克机场",
+"利克里克"
+],
+"LGI": [
+"戴得曼斯凯机场",
+"戴得曼斯凯"
+],
+"LGK": [
+"兰卡威国际机场",
+"兰卡威"
+],
+"LGL": [
+"隆勒朗机场",
+"隆勒朗"
+],
+"LGN": [
+"林加林加机场",
+"林加林加"
+],
+"LGO": [
+"朗格奥格机场",
+"朗格奥格"
+],
+"LGP": [
+"黎牙实比机场",
+null
+],
+"LGQ": [
+"拉戈阿格里奥机场",
+"拉戈阿格里奥"
+],
+"LGR": [
+"科克伦机场",
+"科克伦"
+],
+"LGS": [
+"马拉格机场",
+"马拉格"
+],
+"LGT": [
+"拉斯加维奥塔斯机场",
+"拉斯加维奥塔斯"
+],
+"LGU": [
+"洛根洛根",
+"洛根"
+],
+"LGW": [
+"盖特威克机场",
+"伦敦"
+],
+"LGX": [
+"卢格加纳内卢格机场",
+"卢格加纳内卢格"
+],
+"LGZ": [
+"拉圭扎莫港机场",
+"拉圭扎莫港"
+],
+"LHA": [
+"拉尔机场",
+"拉尔"
+],
+"LHE": [
+"阿拉马·伊克巴勒国际机场",
+"拉合尔"
+],
+"LHG": [
+"莱特宁岭机场",
+"莱特宁岭"
+],
+"LHI": [
+"莱勒赫机场",
+"莱勒赫"
+],
+"LHK": [
+"老河口机场",
+"老河口"
+],
+"LHL": [
+"拉钦国际机场",
+null
+],
+"LHR": [
+"伦敦希思罗机场",
+"伦敦"
+],
+"LHS": [
+"拉斯埃拉斯机场",
+"拉斯埃拉斯"
+],
+"LHU": [
+"纳米比亚机场",
+"纳米比亚"
+],
+"LHV": [
+"洛克港机场",
+"洛克港"
+],
+"LHW": [
+"兰州中川机场",
+"兰州"
+],
+"LIA": [
+"重庆梁平机场",
+"梁平"
+],
+"LIC": [
+"利蒙机场",
+"利蒙"
+],
+"LIE": [
+"利本盖机场",
+"利本盖"
+],
+"LIF": [
+"利富机场",
+"利富"
+],
+"LIG": [
+"利摩日机场",
+"利摩日"
+],
+"LIH": [
+"利胡埃机场",
+"利胡埃"
+],
+"LII": [
+"穆里亚机场",
+"穆里亚"
+],
+"LIJ": [
+"长岛机场",
+"长岛"
+],
+"LIK": [
+"利吉耶普机场",
+"利吉耶普"
+],
+"LIL": [
+"里尔机场",
+"里尔"
+],
+"LIM": [
+"利马国际机场",
+"利马"
+],
+"LIN": [
+"米兰",
+"米兰"
+],
+"LIO": [
+"利蒙国际机场",
+"利蒙"
+],
+"LIQ": [
+"利萨拉机场",
+"利萨拉"
+],
+"LIR": [
+"利韦里亚机场",
+"利韦里亚"
+],
+"LIS": [
+"里斯本波尔特拉机场",
+"里斯本"
+],
+"LIT": [
+"小石城国家机场",
+"小石城"
+],
+"LIW": [
+"垒固机场",
+"垒固"
+],
+"LIX": [
+"利克马岛机场",
+"利克马岛"
+],
+"LIY": [
+"海恩斯维尔机场",
+"海恩斯维尔"
+],
+"LJA": [
+"洛贾机场",
+"洛贾"
+],
+"LJG": [
+"丽江三义国际机场",
+"丽江"
+],
+"LJN": [
+"莱克杰克逊机场",
+"莱克杰克逊"
+],
+"LJU": [
+"卢布尔雅那机场",
+"卢布尔雅那"
+],
+"LKA": [
+"拉兰图卡机场",
+"拉兰图卡"
+],
+"LKB": [
+"拉肯巴机场",
+"拉肯巴"
+],
+"LKD": [
+"莱克兰当斯机场",
+"莱克兰当斯"
+],
+"LKE": [
+"联合湖水上飞机场",
+null
+],
+"LKG": [
+"洛基乔基奥机场",
+"洛基乔基奥"
+],
+"LKH": [
+"隆亚甲机场",
+"隆亚甲"
+],
+"LKI": [
+"杜鲁斯机场",
+"德卢斯"
+],
+"LKK": [
+"库里克莱克机场",
+"库里克莱克"
+],
+"LKL": [
+"拉克塞尔夫机场",
+"拉克塞尔夫"
+],
+"LKN": [
+"莱克讷斯机场",
+"莱克讷斯"
+],
+"LKO": [
+"勒克瑙机场",
+"勒克瑙"
+],
+"LKP": [
+"莱克西德湖村机场",
+"莱克西德湖村"
+],
+"LKV": [
+"莱克维尤机场",
+"莱克维尤"
+],
+"LKY": [
+"曼亚拉湖机场",
+"曼亚拉湖"
+],
+"LKZ": [
+"布兰顿机场",
+"布兰顿"
+],
+"LLA": [
+"吕勒奥机场",
+"吕勒奥"
+],
+"LLB": [
+"荔波机场",
+"荔波"
+],
+"LLC": [
+"科奇斯县机场",
+"威尔科克斯"
+],
+"LLF": [
+"零陵机场",
+"永州"
+],
+"LLG": [
+"奇拉戈机场",
+"奇拉戈"
+],
+"LLJ": [
+"拉尔莫尼哈德机场",
+"拉尔莫尼哈德"
+],
+"LLK": [
+"连科兰机场",
+"连科兰"
+],
+"LLM": [
+"隆拉马机场",
+"隆拉马"
+],
+"LLO": [
+"布阿机场",
+null
+],
+"LLT": [
+"洛比托机场",
+"洛比托"
+],
+"LLU": [
+"亚雷特苏贝·帕亚直升机场",
+null
+],
+"LLV": [
+"陆良机场",
+"陆良"
+],
+"LLW": [
+"利隆圭机场",
+"利隆圭"
+],
+"LLX": [
+"林登维尔机场",
+"林登维尔"
+],
+"LLY": [
+"芒特霍利机场",
+"芒特霍利"
+],
+"LMB": [
+"萨利马机场",
+"萨利马"
+],
+"LMC": [
+"拉马卡雷纳机场",
+"拉马卡雷纳"
+],
+"LME": [
+"勒芒机场",
+"勒芒"
+],
+"LMI": [
+"卢米机场",
+"卢米"
+],
+"LML": [
+"拉埃机场",
+null
+],
+"LMM": [
+"洛斯莫奇斯机场",
+"洛斯莫奇斯"
+],
+"LMN": [
+"林梦机场",
+"林梦"
+],
+"LMO": [
+"洛西茅斯机场",
+"洛西茅斯"
+],
+"LMP": [
+"兰佩杜萨机场",
+"兰佩杜萨"
+],
+"LMQ": [
+"马萨埃尔布莱加机场",
+"马萨埃尔布莱加"
+],
+"LMR": [
+"利马阿克莱斯机场",
+"利马阿克莱斯"
+],
+"LMS": [
+"路易斯维尔机场",
+"路易斯维尔"
+],
+"LMT": [
+"克拉马斯福尔斯机场",
+"克拉马斯福尔斯"
+],
+"LMU": [
+"勒通机场",
+null
+],
+"LMY": [
+"莱克穆雷机场",
+"莱克穆雷"
+],
+"LNA": [
+"西棕榈滩机场",
+"西棕榈滩"
+],
+"LNB": [
+"拉门湾机场",
+"拉门湾"
+],
+"LNC": [
+"朗巴蒂机场",
+"朗巴蒂"
+],
+"LND": [
+"兰德机场",
+"兰德"
+],
+"LNE": [
+"朗挪罗依机场",
+"朗挪罗依"
+],
+"LNF": [
+"蒙比尔机场",
+"蒙比尔"
+],
+"LNG": [
+"莱斯机场",
+"莱斯"
+],
+"LNH": [
+"莱克纳什机场",
+"莱克纳什"
+],
+"LNI": [
+"隆利机场",
+"隆利"
+],
+"LNJ": [
+"临沧机场",
+"临沧"
+],
+"LNK": [
+"林肯机场",
+"林肯"
+],
+"LNL": [
+"陇南成州机场",
+null
+],
+"LNM": [
+"兰吉马机场",
+"兰吉马"
+],
+"LNN": [
+"威洛比机场",
+"威洛比"
+],
+"LNO": [
+"利奥诺拉机场",
+"利奥诺拉"
+],
+"LNP": [
+"怀斯机场",
+"怀斯"
+],
+"LNR": [
+"隆罗克机场",
+"隆罗克"
+],
+"LNS": [
+"兰开斯特机场",
+"兰开斯特"
+],
+"LNU": [
+"沃尔纳特里奇机场",
+"沃尔纳特里奇"
+],
+"LNV": [
+"利希尔岛机场",
+"利希尔岛"
+],
+"LNY": [
+"拉奈岛机场",
+"拉奈岛"
+],
+"LNZ": [
+"林莰机场",
+"林茨"
+],
+"LOA": [
+"洛雷恩机场",
+"洛雷恩"
+],
+"LOB": [
+"洛斯安德斯机场",
+"洛斯安德斯"
+],
+"LOC": [
+"洛克机场",
+"洛克"
+],
+"LOD": [
+"隆阿纳机场",
+"隆阿纳"
+],
+"LOE": [
+"黎府机场",
+"黎府"
+],
+"LOH": [
+"洛哈",
+"洛哈"
+],
+"LOI": [
+"隆特拉斯机场",
+"隆特拉斯"
+],
+"LOK": [
+"洛德瓦尔机场",
+"洛德瓦尔"
+],
+"LOL": [
+"拉夫洛克机场",
+"拉夫洛克"
+],
+"LOM": [
+"弗朗西斯科·普里莫·德维尔达国家机场",
+null
+],
+"LON": [
+"伦敦",
+null
+],
+"LOP": [
+"班达拉国际龙目岛机场",
+"马塔兰"
+],
+"LOS": [
+"穆尔塔拉穆罕默德国际机场",
+"拉各斯"
+],
+"LOU": [
+"鲍曼田机场",
+null
+],
+"LOV": [
+"蒙克洛瓦机场",
+"蒙克洛瓦"
+],
+"LOW": [
+"路易莎机场",
+"路易莎"
+],
+"LOY": [
+"卢延加拉尼机场",
+"卢延加拉尼"
+],
+"LOZ": [
+"伦敦机场",
+"伦敦"
+],
+"LPA": [
+"大加那利岛机场",
+"拉斯帕尔马斯"
+],
+"LPB": [
+"拉巴斯机场",
+"拉巴斯"
+],
+"LPC": [
+"隆波克机场",
+"隆波克"
+],
+"LPD": [
+"拉佩德拉机场",
+"拉佩德拉"
+],
+"LPE": [
+"拉普里马维拉机场",
+"拉普里马维拉"
+],
+"LPF": [
+"六盘水月照机场",
+"六盘水"
+],
+"LPG": [
+"拉普拉塔机场",
+"拉普拉塔"
+],
+"LPI": [
+"林雪平机场",
+"林雪平"
+],
+"LPK": [
+"利佩茨克机场",
+"利佩茨克"
+],
+"LPL": [
+"利物浦约翰·列侬机场",
+"利物浦"
+],
+"LPM": [
+"拉马普机场",
+"拉马普"
+],
+"LPN": [
+"勒朗平原机场",
+"勒朗平原"
+],
+"LPO": [
+"拉波特机场",
+"拉波特"
+],
+"LPP": [
+"拉彭兰塔机场",
+"拉彭兰塔"
+],
+"LPQ": [
+"琅勃拉邦机场",
+"琅勃拉邦"
+],
+"LPS": [
+"洛佩兹岛机场",
+"洛佩兹岛"
+],
+"LPT": [
+"南邦府机场",
+"南邦府"
+],
+"LPU": [
+"伦阿彭机场",
+"伦阿彭"
+],
+"LPX": [
+"利耶帕亚机场",
+"利耶帕亚"
+],
+"LPY": [
+"勒阿普劳德斯机场",
+"勒阿普劳德斯"
+],
+"LQK": [
+"皮肯斯机场",
+"皮肯斯"
+],
+"LQM": [
+"拉圭扎莫港机场",
+"拉圭扎莫港"
+],
+"LQN": [
+"瑙堡机场",
+"瑙堡"
+],
+"LRA": [
+"拉里萨机场",
+"拉里萨"
+],
+"LRB": [
+"莱里贝机场",
+"莱里贝"
+],
+"LRD": [
+"拉雷多机场",
+"拉雷多"
+],
+"LRE": [
+"朗里奇机场",
+"朗里奇"
+],
+"LRF": [
+"杰克逊维尔机场",
+"杰克逊维尔"
+],
+"LRG": [
+"洛拉莱机场",
+"洛拉莱"
+],
+"LRH": [
+"拉罗舍尔机场",
+"拉罗舍尔"
+],
+"LRJ": [
+"莱马尔斯机场",
+"莱马尔斯"
+],
+"LRL": [
+"尼阿姆陶郭机场",
+"尼阿姆陶郭"
+],
+"LRM": [
+"拉罗马纳机场",
+"拉罗马纳"
+],
+"LRR": [
+"拉尔机场",
+"拉尔"
+],
+"LRS": [
+"莱罗斯岛机场",
+"莱罗斯岛"
+],
+"LRT": [
+"洛里昂机场",
+"洛里昂"
+],
+"LRU": [
+"拉斯克鲁塞斯机场",
+"拉斯克鲁塞斯"
+],
+"LRV": [
+"洛斯罗克斯机场",
+"洛斯罗克斯"
+],
+"LSA": [
+"洛苏亚机场",
+null
+],
+"LSB": [
+"洛兹堡机场",
+"洛兹堡"
+],
+"LSC": [
+"拉塞雷纳机场",
+"拉塞雷纳"
+],
+"LSE": [
+"拉可诺斯机场",
+"拉可诺斯"
+],
+"LSF": [
+"班宁堡机场",
+"班宁堡"
+],
+"LSH": [
+"腊戎机场",
+"腊戎"
+],
+"LSI": [
+"设得兰群岛机场",
+"设得兰群岛"
+],
+"LSJ": [
+"长岛机场",
+null
+],
+"LSK": [
+"拉斯克机场",
+"拉斯克"
+],
+"LSL": [
+"洛斯奇列斯机场",
+"洛斯奇列斯"
+],
+"LSM": [
+"隆塞马多机场",
+"隆塞马多"
+],
+"LSN": [
+"洛斯巴诺斯机场",
+"洛斯巴诺斯"
+],
+"LSO": [
+"莱斯萨布雷斯机场",
+"莱斯萨布雷斯"
+],
+"LSP": [
+"拉斯皮耶德拉斯机场",
+"拉斯皮耶德拉斯"
+],
+"LSQ": [
+"多罗蕾斯机场",
+"洛杉矶"
+],
+"LSR": [
+"洛斯特里弗机场",
+"洛斯特里弗"
+],
+"LSS": [
+"上岛机场",
+"上岛"
+],
+"LST": [
+"朗塞斯顿机场",
+"朗塞斯顿"
+],
+"LSU": [
+"隆苏康机场",
+"隆苏康"
+],
+"LSV": [
+"拉斯维加斯机场",
+"拉斯韦加斯"
+],
+"LSW": [
+"司马威机场",
+"司马威"
+],
+"LSX": [
+"霍树昆机场",
+"霍树昆"
+],
+"LSY": [
+"利斯莫尔机场",
+"利斯莫尔"
+],
+"LSZ": [
+"洛希尼机场",
+"洛希尼"
+],
+"LTC": [
+"拉尹机场",
+"拉尹"
+],
+"LTD": [
+"古达米斯机场",
+"古达米斯"
+],
+"LTG": [
+"朗塘机场",
+"朗塘"
+],
+"LTI": [
+"阿尔泰机场",
+"阿尔泰"
+],
+"LTJ": [
+"巴音郭楞轮台机场",
+null
+],
+"LTK": [
+"巴塞勒·阿萨德国际机场",
+"拉塔基亚"
+],
+"LTL": [
+"拉斯托维尔机场",
+"拉斯托维尔"
+],
+"LTM": [
+"莱瑟姆机场",
+"莱瑟姆"
+],
+"LTN": [
+"卢顿机场",
+"伦敦"
+],
+"LTO": [
+"洛雷托",
+null
+],
+"LTP": [
+"林德赫斯特机场",
+"林德赫斯特"
+],
+"LTQ": [
+"勒图凯机场",
+"勒图凯"
+],
+"LTS": [
+"阿尔特斯机场",
+"阿尔特斯"
+],
+"LTT": [
+"圣特洛佩兹机场",
+"圣特洛佩兹"
+],
+"LTU": [
+"拉杜尔机场",
+"拉杜尔"
+],
+"LTV": [
+"洛图斯维尔机场",
+"洛图斯维尔"
+],
+"LTX": [
+"拉塔昆加机场",
+"拉塔昆加"
+],
+"LUA": [
+"丹增希拉里机场",
+"卢卡拉"
+],
+"LUB": [
+"卢米德帕机场",
+"卢米德帕"
+],
+"LUC": [
+"劳卡拉群岛机场",
+"劳卡拉群岛"
+],
+"LUD": [
+"吕德里茨机场",
+"吕德里茨"
+],
+"LUE": [
+"卢切内茨机场",
+"卢切内茨"
+],
+"LUF": [
+"格兰岱尔机场",
+"格兰岱尔"
+]
+}

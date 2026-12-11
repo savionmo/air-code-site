@@ -2,6 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import airports from '../../../data/airports';
 import countryZh from '../../../data/country-zh.json';
+import airportIntro from '../../../data/airport-intro.json';
 export function getStaticPaths(){ return airports.map(a=>({ params:{ iata:a.iata.toLowerCase() }, props:{ a } })); }
 const FLAG="https://cdn.jsdelivr.net/npm/flag-icons@7.5.0/flags/4x3";
 const { a } = Astro.props; const lang='zh';
@@ -11,23 +12,25 @@ const city = lang==='zh' ? (a.city_zh||a.city_en) : a.city_en;
 const ctry = lang==='zh' ? (countryZh[a.country_code]||a.country_en) : a.country_en;
 const main = a.type==='large_airport';
 const sameCountry = airports.filter(x=>x.country_code===a.country_code && x.iata!==a.iata).slice(0,8);
-const bingSrc=`https://www.bing.com/maps/embed?h=365&w=1200&cp=${a.lat}~${a.lon}&lvl=11&typ=d&sty=r&pp=${a.lat}~${a.lon}~${a.iata}&src=SHELL&FORM=MBEDV8`;
-const googleSrc=`https://maps.google.com/maps?q=${a.lat},${a.lon}&z=11&output=embed`;
-const bingLink=`https://www.bing.com/maps?cp=${a.lat}~${a.lon}&lvl=12`;
-const googleLink=`https://www.google.com/maps/search/?api=1&query=${a.lat},${a.lon}`;
-const lat4=Number(a.lat).toFixed(4); const lon4=Number(a.lon).toFixed(4);
+const _ii=airportIntro[a.iata]||null; const aLat=_ii&&_ii.lat!=null?_ii.lat:a.lat; const aLon=_ii&&_ii.lon!=null?_ii.lon:a.lon;
+const bingSrc=`https://www.bing.com/maps/embed?h=365&w=1200&cp=${aLat}~${aLon}&lvl=11&typ=d&sty=r&pp=${aLat}~${aLon}~${a.iata}&src=SHELL&FORM=MBEDV8`;
+const googleSrc=`https://maps.google.com/maps?q=${aLat},${aLon}&z=11&output=embed`;
+const bingLink=`https://www.bing.com/maps?cp=${aLat}~${aLon}&lvl=12`;
+const googleLink=`https://www.google.com/maps/search/?api=1&query=${aLat},${aLon}`;
+const lat4=Number(aLat).toFixed(4); const lon4=Number(aLon).toFixed(4);
 const rname=x=>lang==='zh'?(x.name_zh||x.name_en):x.name_en;
 const tzShow=(()=>{ if(!a.tz) return '—'; try{ const p=new Intl.DateTimeFormat('en',{timeZone:a.tz,timeZoneName:'shortOffset'}).formatToParts(); const o=(p.find(x=>x.type==='timeZoneName')||{}).value||''; return `${a.tz} (${o.replace('GMT','UTC')})`; }catch{ return a.tz; } })();
 const elevShow=a.elev_ft!=null ? `${Math.round(a.elev_ft*0.3048)} ${t('米','m')} (${a.elev_ft} ft)` : '—';
 const pageUrl=`https://airdocs.cn/${lang}/airport/${a.iata.toLowerCase()}/`;
 const qrSrc=`https://api.qrserver.com/v1/create-qr-code/?size=132x132&margin=4&color=17242f&data=${encodeURIComponent(pageUrl)}`;
 const shortTz=(()=>{ const m=tzShow.match(/\((UTC[^)]+)\)/); return m?m[1]:'—'; })();
-const coordShow=`${a.lat.toFixed(4)}, ${a.lon.toFixed(4)}`;
+const coordShow=`${aLat.toFixed(4)}, ${aLon.toFixed(4)}`;
 const secName= lang==='zh' ? a.name_en : (a.name_zh||'');
 const cityVal= (lang==='zh' && a.city_zh && a.city_en) ? `${a.city_zh} ${a.city_en}` : city;
 const typeShow= a.type==='large_airport' ? t('主机场 · 大型机场','Main · Large airport') : a.type==='medium_airport' ? t('中型机场','Medium airport') : a.type==='small_airport' ? t('小型机场','Small airport') : t('机场','Airport');
 const bars=(()=>{ let h=2166136261; const s=a.iata+(a.icao||''); for(let i=0;i<s.length;i++){ h^=s.charCodeAt(i); h=Math.imul(h,16777619)>>>0; } let rng=h||987654321; const rnd=()=>{ rng=(Math.imul(rng,1103515245)+12345)>>>0; return rng/4294967296; }; const out=[]; let x=0; while(x<116){ const w=[1.6,1.6,2.4,3.4,4.4][Math.floor(rnd()*5)]; out.push({x:+x.toFixed(1),w}); x+=w+[1.6,2.2,3.2][Math.floor(rnd()*3)]; } return out; })();
 
+const introInfo=airportIntro[a.iata]||null;
 const rcity=x=>lang==='zh'?(x.city_zh||x.city_en):x.city_en;
 const rctry=x=>lang==='zh'?(countryZh[x.country_code]||x.country_en):x.country_en;
 ---
@@ -77,6 +80,7 @@ const rctry=x=>lang==='zh'?(countryZh[x.country_code]||x.country_en):x.country_e
 <div class="bpf"><span>{t('国家 COUNTRY','COUNTRY')}</span><b>{ctry} ({a.country_code})</b></div>
 <div class="bpf"><span>{t('时区 ZONE','ZONE')}</span><b>{shortTz}</b></div>
 <div class="bpf bpwide"><span>{t('类型 TYPE','TYPE')}</span><b>{typeShow}</b></div>
+<div class="bpf bpwide"><span>{t('海关机场 CUSTOMS','CUSTOMS AIRPORT')}</span><b>{introInfo?(introInfo.customs?t('是','Yes'):t('否','No')):'—'}</b></div>
 </div>
 <div class="bpqr">
 <img src={qrSrc} alt={t('本页二维码','QR code for this page')} loading="lazy" onerror="this.parentElement.style.display='none'" />
@@ -86,6 +90,7 @@ const rctry=x=>lang==='zh'?(countryZh[x.country_code]||x.country_en):x.country_e
 </div>
 </div>
 
+{introInfo&&introInfo.intro&&<div class="introcard"><h2><span class="bar"></span>机场简介</h2><p>{introInfo.intro}</p></div>}
 <div class="mapcard">
 <div class="mapcard-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>{t('地理位置','Location')}</div>
 <div class="mapcard-coord"><span class="coord"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><b>{lat4}, {lon4}°</b></span><span class="place">{ctry} · {city}</span></div>
