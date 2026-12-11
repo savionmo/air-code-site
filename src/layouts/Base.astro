@@ -1,6 +1,6 @@
 ---
-interface Props { title: string; description?: string; lang?: 'zh'|'en'; }
-const { title, description = '', lang = 'zh' } = Astro.props;
+interface Props { title: string; description?: string; lang?: 'zh'|'en'; wide?: boolean; }
+const { title, description = '', lang = 'zh', wide = false } = Astro.props;
 const rawPath = Astro.url.pathname;
 const path = rawPath.replace(/^\/(zh|en)/, '') || '/';
 const t = (zh:string,en:string)=> lang==='zh'?zh:en;
@@ -57,6 +57,8 @@ img{max-width:100%}
 .langsel a.on,.langsel a:hover{background:rgba(255,255,255,.22);opacity:1;text-decoration:none;font-weight:700}
 /* ===== layout ===== */
 main{max-width:1020px;margin:0 auto;padding:18px 14px 52px}
+/* 首页宽版容器：同步 code.8015.cn（1320px，左右 padding 12px） */
+body.wide .top .wrap,body.wide main,body.wide footer .fgrid,body.wide .copy{max-width:1320px;padding-left:12px;padding-right:12px}
 /* ===== crumbs & page head ===== */
 .crumbs{font-size:13px;color:var(--muted);margin:2px 0 12px}
 .crumbs a{color:var(--muted)}
@@ -346,7 +348,7 @@ td,th{border-bottom:1px solid #EFF1F4;padding:9px;text-align:left}
 </style>
 <script is:inline>window.logoFail=function(el){var s=document.createElement('span');s.className='mfrb';s.textContent='✈';el.replaceWith(s);};</script>
 </head>
-<body>
+<body class={wide ? 'wide' : undefined}>
 <header class="top"><div class="wrap">
 <a class="brand" href={`/${lang}/`}><span class="pl">✈</span>Airdocs</a>
 <nav class="menu">{nav.map(n=><a href={n.href}>{lang==='zh'?n.zh:n.en}</a>)}</nav>

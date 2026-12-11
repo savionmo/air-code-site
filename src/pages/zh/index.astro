@@ -15,7 +15,7 @@ const news = newsAll.filter(n=>n.lang===lang).slice(0,4);
 const COUNTRY_ZH = {CN:'中国',HK:'香港',SG:'新加坡',JP:'日本',KR:'韩国',GB:'英国',US:'美国',FR:'法国',AE:'阿联酋'};
 const CITY_ZH = {SIN:'新加坡',NRT:'东京',ICN:'首尔',LHR:'伦敦',JFK:'纽约',CDG:'巴黎',DXB:'迪拜'};
 ---
-<Base title={t('机场三字代码与航空公司代码查询','Airport IATA Codes & Airline Codes Lookup')} lang={lang} description={t('查询全球机场 IATA 三字代码、ICAO 代码、航空公司二字码与三字码。','Look up global airport IATA/ICAO codes and airline codes.')}>
+<Base wide title={t('机场三字代码与航空公司代码查询','Airport IATA Codes & Airline Codes Lookup')} lang={lang} description={t('查询全球机场 IATA 三字代码、ICAO 代码、航空公司二字码与三字码。','Look up global airport IATA/ICAO codes and airline codes.')}>
 <section class="hero">
 <h1>{t('机场三字代码查询','Airport Code Lookup')}</h1>
 <p class="sub">{t('机场 IATA 三字码 · 航空公司代码 · 机型代码，一个搜索框查完','Airport IATA codes · airline codes · aircraft types, one search box')}</p>
