@@ -1,0 +1,900 @@
+{
+ "2G": {
+  "web": "https://huairlines.com"
+ },
+ "2K": {
+  "web": "https://www.avianca.com"
+ },
+ "2L": {
+  "web": "https://www.tabairlines.com"
+ },
+ "2P": {
+  "track": "https://cargo.pal.com.ph"
+ },
+ "2W": {
+  "web": "https://www.w2fly.es"
+ },
+ "3L": {
+  "track": "https://cargo.airarabia.com"
+ },
+ "3O": {
+  "track": "https://cargo.airarabia.com"
+ },
+ "3U": {
+  "track": "https://cargonest.sal-sichuanair.com",
+  "web": "https://www.sichuanair.com"
+ },
+ "3V": {
+  "web": "https://www.aslairlines.be",
+  "track": "https://www.aslairlines.be"
+ },
+ "4X": {
+  "web": "https://www.wfs.aero"
+ },
+ "4Z": {
+  "track": "https://airlinkcargo.co.za"
+ },
+ "5C": {
+  "web": "https://www.challenge-group.com"
+ },
+ "5J": {
+  "web": "https://www.cebupacificair.com",
+  "track": "https://www.cebupacificair.com"
+ },
+ "5T": {
+  "web": "https://www.canadiannorth.com"
+ },
+ "5X": {
+  "web": "https://www.ups.com",
+  "track": "https://www.aircargo.ups.com"
+ },
+ "5Y": {
+  "track": "https://www.atlasair.com"
+ },
+ "6E": {
+  "track": "https://www.goindigo.in"
+ },
+ "6R": {
+  "track": "https://www.aviancacargomexico.com"
+ },
+ "7C": {
+  "track": "https://www.jejuair.net"
+ },
+ "7L": {
+  "web": "https://www.silkwaywest.com"
+ },
+ "8D": {
+  "track": "https://fitscargo.com"
+ },
+ "8L": {
+  "web": "https://www.luckyair.net"
+ },
+ "8P": {
+  "track": "https://cargo.pacificcoastal.com"
+ },
+ "8V": {
+  "web": "https://www.astral-aviation.com"
+ },
+ "9C": {
+  "web": "https://www.ch.com",
+  "track": "https://www.ch.com"
+ },
+ "9H": {
+  "web": "https://www.airchangan.com"
+ },
+ "9U": {
+  "web": "https://www.airmoldova.md"
+ },
+ "A3": {
+  "web": "https://www.aegeanair.com",
+  "track": "https://en.aegeanair.com"
+ },
+ "A7": {
+  "track": "https://awesome-cargo.com"
+ },
+ "AA": {
+  "track": "https://www.aacargo.com",
+  "web": "https://www.aa.com"
+ },
+ "AC": {
+  "web": "https://www.aircanada.com",
+  "track": "https://www.aircanada.com"
+ },
+ "AD": {
+  "track": "https://www.voeazul.com.br"
+ },
+ "AF": {
+  "web": "https://www.airfrance.com",
+  "track": "https://www.afklcargo.com"
+ },
+ "AH": {
+  "track": "https://airalgeriecargo.dz"
+ },
+ "AI": {
+  "web": "https://www.airindia.in",
+  "track": "https://www.airindia.com"
+ },
+ "AK": {
+  "track": "https://www.teleport.co"
+ },
+ "AM": {
+  "track": "https://www.aeromexicocargo.com.mx"
+ },
+ "AR": {
+  "track": "https://cargo.aerolineas.com.ar"
+ },
+ "AS": {
+  "track": "https://www.alaskacargo.com"
+ },
+ "AT": {
+  "web": "https://www.royalairmaroc.com",
+  "track": "https://cargo.royalairmaroc.com"
+ },
+ "AV": {
+  "track": "https://www.aviancacargo.com"
+ },
+ "AY": {
+  "track": "https://cargo.finnair.com"
+ },
+ "AZ": {
+  "track": "https://booking.ita-airways-cargo.com"
+ },
+ "B2": {
+  "web": "https://belavia.by"
+ },
+ "B6": {
+  "web": "https://www.jetblue.com"
+ },
+ "BA": {
+  "track": "https://www.iagcargo.com",
+  "web": "https://www.britishairways.com"
+ },
+ "BF": {
+  "web": "https://www.frenchbee.com"
+ },
+ "BG": {
+  "web": "https://www.biman-airlines.com",
+  "track": "https://www.biman-airlines.com"
+ },
+ "BI": {
+  "web": "https://www.flyroyalbrunei.com",
+  "track": "https://www.flyroyalbrunei.com"
+ },
+ "BR": {
+  "track": "https://www.brcargo.com",
+  "web": "https://www.evaair.com"
+ },
+ "BT": {
+  "web": "https://www.airbaltic.com",
+  "track": "https://www.airbalticcargo.com"
+ },
+ "BW": {
+  "track": "https://www.caribbean-airlines.com"
+ },
+ "C6": {
+  "web": "https://myf.global"
+ },
+ "CA": {
+  "track": "https://www.airchinacargo.com",
+  "web": "https://www.airchina.com.cn"
+ },
+ "CD": {
+  "web": "https://www.corendon.nl"
+ },
+ "CF": {
+  "track": "https://www.chinapost.com.cn"
+ },
+ "CG": {
+  "track": "https://cargo.pngair.com.pg"
+ },
+ "CI": {
+  "track": "https://cargo.china-airlines.com",
+  "web": "https://www.china-airlines.com"
+ },
+ "CK": {
+  "web": "https://www.ckair.com",
+  "track": "https://www.ckair.com"
+ },
+ "CM": {
+  "track": "https://www.copacargo.com"
+ },
+ "CP": {
+  "track": "https://www.mscaircargo.com"
+ },
+ "CV": {
+  "track": "https://www.cargolux.com",
+  "web": "https://www.cargolux.com"
+ },
+ "CX": {
+  "track": "https://www.cathaycargo.com",
+  "web": "https://www.cathaypacific.com"
+ },
+ "CZ": {
+  "track": "https://cargo.csair.com",
+  "web": "https://www.csair.com"
+ },
+ "D0": {
+  "track": "https://aviationcargo.dhl.com"
+ },
+ "D3": {
+  "web": "https://daalloexpressdelivery.com"
+ },
+ "D7": {
+  "track": "https://www.teleport.co"
+ },
+ "D8": {
+  "track": "https://cargo.norwegian.com"
+ },
+ "DD": {
+  "web": "https://www.nokair.com"
+ },
+ "DE": {
+  "web": "https://www.condor.com",
+  "track": "https://www.condor.com"
+ },
+ "DK": {
+  "web": "https://sunclassairlines.dk"
+ },
+ "DL": {
+  "track": "https://www.deltacargo.com",
+  "web": "https://www.delta.com"
+ },
+ "DT": {
+  "web": "https://flytaag.com",
+  "track": "https://www.flytaag.com"
+ },
+ "DY": {
+  "track": "https://cargo.norwegian.com"
+ },
+ "E5": {
+  "track": "https://cargo.airarabia.com"
+ },
+ "E9": {
+  "web": "https://www.iberojet.com"
+ },
+ "EK": {
+  "track": "https://www.skycargo.com",
+  "web": "https://www.emirates.com"
+ },
+ "ES": {
+  "track": "https://aviationcargo.dhl.com"
+ },
+ "ET": {
+  "track": "https://www.ethiopiancargo.com"
+ },
+ "EY": {
+  "track": "https://www.etihadcargo.com"
+ },
+ "F5": {
+  "web": "https://customer.pekhongyuan.com"
+ },
+ "FD": {
+  "track": "https://www.teleport.co"
+ },
+ "FI": {
+  "track": "https://www.icelandaircargo.is"
+ },
+ "FJ": {
+  "web": "https://www.fijiairways.com"
+ },
+ "FM": {
+  "track": "https://www.ceair.com",
+  "web": "https://www.ceair.com"
+ },
+ "FU": {
+  "web": "https://www.fuzhou-air.cn"
+ },
+ "FX": {
+  "web": "https://www.fedex.com",
+  "track": "https://www.fedex.com"
+ },
+ "FZ": {
+  "web": "https://www.flydubai.com",
+  "track": "https://www.flydubai.com"
+ },
+ "G3": {
+  "web": "https://www.gollog.com.br"
+ },
+ "G9": {
+  "track": "https://www.airarabia.com"
+ },
+ "GA": {
+  "track": "https://cargo.garuda-indonesia.com"
+ },
+ "GF": {
+  "web": "https://www.gulfair.com",
+  "track": "https://www.gulfair.com"
+ },
+ "GG": {
+  "track": "https://www.skyleasecargo.com"
+ },
+ "GI": {
+  "track": "https://www.airlonghao.com"
+ },
+ "GL": {
+  "web": "https://www.airgreenland.com"
+ },
+ "GS": {
+  "web": "https://www.tianjin-air.com"
+ },
+ "GX": {
+  "web": "https://www.gxairlines.com"
+ },
+ "H2": {
+  "web": "https://www.skyairline.com"
+ },
+ "HA": {
+  "track": "https://www.alaskacargo.com"
+ },
+ "HB": {
+  "web": "https://www.greaterbay-airlines.com"
+ },
+ "HC": {
+  "web": "https://flyairsenegal.com"
+ },
+ "HD": {
+  "web": "https://alhayaaviation.iq"
+ },
+ "HF": {
+  "web": "https://www.aircotedivoire.com"
+ },
+ "HM": {
+  "web": "https://www.airseychelles.com",
+  "track": "https://www.airseychelles.com"
+ },
+ "HO": {
+  "track": "https://www.juneyaoair.com",
+  "web": "https://www.juneyaoair.com"
+ },
+ "HT": {
+  "track": "https://www.hnacargo.com"
+ },
+ "HU": {
+  "track": "https://cargo.hnair.com",
+  "web": "https://www.hnair.com"
+ },
+ "HX": {
+  "web": "https://www.hongkongairlines.com",
+  "track": "https://www.hkaircargo.com"
+ },
+ "HY": {
+  "web": "https://corp.uzairways.com",
+  "track": "https://www.uzairways.com"
+ },
+ "HZ": {
+  "web": "https://www.flyaurora.ru"
+ },
+ "I9": {
+  "web": "https://www.zzairlines.com"
+ },
+ "IB": {
+  "track": "https://www.iagcargo.com"
+ },
+ "ID": {
+  "web": "https://www.batikair.com"
+ },
+ "II": {
+  "web": "https://ibcairways.com"
+ },
+ "IP": {
+  "web": "https://www.pelita-air.com"
+ },
+ "IR": {
+  "web": "https://www.iranair.com"
+ },
+ "IW": {
+  "web": "https://www.lionair.co.id"
+ },
+ "IY": {
+  "web": "https://www.yemenia.com"
+ },
+ "J2": {
+  "web": "https://www.azal.az",
+  "track": "https://www.azal.az"
+ },
+ "J9": {
+  "web": "https://www.jazeeraairways.com"
+ },
+ "JD": {
+  "track": "https://www.jdair.net"
+ },
+ "JG": {
+  "track": "https://www.jdl.com"
+ },
+ "JJ": {
+  "web": "https://www.latamairlines.com",
+  "track": "https://www.latamcargo.com"
+ },
+ "JK": {
+  "web": "https://aercaribe.com"
+ },
+ "JL": {
+  "web": "https://www.jal.co.jp",
+  "track": "https://www.jal.co.jp"
+ },
+ "JM": {
+  "web": "https://www.jambojet.com"
+ },
+ "JT": {
+  "web": "https://www.lionair.co.id"
+ },
+ "JU": {
+  "track": "https://www.airserbia.com"
+ },
+ "JV": {
+  "web": "https://perimeter.ca"
+ },
+ "JX": {
+  "track": "https://www.starluxcargo.com"
+ },
+ "K4": {
+  "track": "https://www.kalittaair.com"
+ },
+ "KA": {
+  "track": "https://www.cathaypacificcargo.com"
+ },
+ "KC": {
+  "web": "https://airastana.com"
+ },
+ "KD": {
+  "web": "https://www.westernglobalairlines.com",
+  "track": "https://www.westernglobalairlines.com"
+ },
+ "KE": {
+  "track": "https://cargo.koreanair.com",
+  "web": "https://www.koreanair.com"
+ },
+ "KF": {
+  "track": "https://www.airbelgiumcargo.com"
+ },
+ "KH": {
+  "track": "https://www.alohaaircargo.com"
+ },
+ "KJ": {
+  "web": "https://www.air-incheon.com",
+  "track": "https://portal.airzetacargo.com"
+ },
+ "KL": {
+  "track": "https://afklcargo.com",
+  "web": "https://www.klm.com"
+ },
+ "KM": {
+  "web": "https://kmmaltairlines.com"
+ },
+ "KQ": {
+  "track": "https://cargo.kenya-airways.com"
+ },
+ "KU": {
+  "web": "https://www.kuwaitairways.com",
+  "track": "https://www.kuwaitairways.com"
+ },
+ "KX": {
+  "web": "https://www.caymanairways.com"
+ },
+ "KZ": {
+  "web": "https://www.nca.aero"
+ },
+ "L3": {
+  "track": "https://aviationcargo.dhl.com"
+ },
+ "L7": {
+  "track": "https://web.latamcargo.com"
+ },
+ "LA": {
+  "track": "https://www.latamcargo.com"
+ },
+ "LD": {
+  "web": "https://www.airhongkong.com.hk",
+  "track": "https://www.airhongkong.com.hk"
+ },
+ "LH": {
+  "track": "https://www.lufthansa-cargo.com",
+  "web": "https://www.lufthansa.com"
+ },
+ "LJ": {
+  "web": "https://www.jinair.com"
+ },
+ "LO": {
+  "track": "https://www.lotcargo.com"
+ },
+ "LR": {
+  "track": "https://www.aviancacargo.com"
+ },
+ "LX": {
+  "track": "https://www.swissworldcargo.com"
+ },
+ "LY": {
+  "web": "https://www.elal.co.il"
+ },
+ "M3": {
+  "track": "https://www.latamcargo.com"
+ },
+ "M7": {
+  "web": "https://www.masair.com"
+ },
+ "M8": {
+  "track": "https://www.airmaxcargo.com.pe"
+ },
+ "MB": {
+  "web": "https://www.mngairlines.com",
+  "track": "https://www.mngairlines.com"
+ },
+ "MD": {
+  "web": "https://madagascarairlines.com"
+ },
+ "ME": {
+  "web": "https://www.mea.com.lb",
+  "track": "https://www.mea.com.lb"
+ },
+ "MF": {
+  "track": "https://cargo.xiamenair.com",
+  "web": "https://www.xiamenair.com"
+ },
+ "MH": {
+  "web": "https://www.maskargo.com",
+  "track": "https://www.maskargo.com"
+ },
+ "MI": {
+  "track": "https://www.siacargo.com"
+ },
+ "MJ": {
+  "web": "https://prdcgopx.mercator.com"
+ },
+ "MK": {
+  "web": "https://www.airmauritius.com"
+ },
+ "MO": {
+  "web": "https://www.calmair.com"
+ },
+ "MS": {
+  "track": "https://www.egyptair.com"
+ },
+ "MU": {
+  "web": "https://www.ceair.com",
+  "track": "https://www.ceaircargo.com"
+ },
+ "N0": {
+  "web": "https://flynorse.com",
+  "track": "https://flynorse.com"
+ },
+ "N4": {
+  "web": "https://nordwindairlines.ru"
+ },
+ "N8": {
+  "track": "https://www.nationalaircargo.com"
+ },
+ "NC": {
+  "web": "https://www.nac.aero"
+ },
+ "NH": {
+  "track": "https://www.anacargo.jp",
+  "web": "https://www.ana.co.jp"
+ },
+ "NO": {
+  "web": "https://www.neosair.it"
+ },
+ "NP": {
+  "web": "https://www.nileair.com"
+ },
+ "NT": {
+  "track": "https://www.atlantiscargo.es"
+ },
+ "NX": {
+  "web": "https://www.airmacau.com.mo"
+ },
+ "NZ": {
+  "web": "https://www.airnewzealand.co.uk",
+  "track": "https://www.airnewzealandcargo.com"
+ },
+ "O3": {
+  "web": "https://www.sf-airlines.com",
+  "track": "https://www.sf-airlines.com"
+ },
+ "OD": {
+  "web": "https://www.batikair.com.my"
+ },
+ "OK": {
+  "web": "https://www.czechairlines.com"
+ },
+ "ON": {
+  "web": "https://www.nauruair.com"
+ },
+ "OS": {
+  "track": "https://www.austriancargo.com"
+ },
+ "OU": {
+  "web": "https://www.croatiaairlines.com"
+ },
+ "OZ": {
+  "track": "https://www.flyasiana.com",
+  "web": "https://www.flyasiana.com"
+ },
+ "PC": {
+  "web": "https://www.flypgs.com"
+ },
+ "PG": {
+  "web": "https://www.bangkokair.com"
+ },
+ "PK": {
+  "web": "https://www.piac.com.pk",
+  "track": "https://www.piac.com.pk"
+ },
+ "PN": {
+  "web": "https://www.westair.cn"
+ },
+ "PO": {
+  "track": "https://www.polaraircargo.com"
+ },
+ "PR": {
+  "track": "https://www.philippineairlines.com"
+ },
+ "PS": {
+  "web": "https://www.flyuia.com",
+  "track": "https://www.flyuia.com"
+ },
+ "PU": {
+  "web": "https://www.plusultra.com"
+ },
+ "PW": {
+  "track": "https://www.kqcargo.com"
+ },
+ "PX": {
+  "web": "https://www.airniugini.com.pg"
+ },
+ "Q8": {
+  "web": "https://dnatacloud.abs5.co.uk"
+ },
+ "QF": {
+  "web": "https://www.qantas.com.au",
+  "track": "https://freight.qantas.com"
+ },
+ "QP": {
+  "web": "https://www.akasaair.com"
+ },
+ "QR": {
+  "track": "https://www.qrcargo.com",
+  "web": "https://www.qatarairways.com"
+ },
+ "QS": {
+  "web": "https://www.smartwings.com"
+ },
+ "QT": {
+  "track": "https://www.aviancacargo.com"
+ },
+ "QY": {
+  "track": "https://aviationcargo.dhl.com"
+ },
+ "QZ": {
+  "track": "https://cargo.airasia.com"
+ },
+ "R7": {
+  "track": "https://7aircargo.com"
+ },
+ "RC": {
+  "web": "https://www.atlanticairways.com"
+ },
+ "RH": {
+  "track": "https://www.hkaircargo.com"
+ },
+ "RI": {
+  "web": "https://www.rimbunair.com"
+ },
+ "RJ": {
+  "track": "https://www.royaljordanian.com"
+ },
+ "RO": {
+  "web": "https://www.tarom.ro",
+  "track": "https://www.tarom.ro"
+ },
+ "RU": {
+  "track": "https://www.airbridgecargo.com"
+ },
+ "S4": {
+  "web": "https://www.azoresairlines.pt"
+ },
+ "S7": {
+  "track": "https://www.s7.ru"
+ },
+ "SA": {
+  "web": "https://www.flysaa.com",
+  "track": "https://www.flysaa.com"
+ },
+ "SC": {
+  "web": "https://www.sda.cn",
+  "track": "https://www.sda.cn"
+ },
+ "SG": {
+  "web": "https://www.spicejet.com"
+ },
+ "SK": {
+  "track": "https://www.sascargo.com"
+ },
+ "SL": {
+  "web": "https://www.lionairthai.com",
+  "track": "https://www.lionairthai.com"
+ },
+ "SM": {
+  "web": "https://aircairo.com"
+ },
+ "SN": {
+  "web": "https://www.brusselsairlines.com"
+ },
+ "SP": {
+  "web": "https://www.azoresairlines.pt"
+ },
+ "SQ": {
+  "track": "https://www.siacargo.com",
+  "web": "https://www.singaporeair.com"
+ },
+ "SS": {
+  "web": "https://www.corsair.fr",
+  "track": "https://www.corsair.fr"
+ },
+ "SU": {
+  "web": "https://www.aeroflot.ru",
+  "track": "https://www.aeroflotcargo.ru"
+ },
+ "SV": {
+  "track": "https://www.saudiacargo.com"
+ },
+ "T5": {
+  "web": "https://www.turkmenistanairlines.com",
+  "track": "https://turkmenistanairlines.tm"
+ },
+ "TA": {
+  "track": "https://www.aviancacargo.com"
+ },
+ "TB": {
+  "web": "https://tabairlines.com"
+ },
+ "TC": {
+  "web": "https://www.airtanzania.co.tz"
+ },
+ "TG": {
+  "track": "https://www.thaicargo.com"
+ },
+ "TH": {
+  "web": "https://www.rayaairways.com",
+  "track": "https://www.rayaairways.com"
+ },
+ "TK": {
+  "track": "https://www.turkishairlinescargo.com",
+  "web": "https://www.turkishairlines.com"
+ },
+ "TM": {
+  "web": "https://www.lam.co.mz"
+ },
+ "TN": {
+  "web": "https://www.airtahitinui.com"
+ },
+ "TP": {
+  "web": "https://www.flytap.com",
+  "track": "https://www.tapcargo.com"
+ },
+ "TS": {
+  "web": "https://www.airtransat.com"
+ },
+ "TU": {
+  "web": "https://www.tunisair.com"
+ },
+ "U6": {
+  "track": "https://www.uralairlines.com"
+ },
+ "UA": {
+  "track": "https://www.unitedcargo.com",
+  "web": "https://www.united.com"
+ },
+ "UK": {
+  "track": "https://www.airindia.com"
+ },
+ "UL": {
+  "track": "https://www.srilankan.com"
+ },
+ "UO": {
+  "web": "https://www.hkexpress.com"
+ },
+ "UR": {
+  "track": "https://ur-cargo.com"
+ },
+ "UX": {
+  "track": "https://www.aireuropa.com"
+ },
+ "V8": {
+  "track": "https://www.shercargo.ru"
+ },
+ "VA": {
+  "web": "https://www.virginaustralia.com"
+ },
+ "VI": {
+  "web": "https://www.volga-dnepr.com"
+ },
+ "VJ": {
+  "web": "https://www.vietjetair.com",
+  "track": "https://www.vietjetair.com"
+ },
+ "VN": {
+  "track": "https://www.vietnamairlines.com"
+ },
+ "VR": {
+  "web": "https://www.caboverdeairlines.com"
+ },
+ "VS": {
+  "web": "https://www.virginatlantic.com",
+  "track": "https://www.virginatlanticcargo.com"
+ },
+ "VU": {
+  "web": "https://www.vietravelairlines.com"
+ },
+ "VZ": {
+  "track": "https://www.vietjetair.com"
+ },
+ "W5": {
+  "web": "https://www.mahanair.co.ir",
+  "track": "https://ic.saman-cargo.net"
+ },
+ "W6": {
+  "web": "https://wizzair.com"
+ },
+ "WB": {
+  "web": "https://www.rwandair.com"
+ },
+ "WF": {
+  "web": "https://www.wideroe.no"
+ },
+ "WN": {
+  "web": "https://www.southwest.com",
+  "track": "https://www.southwest.com"
+ },
+ "WS": {
+  "track": "https://www.westjetcargo.com"
+ },
+ "WY": {
+  "track": "https://www.omanair.com"
+ },
+ "X7": {
+  "web": "https://www.challenge-group.com"
+ },
+ "XJ": {
+  "web": "https://airasia.smartkargo.com",
+  "track": "https://www.teleport.co"
+ },
+ "XK": {
+  "web": "https://www.aircorsica.com"
+ },
+ "Y4": {
+  "web": "https://cms.volaris.com"
+ },
+ "Y8": {
+  "web": "https://www.suparna.com.cn",
+  "track": "https://www.suparna.com.cn"
+ },
+ "YG": {
+  "web": "https://www.ytoglobal.com",
+  "track": "https://www.ytoglobal.com"
+ },
+ "Z0": {
+  "web": "https://flynorse.com"
+ },
+ "Z2": {
+  "track": "https://cargo.airasia.com"
+ },
+ "ZA": {
+  "web": "https://www.skyangkorair.com"
+ },
+ "ZE": {
+  "web": "https://www.eastarjet.com"
+ },
+ "ZF": {
+  "web": "https://azurair.ru"
+ },
+ "ZH": {
+  "track": "https://www.shenzhenair.com",
+  "web": "https://www.shenzhenair.com"
+ },
+ "ZM": {
+  "web": "https://www.airmanas.com"
+ },
+ "ZP": {
+  "web": "https://www.silkwayairlines.com"
+ }
+}
