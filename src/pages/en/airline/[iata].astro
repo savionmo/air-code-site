@@ -2,11 +2,19 @@
 import Base from '../../../layouts/Base.astro';
 import airlines from '../../../data/airlines';
 import logoExtra from '../../../data/airline-logo-extra.json';
+import awbPrefix from '../../../data/awb-prefix.json';
+import airlineIntro from '../../../data/airline-intro.json';
+import countries from '../../../data/countries.json';
+import countryZh from '../../../data/country-zh.json';
 export function getStaticPaths(){ return airlines.map(a=>({ params:{ iata:a.iata.toLowerCase() }, props:{ a } })); }
 const { a } = Astro.props; const lang='en';
 const t=(zh,en)=>lang==='zh'?zh:en;
 const name = lang==='zh' ? (a.name_zh||a.name_en) : a.name_en;
 const sameCountry = airlines.filter(x=>x.country_en===a.country_en && x.iata!==a.iata).slice(0,8);
+const awb=awbPrefix[a.iata]||'';
+const ctryZh=Object.entries(countries).reduce((m,[c,en])=>{if(countryZh[c])m[en]=countryZh[c];return m;},{})[a.country_en]||a.country_en;
+const introRec=airlineIntro[a.iata];
+const intro=lang==='zh'?(introRec?.zh||`${name}${a.name_zh&&a.name_en?`（${a.name_en}）`:''}是${ctryZh}的航空公司，IATA 二字代码 ${a.iata}${a.icao?`，ICAO 三字代码 ${a.icao}`:''}${a.callsign?`，呼号 ${a.callsign}`:''}${awb?`，货运运单前缀 ${awb}`:''}。`):(introRec?.en||`${a.name_en} is an airline based in ${a.country_en}. IATA code ${a.iata}${a.icao?`, ICAO code ${a.icao}`:''}${a.callsign?`, callsign ${a.callsign}`:''}${awb?`, AWB prefix ${awb}`:''}.`);
 ---
 <Base title={`${a.iata} ${name}`} lang={lang} description={`${a.iata} / ${a.icao} ${t('航空公司代码查询','airline code lookup')}`}>
 <div class="crumbs"><a href={`/${lang}/`}>{t('首页','Home')}</a><span class="sep">›</span><a href={`/${lang}/airline/`}>{t('航空公司','Airlines')}</a><span class="sep">›</span>{a.iata}</div>
@@ -18,14 +26,16 @@ const sameCountry = airlines.filter(x=>x.country_en===a.country_en && x.iata!==a
 <div class="kv">
 <div class="kvr"><span class="k">IATA</span><b>{a.iata}</b></div>
 <div class="kvr"><span class="k">ICAO</span><b>{a.icao||'-'}</b></div>
+<div class="kvr"><span class="k">{t('货运运单前缀','AWB Prefix')}</span>{awb?<b>{awb}</b>:<span class="muted">{t('待补充','To be added')}</span>}</div>
 <div class="kvr"><span class="k">{t('呼号','Callsign')}</span>{a.callsign||'-'}</div>
 <div class="kvr"><span class="k">{t('国家','Country')}</span>{a.country_en}</div>
 <div class="kvr"><span class="k">{t('联盟','Alliance')}</span><span class="muted">{t('待补充（星空 / 天合 / 寰宇）','To be added (Star / SkyTeam / oneworld)')}</span></div>
 <div class="kvr"><span class="k">{t('机队机型','Fleet')}</span><a href={`/${lang}/aircraft/`}>{t('查看机型板块','Browse aircraft types')}</a><span class="muted"> {t('（后续关联该航司机队与 LOPA）','(fleet + LOPA to be linked)')}</span></div>
+<div class="kvr"><span class="k">{t('航空公司简介','About')}</span><span class="intro">{intro}</span></div>
 </div>
 {sameCountry.length>0 && (
 <div><div class="sec-head"><h2>{t('同国家其他航司','More airlines in '+a.country_en)}</h2><a class="more" href={`/${lang}/airline/`}>{t('全部航司 →','All airlines →')}</a></div>
-<div class="rows">
+<div class="relgrid">
 {sameCountry.map(x=>(
 <a class="row" href={`/${lang}/airline/${x.iata.toLowerCase()}/`}><span class="code sm">{x.iata}</span><span class="tt"><b>{lang==='zh'?(x.name_zh||x.name_en):x.name_en}</b><span>ICAO {x.icao||'-'}</span></span><span class="go">›</span></a>
 ))}
