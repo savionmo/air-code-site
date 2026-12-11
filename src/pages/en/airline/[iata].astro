@@ -37,7 +37,7 @@ const intro=lang==='zh'?(introRec?.zh||`${name}${a.name_zh&&a.name_en?`（${a.na
 <tr><th>{t('货运运单前缀','AWB Prefix')}</th><td>{awb||<span class="muted">{t('待补充','To be added')}</span>}</td><th>IATA {t('代码','Code')}</th><td><b>{a.iata}</b></td></tr>
 <tr><th>{t('中英文名','Name')}</th><td>{name}{secName?` / ${secName}`:''}</td><th>ICAO {t('代码','Code')}</th><td>{a.icao||'-'}</td></tr>
 <tr><th>{t('呼号','Callsign')}</th><td>{a.callsign||'-'}</td><th>{t('国家','Country')}</th><td>{lang==='zh'?ctryZh:a.country_en}</td></tr>
-<tr><th>{t('联盟','Alliance')}</th><td><span class="muted">{t('待补充','To be added')}</span></td><th>{t('机队机型','Fleet')}</th><td><a href={`/${lang}/aircraft/`}>{t('查看机型板块','Browse aircraft types')}</a></td></tr>
+<tr><th>{t('联盟','Alliance')}</th><td>{alliance||<span class="muted">{t('待补充','To be added')}</span>}</td><th>{t('机队机型','Fleet')}</th><td><a href={`/${lang}/aircraft/`}>{t('查看机型板块','Browse aircraft types')}</a></td></tr>
 <tr><th>{t('官方网站','Website')}</th><td colspan="3">{links.web?<a href={links.web} target="_blank" rel="noopener">{links.web}</a>:<span class="muted">{t('待补充','To be added')}</span>}</td></tr>
 <tr><th>{t('货物跟踪','Cargo Tracking')}</th><td colspan="3">{links.track?<a href={links.track} target="_blank" rel="noopener">{links.track}</a>:<span class="muted">{t('待补充','To be added')}</span>}</td></tr>
 <tr><th>{t('航空公司简介','About')}</th><td colspan="3" style="line-height:1.7">{intro}</td></tr>
