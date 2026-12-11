@@ -31,7 +31,7 @@ const intro=lang==='zh'?(introRec?.zh||`${name}${a.name_zh&&a.name_en?`（${a.na
 <span class="big right">{a.iata}</span>
 </section>
 <div class="acard">
-<div class="acard-head"><span class="bpbrand"><svg viewBox="0 0 24 24" class="bpplane" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" fill="#fff"/></svg>AIRDOCS</span><span class="bpttl">· {t('航空公司资料','AIRLINE PROFILE')}</span>{logoSrc?<img class="bplogo" src={logoSrc} alt="" loading="lazy" onerror="logoFail(this)" />:<span class="bppill">{a.iata}</span>}</div>
+<div class="bpband"><span class="bpbrand"><svg viewBox="0 0 24 24" class="bpplane" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" fill="#fff"/></svg>AIRDOCS</span><span class="bpttl">· {t('航空公司资料','AIRLINE PROFILE')}</span>{logoSrc?<img class="bplogo" src={logoSrc} alt="" loading="lazy" onerror="logoFail(this)" />:<span class="bppill">{a.iata}</span>}</div>
 <table class="atable">
 <tbody>
 <tr><th>{t('货运运单前缀','AWB Prefix')}</th><td>{awb||<span class="muted">{t('待补充','To be added')}</span>}</td><th>IATA {t('代码','Code')}</th><td><b>{a.iata}</b></td></tr>
