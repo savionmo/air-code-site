@@ -88,6 +88,7 @@ const rctry=x=>lang==='zh'?(countryZh[x.country_code]||x.country_en):x.country_e
 
 {sameCountry.length>0 && (
 <div><div class="sec-head"><h2>{t('同国家其他机场','More airports in '+a.country_en)}</h2><a class="more" href={`/${lang}/airport/`}>{t('全部机场 →','All airports →')}</a></div>
+<div class="relgrid">
 {sameCountry.map(x=>(
 <a class="apcard" href={`/${lang}/airport/${x.iata.toLowerCase()}/`}>
 <img class="flag" src={`${FLAG}/${(x.country_code||'').toLowerCase()}.svg`} alt="" loading="lazy" />
@@ -100,6 +101,7 @@ const rctry=x=>lang==='zh'?(countryZh[x.country_code]||x.country_en):x.country_e
 <span class="go">›</span>
 </a>
 ))}
+</div>
 </div>
 )}
 </Base>

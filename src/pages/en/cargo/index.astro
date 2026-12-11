@@ -30,11 +30,11 @@ const t=(zh,en)=>lang==='zh'?zh:en;
 </section>
 
 <div class="sec-head"><h2><span class="bar"></span>{t('按航空公司','By Airline')}</h2></div>
-{fleet.map(f=>{const al=f.airline;return (
+<div class="relgrid">{fleet.map(f=>{const al=f.airline;return (
 <a class="alcard" href={`/${lang}/cargo/${al.toLowerCase()}/`}>
 <span class="alcode">{al}</span>
 <span class="alinfo"><span class="nm">{lang==='zh'?f.airline_zh:f.airline_en}</span><span class="en"> · {lang==='zh'?f.airline_en:f.airline_zh}</span>
 <span class="meta">{t('货机','Freighters')} {f.aircraft.filter(a=>a.freighter).length} · {t('机型','Types')} {f.aircraft.length} · {t('核查','Checked')} {f.checked_at}</span></span>
-<span class="go">›</span></a>);})}
+<span class="go">›</span></a>);})}</div>
 
 </Base>

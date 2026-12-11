@@ -1,6 +1,6 @@
 ---
-interface Props { title: string; description?: string; lang?: 'zh'|'en'; wide?: boolean; }
-const { title, description = '', lang = 'zh', wide = false } = Astro.props;
+interface Props { title: string; description?: string; lang?: 'zh'|'en'; }
+const { title, description = '', lang = 'zh' } = Astro.props;
 const rawPath = Astro.url.pathname;
 const path = rawPath.replace(/^\/(zh|en)/, '') || '/';
 const t = (zh:string,en:string)=> lang==='zh'?zh:en;
@@ -45,7 +45,7 @@ a:hover{text-decoration:underline}
 img{max-width:100%}
 /* ===== header ===== */
 .top{position:sticky;top:0;z-index:50;background:linear-gradient(135deg,#1F8BF7 0%,var(--fb) 55%,var(--fb-deep) 100%);box-shadow:0 2px 14px rgba(10,70,168,.35)}
-.top .wrap{max-width:1020px;margin:0 auto;padding:9px 14px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.top .wrap{max-width:1320px;margin:0 auto;padding:9px 12px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:9px;color:#fff;font-weight:800;font-size:19px;letter-spacing:.3px}
 .brand:hover{text-decoration:none}
 .brand .pl{width:32px;height:32px;border-radius:10px;background:#fff;color:var(--fb);display:inline-flex;align-items:center;justify-content:center;font-size:16px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
@@ -56,9 +56,7 @@ img{max-width:100%}
 .langsel a{color:#fff;opacity:.8;padding:5px 10px;border-radius:999px}
 .langsel a.on,.langsel a:hover{background:rgba(255,255,255,.22);opacity:1;text-decoration:none;font-weight:700}
 /* ===== layout ===== */
-main{max-width:1020px;margin:0 auto;padding:18px 14px 52px}
-/* 首页宽版容器：同步 code.8015.cn（1320px，左右 padding 12px） */
-body.wide .top .wrap,body.wide main,body.wide footer .fgrid,body.wide .copy{max-width:1320px;padding-left:12px;padding-right:12px}
+main{max-width:1320px;margin:0 auto;padding:18px 12px 52px}
 /* ===== crumbs & page head ===== */
 .crumbs{font-size:13px;color:var(--muted);margin:2px 0 12px}
 .crumbs a{color:var(--muted)}
@@ -260,6 +258,9 @@ a.codecard:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(15,60,11
 .cmeta .mtxt{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:900px){.codegrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.codegrid{grid-template-columns:1fr}.sec-head.big{margin:28px 2px 14px}.sec-head.big h2{font-size:22px}.sec-head.big h2::before{height:22px}}
+/* 宽屏下列表卡两列，避免单列拉伸 */
+.relgrid{display:grid;grid-template-columns:1fr}
+@media(min-width:1000px){.relgrid{grid-template-columns:1fr 1fr;gap:12px}.relgrid .apcard,.relgrid .alcard{margin:0}#alist,#slist{display:grid;grid-template-columns:1fr 1fr;gap:12px}#alist .apcard,#slist .apcard{margin:0}#alist .emptycard,#slist .emptycard{grid-column:1/-1}}
 .mfrb{width:64px;height:44px;flex:none;border-radius:8px;background:linear-gradient(135deg,#1F8BF7,#0A46A8);color:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px rgba(0,0,0,.18)}
 .chips{display:flex;flex-wrap:wrap;gap:7px}
 .chip{display:inline-block;padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:14px;color:var(--ink);font-weight:600}
@@ -302,7 +303,7 @@ a.apcard:hover .go{background:var(--fb);color:#fff}
 .sbtn:hover{background:linear-gradient(135deg,#1877F2,#00BFFF)}
 .sbtn:active{transform:scale(.97)}
 /* 全站搜索框统一为首页风格 */
-.capsule{display:flex;gap:10px;background:#fff;border-radius:13px;padding:12px;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.capsule{display:flex;gap:10px;background:#fff;border-radius:13px;padding:12px;box-shadow:0 4px 14px rgba(0,0,0,.12);max-width:880px}
 .capsule input{flex:1;min-width:0;padding:13px 14px;border:1.5px solid #D5DAE0;border-radius:10px;font-size:16px;outline:none;background:#F8F9FB}
 .capsule input:focus{border-color:var(--fb);box-shadow:0 0 0 3px rgba(24,119,242,.22);background:#fff}
 .capsule button{flex:none;background:var(--fb);color:#fff;border:0;padding:0 28px;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;white-space:nowrap;transition:background .25s,transform .15s}
@@ -322,19 +323,19 @@ input[type=search]:focus{border-color:var(--fb);box-shadow:0 0 0 3px rgba(24,119
 :global(.sr-item .tt:hover){color:var(--fb)}
 :global(.sr-item .meta){display:block;font-weight:400;font-size:12.5px;color:var(--muted)}
 /* ===== article ===== */
-.article{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 24px;box-shadow:0 1px 3px rgba(16,24,40,.06)}
+.article{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 24px;box-shadow:0 1px 3px rgba(16,24,40,.06);max-width:880px;margin:0 auto}
 .article h1{margin:0 0 8px;font-size:24px}
 .article .meta{color:var(--muted);font-size:13.5px;margin:0 0 18px;padding-bottom:14px;border-bottom:1px solid #F0F2F5}
 .article p{font-size:15.5px;margin:0 0 14px}
 /* ===== footer ===== */
 footer{background:#fff;border-top:1px solid var(--line);margin-top:34px}
-footer .fgrid{max-width:1020px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px;padding:28px 14px 18px}
+footer .fgrid{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px;padding:28px 12px 18px}
 footer h4{margin:0 0 9px;font-size:14px}
 footer ul{list-style:none;margin:0;padding:0;font-size:13.5px}
 footer li{margin:6px 0}
 footer a{color:var(--muted)}
 footer a:hover{color:var(--fb)}
-.copy{border-top:1px solid var(--line);padding:13px 14px;text-align:center;color:var(--muted);font-size:12.5px;max-width:1020px;margin:0 auto}
+.copy{border-top:1px solid var(--line);padding:13px 12px;text-align:center;color:var(--muted);font-size:12.5px;max-width:1320px;margin:0 auto}
 table{width:100%;border-collapse:collapse;font-size:14px}
 td,th{border-bottom:1px solid #EFF1F4;padding:9px;text-align:left}
 @media(max-width:600px){
@@ -348,7 +349,7 @@ td,th{border-bottom:1px solid #EFF1F4;padding:9px;text-align:left}
 </style>
 <script is:inline>window.logoFail=function(el){var s=document.createElement('span');s.className='mfrb';s.textContent='✈';el.replaceWith(s);};</script>
 </head>
-<body class={wide ? 'wide' : undefined}>
+<body>
 <header class="top"><div class="wrap">
 <a class="brand" href={`/${lang}/`}><span class="pl">✈</span>Airdocs</a>
 <nav class="menu">{nav.map(n=><a href={n.href}>{lang==='zh'?n.zh:n.en}</a>)}</nav>
